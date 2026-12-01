@@ -1,0 +1,1001 @@
+qid,system,benchmark,question_type,gold_answer,predicted_answer,predicted_answer_normalized,em,f1,llm_calls,total_tokens,latency_seconds,truncated,hops_used,graph_hops,dead_ends,wall_seconds
+5ae143ed55429920d5234360,A_all10,hotpotqa,bridge,1755,1755,1755,1,1.0,1,826,0.8266626249533147,False,1,0,0,0.8716082500759512
+5abc19705542993a06baf86e,A_all10,hotpotqa,bridge,Dutch,Dutch,dutch,1,1.0,1,1260,0.8597586669493467,False,1,0,0,0.9587202919647098
+5ac3e0f7554299194317388b,A_all10,hotpotqa,bridge,Kevin Spacey,Billie Dove,billie dove,0,0.0,1,1205,0.8456648339051753,False,1,0,0,0.9089722079224885
+5ae518655542993aec5ec139,A_all10,hotpotqa,bridge,40 members,40 members,40 members,1,1.0,1,1268,0.7563038330990821,False,1,0,0,0.8250278749037534
+5ab985eb554299131ca42360,A_all10,hotpotqa,comparison,Greyia,Calibanus,calibanus,0,0.0,1,1690,0.8467962921131402,False,1,0,0,0.9147271669935435
+5a8753d95542994846c1cd63,A_all10,hotpotqa,comparison,yes,No.,no,0,0.0,1,800,0.867826916044578,False,1,0,0,0.9093029999639839
+5ab97d0a5542996be202051e,A_all10,hotpotqa,bridge,John André,John André,john andré,1,1.0,1,1479,0.8228960419073701,False,1,0,0,0.8999162500258535
+5adef1b35542993a75d263af,A_all10,hotpotqa,bridge,Salma Hayek Pinault,Salma Hayek,salma hayek,0,0.8,1,986,0.775200542062521,False,1,0,0,0.8282767499331385
+5a73b55855429978a71e9086,A_all10,hotpotqa,bridge,Gatwick Airport,Gatwick Airport,gatwick airport,1,1.0,1,1614,0.8063050420023501,False,1,0,0,0.8638382500503212
+5ae80919554299540e5a56f6,A_all10,hotpotqa,bridge,The Changing Scottish Landscape,"""The Changing Scottish Landscape""",changing scottish landscape,1,1.0,1,1014,0.9710381249897182,False,1,0,0,1.0241529999766499
+5ae361605542994393b9e69b,A_all10,hotpotqa,bridge,"""Home of the Submarine Force""",Naval Submarine Base New London,naval submarine base new london,0,0.22222222222222224,1,1518,0.8875136249698699,False,1,0,0,0.9511405001394451
+5ac3a76e554299741d48a2be,A_all10,hotpotqa,bridge,U2,U2,u2,1,1.0,1,1232,0.7987352919299155,False,1,0,0,0.8537032911553979
+5a7557d75542992d0ec05f68,A_all10,hotpotqa,bridge,Laurie Metcalf,Laurie Metcalf,laurie metcalf,1,1.0,1,1555,0.7036819579079747,False,1,0,0,0.7687606250401586
+5a8d12ca5542994ba4e3dbe2,A_all10,hotpotqa,bridge,"Nairobi, Kenya",Nairobi,nairobi,0,0.6666666666666666,1,1171,0.6944187919143587,False,1,0,0,0.7462230839300901
+5ab7f6d35542993667794070,A_all10,hotpotqa,bridge,Cyclic Defrost,Cyclic Defrost,cyclic defrost,1,1.0,1,1496,0.7989819580689073,False,1,0,0,0.861698874970898
+5ac3d9135542995c82c4ac4c,A_all10,hotpotqa,bridge,729 at the 2010 census,729,729,0,0.4,1,1814,0.7959552078973502,False,1,0,0,0.8479544168803841
+5ae129115542990adbacf722,A_all10,hotpotqa,bridge,Francis McPeake,"""Wild Mountain Thyme""",wild mountain thyme,0,0.0,1,1655,0.8288320407737046,False,1,0,0,0.8816567920148373
+5a86769c5542994775f60776,A_all10,hotpotqa,bridge,Slaughterhouse-Five,Slaughterhouse-Five,slaughterhousefive,1,1.0,1,1414,0.845033209072426,False,1,0,0,0.955318541964516
+5ab31864554299233954ff06,A_all10,hotpotqa,bridge,strings,Sarod,sarod,0,0.0,1,1533,0.9508819170296192,False,1,0,0,0.9981866669841111
+5a7b1023554299042af8f6c2,A_all10,hotpotqa,comparison,Ride a Wild Pony,"The Many Adventures of Winnie the Pooh, March 11, 1977",many adventures of winnie pooh march 11 1977,0,0.0,1,1516,0.8907924999948591,False,1,0,0,0.9417761249933392
+5ac19f405542991316484b5b,A_all10,hotpotqa,comparison,dogs,Dog breeds,dog breeds,0,0.0,1,1247,0.8377869580872357,False,1,0,0,0.8894517079461366
+5ae382ee5542992e3233c430,A_all10,hotpotqa,bridge,Modern thinkers associated with classical realism are Carl von Clausewitz,Classical Realism,classical realism,0,0.33333333333333337,1,1438,0.9114166251383722,False,1,0,0,0.9725928748957813
+5adcdf455542994ed6169c11,A_all10,hotpotqa,bridge,Royal Air Force,Battle of Britain,battle of britain,0,0.0,1,943,0.7648388750385493,False,1,0,0,0.8123447501566261
+5ac35a7e554299741d48a257,A_all10,hotpotqa,bridge,Norwegian language,Norwegian,norwegian,0,0.6666666666666666,1,1875,1.142949832836166,False,1,0,0,1.2522631669417024
+5ab2659e554299340b5254b2,A_all10,hotpotqa,bridge,the Parthian Empire,Parthian Empire,parthian empire,1,1.0,1,1092,0.8271365419495851,False,1,0,0,0.8684852500446141
+5adcbb815542994ed6169bde,A_all10,hotpotqa,bridge,Stone Brewing,Stone Brewing,stone brewing,1,1.0,1,1122,0.8311584170442075,False,1,0,0,0.9586090000811964
+5a74f8bd5542993748c8976a,A_all10,hotpotqa,bridge,Tim Cluess,Tim Cluess,tim cluess,1,1.0,1,1342,0.8364778331015259,False,1,0,0,0.9574183749500662
+5ade25ed5542997c77aded70,A_all10,hotpotqa,bridge,the Cold War (1947–91),Cold War,cold war,0,0.8,1,1451,0.8201927090995014,False,1,0,0,0.8839426250196993
+5a78ae8b5542990784727730,A_all10,hotpotqa,bridge,about 115 miles (185 km),115 miles,115 miles,0,0.5714285714285715,1,1172,0.6713012079708278,False,1,0,0,0.7996335830539465
+5ae12a4b55429920d52342df,A_all10,hotpotqa,bridge,Puli Alam,Puli Alam,puli alam,1,1.0,1,1547,0.8772628328297287,False,1,0,0,0.9401804159861058
+5ae22eae554299495565da30,A_all10,hotpotqa,bridge,310,310,310,1,1.0,1,1343,0.8182104169391096,False,1,0,0,0.8807503751013428
+5ab6aa4c55429953192ad359,A_all10,hotpotqa,bridge,"""Kitty Hawk""",Kitty Hawk,kitty hawk,1,1.0,1,1433,1.064361749915406,False,1,0,0,1.1208684579469264
+5adf3e835542993a75d26442,A_all10,hotpotqa,bridge,Marvel,Nick Fury vs. S.H.I.E.L.D.,nick fury vs shield,0,0.0,1,999,0.8864836660213768,False,1,0,0,0.9766342910006642
+5a8ee3a755429917b4a5be02,A_all10,hotpotqa,bridge,"Harry Lillis ""Bing"" Crosby Jr.",Bing Crosby,bing crosby,0,0.5714285714285715,1,776,0.7637935001403093,False,1,0,0,0.8637440840248019
+5ac0dcf25542996f0d89cc2c,A_all10,hotpotqa,bridge,Jane Mayer,Jane Mayer,jane mayer,1,1.0,1,1195,0.8290816659573466,False,1,0,0,0.9032416250556707
+5a7e618155429949594199b0,A_all10,hotpotqa,bridge,Albany,Albany County,albany county,0,0.6666666666666666,1,1676,0.7494637919589877,False,1,0,0,0.8828819999471307
+5ab916e155429919ba4e23a4,A_all10,hotpotqa,bridge,Chiwetel Ejiofor,Chiwetel Ejiofor,chiwetel ejiofor,1,1.0,1,833,0.8449410409666598,False,1,0,0,0.9022382919210941
+5a713b325542994082a3e6b5,A_all10,hotpotqa,bridge,Agra,Agra,agra,1,1.0,1,1049,0.728276584064588,False,1,0,0,0.7787299999035895
+5a87c13f5542996e4f30890c,A_all10,hotpotqa,bridge,Rome,Rome,rome,1,1.0,1,1329,0.7027365830726922,False,1,0,0,0.7643999168649316
+5a8843cd5542994846c1ce75,A_all10,hotpotqa,bridge,Buffalo,Mwabvi river,mwabvi river,0,0.0,1,1231,0.8197019160725176,False,1,0,0,0.8627615829464048
+5ab90d8955429916710eb0f1,A_all10,hotpotqa,bridge,Smoothie King Center,Smoothie King Center,smoothie king center,1,1.0,1,1270,0.8743414590135217,False,1,0,0,0.997169541195035
+5ae788fa55429952e35ea964,A_all10,hotpotqa,bridge,extensive use of segues,Jam band sound,jam band sound,0,0.0,1,921,0.8229257089551538,False,1,0,0,0.9074044169392437
+5ae1925a554299492dc91b48,A_all10,hotpotqa,bridge,Charlotte Carnegie,Lady Charlotte Elliot,lady charlotte elliot,0,0.4,1,817,0.8521095830947161,False,1,0,0,0.891297249821946
+5ae1443855429920d5234362,A_all10,hotpotqa,bridge,World War II,World War II,world war ii,1,1.0,1,1692,0.93012495781295,False,1,0,0,0.9959426249843091
+5ac54c435542993e66e822d1,A_all10,hotpotqa,bridge,Oklahoma State University,Oklahoma State,oklahoma state,0,0.8,1,1765,0.7624761250335723,False,1,0,0,0.8414703330490738
+5a7a77425542995eb53be83e,A_all10,hotpotqa,comparison,Brady Seals,Brady Seals,brady seals,1,1.0,1,1064,0.679190665949136,False,1,0,0,0.7234321660362184
+5a7153d05542994082a3e7dc,A_all10,hotpotqa,comparison,Nusretiye Mosque,Nusretiye Mosque,nusretiye mosque,1,1.0,1,1217,0.6964403330348432,False,1,0,0,0.7796917909290642
+5ae361805542992e3233c3c9,A_all10,hotpotqa,bridge,Georgetown University,Georgetown University,georgetown university,1,1.0,1,1665,0.7154886669013649,False,1,0,0,0.7790933749638498
+5a72688c5542997f827839b2,A_all10,hotpotqa,comparison,Turkey,Turkey,turkey,1,1.0,1,1043,0.7548635411076248,False,1,0,0,0.7990465839393437
+5a7ce0ce554299452d57ba92,A_all10,hotpotqa,bridge,William McKinley,"William McKinley, September 6, 1901",william mckinley september 6 1901,0,0.5714285714285715,1,1431,1.0695765409618616,False,1,0,0,1.1496546671260148
+5a83411655429966c78a6b5d,A_all10,hotpotqa,bridge,Justin Spitzer,Justin Spitzer,justin spitzer,1,1.0,1,1744,0.8594515409786254,False,1,0,0,0.9050592919811606
+5a877dd65542993e715abf79,A_all10,hotpotqa,comparison,no,No.,no,1,1.0,1,1035,0.7292765830643475,False,1,0,0,0.7898995419964194
+5ab6087a554299110f2199be,A_all10,hotpotqa,comparison,yes,Yes.,yes,1,1.0,1,1545,0.7601989170070738,False,1,0,0,0.8265471660997719
+5adbd70c55429947ff173843,A_all10,hotpotqa,bridge,Personal History,Personal History,personal history,1,1.0,1,941,0.753665833035484,False,1,0,0,0.8037941248621792
+5a7796e05542992a6e59df0f,A_all10,hotpotqa,bridge,Netherlands,Netherlands,netherlands,1,1.0,1,915,0.7544188750907779,False,1,0,0,0.8169482501689345
+5abc030e554299642a094bdc,A_all10,hotpotqa,bridge,1945 to 1951,"Clement Attlee, 1950",clement attlee 1950,0,0.0,1,1599,0.7279354161582887,False,1,0,0,0.8297340418212116
+5a7bb7f2554299042af8f7b6,A_all10,hotpotqa,bridge,Gweilo,Gweilo,gweilo,1,1.0,1,1140,0.7976810839027166,False,1,0,0,0.8678951668553054
+5a8b3de95542997f31a41cc3,A_all10,hotpotqa,bridge,Tian Tan Buddha,1993,1993,0,0.0,1,1351,0.8687241668812931,False,1,0,0,0.9513601248618215
+5ab3bfd3554299233954ff99,A_all10,hotpotqa,bridge,Dirk Werner Nowitzki,Dirk Nowitzki,dirk nowitzki,0,0.8,1,1845,0.9051656669471413,False,1,0,0,0.9590764159802347
+5ab9b7d555429970cfb8eb7a,A_all10,hotpotqa,bridge,Henry Lau,Henry,henry,0,0.6666666666666666,1,1063,0.7149589159525931,False,1,0,0,0.7714352090843022
+5ab6bf6d55429953192ad372,A_all10,hotpotqa,comparison,no,No.,no,1,1.0,1,1474,0.8093021658714861,False,1,0,0,0.8700393331237137
+5ae7cb9b5542994a481bbde2,A_all10,hotpotqa,bridge,Kalokuokamaile,Kalokuokamaile,kalokuokamaile,1,1.0,1,1552,0.8868797090835869,False,1,0,0,0.9500081250444055
+5ab1d6545542997061209588,A_all10,hotpotqa,bridge,Bocelli became completely blind at the age of 12,12,12,0,0.2222222222222222,1,852,0.7442516251467168,False,1,0,0,0.7968445001170039
+5addcb215542997dc7907033,A_all10,hotpotqa,bridge,Naomi Elaine Campbell,Naomi,naomi,0,0.5,1,2149,0.8389311251230538,False,1,0,0,0.9038456249982119
+5ae528ed5542993aec5ec16e,A_all10,hotpotqa,bridge,Revengers Tragedy,Revengers Tragedy,revengers tragedy,1,1.0,1,1077,0.9284448330290616,False,1,0,0,0.9680535001680255
+5a8c7ced5542995e66a4761c,A_all10,hotpotqa,comparison,entertainment,entertainment industry,entertainment industry,0,0.6666666666666666,1,1143,0.845387666951865,False,1,0,0,0.8851912920363247
+5a72f74a55429901807daf59,A_all10,hotpotqa,bridge,Rosie O'Donnell,Roseann O'Donnell,roseann odonnell,0,0.5,1,1033,0.7654523330274969,False,1,0,0,0.8663544170558453
+5ae1d4e8554299234fd04312,A_all10,hotpotqa,bridge,"Robert Ian ""Rob"" Sitch",Rob Sitch,rob sitch,0,0.6666666666666666,1,1474,0.8147418748121709,False,1,0,0,0.8705664579756558
+5a80aeef5542992097ad301a,A_all10,hotpotqa,bridge,The Shins,The Shins,shins,1,1.0,1,1441,0.6775657499674708,False,1,0,0,0.7402509171515703
+5a7f66f155429969796c1a33,A_all10,hotpotqa,bridge,Denmark–Norway–Sweden,Scandinavian Airlines,scandinavian airlines,0,0.0,1,1355,0.911918583093211,False,1,0,0,0.9570821661036462
+5abbda84554299642a094b5b,A_all10,hotpotqa,bridge,2,Mach 2,mach 2,0,0.6666666666666666,1,1153,0.9277249579317868,False,1,0,0,0.9684175001457334
+5abe3dc65542993f32c2a0c4,A_all10,hotpotqa,bridge,8,KULR-TV,kulrtv,0,0.0,1,1402,0.8418877921067178,False,1,0,0,0.9549852078780532
+5ae489ab5542995ad6573d62,A_all10,hotpotqa,bridge,Mookie Blaylock,Mookie Blaylock,mookie blaylock,1,1.0,1,1532,1.1241918341256678,False,1,0,0,1.2312594999093562
+5a7e1b7155429965cec5ea6c,A_all10,hotpotqa,bridge,Fiat Chrysler Automobiles N.V.,Fiat Chrysler,fiat chrysler,0,0.6666666666666666,1,1049,0.9361568749882281,False,1,0,0,1.0374435000121593
+5a8fae205542997ba9cb32ec,A_all10,hotpotqa,bridge,American-Canadian mystery-drama,Open Heart,open heart,0,0.0,1,1192,0.7599928339477628,False,1,0,0,0.9518727089744061
+5ae588cb55429960a22e0300,A_all10,hotpotqa,comparison,Chaerophyllum,Chaerophyllum,chaerophyllum,1,1.0,1,1915,0.9083492499776185,False,1,0,0,0.981050583999604
+5a75e62f5542992d0ec06013,A_all10,hotpotqa,bridge,Tropicana Casino & Resort,Tropicana Hotel,tropicana hotel,0,0.4,1,1198,0.996097374940291,False,1,0,0,1.0434259581379592
+5ac113e2554299294b21909a,A_all10,hotpotqa,bridge,"Wildhorn, Bricusse and Cuden",Frank Wildhorn,frank wildhorn,0,0.3333333333333333,1,1123,0.7871730420738459,False,1,0,0,0.9000885840505362
+5a82fe5055429966c78a6ad3,A_all10,hotpotqa,bridge,evangelical Christian,Wesleyan-Arminian,wesleyanarminian,0,0.0,1,2115,1.1017515829298645,False,1,0,0,1.1916058328934014
+5a7e05ba5542995f4f402392,A_all10,hotpotqa,bridge,The Late Late Show,The Late Late Show,late late show,1,1.0,1,1480,0.967998375184834,False,1,0,0,1.069984958972782
+5a7264ed5542990c210a411a,A_all10,hotpotqa,bridge,Blood and soil,Blood and soil,blood and soil,1,1.0,1,1532,0.6967180829960853,False,1,0,0,0.8526328338775784
+5a8ed10b5542995085b374a0,A_all10,hotpotqa,bridge,The Visit,The Visit,visit,1,1.0,1,1086,0.6844632499851286,False,1,0,0,0.738941750023514
+5add8f055542990dbb2f7e6d,A_all10,hotpotqa,bridge,Rudolf Höss,"Kurt Gerstein, Rudolf Höss",kurt gerstein rudolf höss,0,0.6666666666666666,1,1369,0.8290518338326365,False,1,0,0,0.8939539580605924
+5a86ab7755429960ec39b6bf,A_all10,hotpotqa,bridge,an adventure novel,Adventure,adventure,0,0.6666666666666666,1,981,0.864240458002314,False,1,0,0,0.9029271660838276
+5a7a112a5542990783324e2b,A_all10,hotpotqa,bridge,drummer,Musicians,musicians,0,0.0,1,963,0.7674764171242714,False,1,0,0,0.8074287499766797
+5ab870ee5542990e739ec8f6,A_all10,hotpotqa,bridge,Madeleine L'Engle,Madeleine L'Engle,madeleine lengle,1,1.0,1,1058,0.9732632080558687,False,1,0,0,1.0231192919891328
+5a8810485542997e5c09a590,A_all10,hotpotqa,bridge,1.6 million passengers,over 1.6 million passengers,over 16 million passengers,0,0.8571428571428571,1,1492,0.9259662909898907,False,1,0,0,1.0493485408369452
+5a8208ee5542990a1d231f1e,A_all10,hotpotqa,bridge,dinosaur,a large green dinosaur,large green dinosaur,0,0.5,1,1304,0.7883254999760538,False,1,0,0,0.8573242500424385
+5a86399e5542994775f60733,A_all10,hotpotqa,bridge,Punjabi/Pashtun,Punjabi/Pashtun descent,punjabipashtun descent,0,0.6666666666666666,1,1524,0.8729128751438111,False,1,0,0,0.9442637909669429
+5a78e9a2554299148911f995,A_all10,hotpotqa,bridge,Drillers Stadium,Drillers Stadium,drillers stadium,1,1.0,1,1839,0.8293390411417931,False,1,0,0,0.8878865409642458
+5a84995d5542997b5ce3fee4,A_all10,hotpotqa,bridge,Alachua,Alachua County,alachua county,0,0.6666666666666666,1,1546,0.7616951251402497,False,1,0,0,0.8206084589473903
+5ab941c2554299743d22ea88,A_all10,hotpotqa,bridge,"Carolyn Janice Cherry (born September 1, 1942), better known by the pen name C. J. Cherryh,",C. J. Cherryh,c j cherryh,0,0.33333333333333337,1,1216,0.9416912498418242,False,1,0,0,1.033209707820788
+5a8e5f1f5542995a26add4d6,A_all10,hotpotqa,comparison,Sapsali,Sapsali,sapsali,1,1.0,1,1844,1.3395752089563757,False,1,0,0,1.4221922499127686
+5abf1ad15542997ec76fd3c2,A_all10,hotpotqa,bridge,Marquis de Lafayette,Marquis de Lafayette,marquis de lafayette,1,1.0,1,1189,0.8658177910838276,False,1,0,0,0.922529041999951
+5ae5cf625542996de7b71a22,A_all10,hotpotqa,bridge,University of Texas Longhorns,University of Texas Longhorns,university of texas longhorns,1,1.0,1,1304,0.8290165001526475,False,1,0,0,0.8828057500068098
+5a7c8ae855429935c91b5207,A_all10,hotpotqa,bridge,Alexander Porfiryevich Borodin,Alexander Borodin,alexander borodin,0,0.8,1,1100,1.4408989171497524,False,1,0,0,1.4872722080908716
+5a87106555429960ec39b71f,A_all10,hotpotqa,bridge,Rob Reiner,Rob Reiner,rob reiner,1,1.0,1,1143,0.7095633749850094,False,1,0,0,0.761704082833603
+5a7f296f55429934daa2fd10,A_all10,hotpotqa,bridge,1974,1974,1974,1,1.0,1,1145,0.7104808329604566,False,1,0,0,0.7581401669885963
+5ae14b5c55429920d52343aa,A_all10,hotpotqa,bridge,Anderson Silva,Anderson Silva,anderson silva,1,1.0,1,1578,0.830156666925177,False,1,0,0,1.009494666941464
+5a88b3b4554299206df2b336,A_all10,hotpotqa,comparison,music,Opera,opera,0,0.0,1,1228,0.7577714580111206,False,1,0,0,0.8764430829323828
+5add67705542992ae4cec54f,A_all10,hotpotqa,bridge,Rafael Souza dos Anjos,Buakaw,buakaw,0,0.0,1,1638,0.8965847080107778,False,1,0,0,0.9605870831292123
+5a875fee5542996e4f3087ab,A_all10,hotpotqa,comparison,Lysiloma,Lysiloma,lysiloma,1,1.0,1,1222,0.7530152918770909,False,1,0,0,0.8068090840242803
+5ab2b630554299545a2cfa17,A_all10,hotpotqa,comparison,yes,Yes.,yes,1,1.0,1,1391,0.8550085420720279,False,1,0,0,1.0759696250315756
+5a851ba95542997175ce1f81,A_all10,hotpotqa,bridge,Dallas,Dallas,dallas,1,1.0,1,1275,0.791296707931906,False,1,0,0,0.8679780000820756
+5ae1d0e8554299234fd0430a,A_all10,hotpotqa,bridge,Guthred or Guthfrith,Guthred,guthred,0,0.5,1,1690,0.8599863338749856,False,1,0,0,0.9197784580755979
+5ae1ebf95542997283cd22f2,A_all10,hotpotqa,bridge,Interstate 22,Interstate 22,interstate 22,1,1.0,1,1629,0.9722039578482509,False,1,0,0,1.0492782080546021
+5a81d0515542990a1d231ed4,A_all10,hotpotqa,bridge,"Las Vegas Strip in Paradise, Nevada",Flamingo Las Vegas,flamingo las vegas,0,0.4444444444444444,1,1525,0.8618500421289355,False,1,0,0,0.9270120000001043
+5ae35e8c5542990afbd1e120,A_all10,hotpotqa,bridge,"Don Jeffrey ""Jeff"" Meldrum (born May 24, 1958) is a Professor of Anatomy and Anthropology",Jeff Meldrum,jeff meldrum,0,0.25,1,1112,0.7433784999884665,False,1,0,0,0.8113644579425454
+5a87ed5b5542994846c1cdfc,A_all10,hotpotqa,bridge,GNU GPLv3,GNU GPLv3 license,gnu gplv3 license,0,0.8,1,1347,0.9290752080269158,False,1,0,0,0.9878613329492509
+5abc41315542993a06baf8bb,A_all10,hotpotqa,bridge,Julie Taymor,Julie Taymor,julie taymor,1,1.0,1,842,0.706621834076941,False,1,0,0,0.7537742080166936
+5a7be1ab5542997c3ec972a9,A_all10,hotpotqa,bridge,Fortean,Fortean,fortean,1,1.0,1,1367,0.8485493748448789,False,1,0,0,1.0439684998709708
+5a840e395542992ef85e239d,A_all10,hotpotqa,comparison,no,No.,no,1,1.0,1,1082,0.8344779999461025,False,1,0,0,0.9555530829820782
+5ae8167b55429952e35eaa06,A_all10,hotpotqa,bridge,Battle of the Rosebud,Battle of the Rosebud,battle of rosebud,1,1.0,1,1507,0.7933719581924379,False,1,0,0,0.855980166932568
+5a776a805542993735360269,A_all10,hotpotqa,bridge,Double Agent,Double Agent,double agent,1,1.0,1,1552,0.7021264168433845,False,1,0,0,0.7719811249990016
+5ab4b9f75542990594ba9ca4,A_all10,hotpotqa,bridge,People! and The Carnabeats,People!,people,0,0.5,1,1807,0.8641587498132139,False,1,0,0,0.9734777088742703
+5a78e3b955429974737f78f1,A_all10,hotpotqa,comparison,Sherwood Stewart,"Sherwood Stewart, June 6, 1946",sherwood stewart june 6 1946,0,0.5714285714285715,1,615,1.1763773341663182,False,1,0,0,1.2954651669133455
+5a851b0d5542997175ce1f7f,A_all10,hotpotqa,comparison,yes,Yes.,yes,1,1.0,1,1221,0.8030881250742823,False,1,0,0,0.9147132919169962
+5a78b5f7554299148911f95b,A_all10,hotpotqa,bridge,Todd McFarlane,Todd McFarlane,todd mcfarlane,1,1.0,1,1730,0.9228654170874506,False,1,0,0,1.0292270409408957
+5ab4304a55429942dd415ec5,A_all10,hotpotqa,bridge,South America,South America,south america,1,1.0,1,1218,0.8434907500632107,False,1,0,0,0.9590022079646587
+5a72dcb45542992359bc31af,A_all10,hotpotqa,bridge,Aloe Vera of America,Aloe Vera of America,aloe vera of america,1,1.0,1,1354,0.9091287499759346,False,1,0,0,0.9625799579080194
+5a7e0ed25542991319bc9424,A_all10,hotpotqa,bridge,"November 1, 2000","December 3, 1995",december 3 1995,0,0.0,1,1113,0.8372700000181794,False,1,0,0,0.9746890419628471
+5ab9e477554299232ef4a25d,A_all10,hotpotqa,comparison,Woolworth Building,"Woolworth Building, 1912",woolworth building 1912,0,0.8,1,1523,0.8668170829769224,False,1,0,0,0.9819266251288354
+5ab900045542991b5579f0c0,A_all10,hotpotqa,bridge,"Midtown Manhattan in New York City,",Carnegie Hall,carnegie hall,0,0.0,1,1361,0.7059110419359058,False,1,0,0,0.7885011250618845
+5ab6e848554299710c8d1faa,A_all10,hotpotqa,bridge,"August 19, 1968","August 19, 1968",august 19 1968,1,1.0,1,1819,0.7171281669288874,False,1,0,0,0.7866387080866843
+5a7dc2495542997cc2c4749a,A_all10,hotpotqa,bridge,1984 South Asian Games,1984 South Asian Games,1984 south asian games,1,1.0,1,1257,0.8428192499559373,False,1,0,0,0.8993096670601517
+5a84e9d35542994c784dda84,A_all10,hotpotqa,bridge,the Switzerland national team,Switzerland national team,switzerland national team,1,1.0,1,991,0.8516083748545498,False,1,0,0,0.9080033749341965
+5a7cfea2554299452d57babe,A_all10,hotpotqa,comparison,Werner Herzog Eats His Shoe,Werner Herzog Eats His Shoe,werner herzog eats his shoe,1,1.0,1,1074,0.7853189171291888,False,1,0,0,0.8437472919467837
+5ae497f15542995ad6573db8,A_all10,hotpotqa,bridge,Distillery,None,none,0,0.0,1,1051,0.8290764999110252,False,1,0,0,1.0180144580081105
+5ae2133e554299495565d9e3,A_all10,hotpotqa,bridge,Kristine Leahy,Kristine Leahy,kristine leahy,1,1.0,1,1246,0.8429431249387562,False,1,0,0,0.8891980419866741
+5abfe1115542997d64295909,A_all10,hotpotqa,bridge,Native American,Native American tradition,native american tradition,0,0.8,1,1223,0.7894068751484156,False,1,0,0,0.8528585419990122
+5a8ce55f554299441c6b9f62,A_all10,hotpotqa,bridge,Tulsa,Tulsa,tulsa,1,1.0,1,1698,0.8199382079765201,False,1,0,0,0.8770076658111066
+5a7c47c35542990527d55481,A_all10,hotpotqa,bridge,Army & Navy Stores,"House of Fraser, 1976",house of fraser 1976,0,0.0,1,1319,0.722332458011806,False,1,0,0,0.8284593340940773
+5ab4107a554299753aec5a2f,A_all10,hotpotqa,bridge,1961,1961,1961,1,1.0,1,1325,0.7605995000340044,False,1,0,0,0.8231858748476952
+5a774e415542994aec3b7280,A_all10,hotpotqa,bridge,Kait Parker,Kait Parker,kait parker,1,1.0,1,1452,1.2003447499591857,False,1,0,0,1.271498000016436
+5abdf06355429976d4830a2d,A_all10,hotpotqa,bridge,against the feather of truth,42 negative confessions of Maat,42 negative confessions of maat,0,0.22222222222222224,1,1681,0.9313225420191884,False,1,0,0,1.0940628750249743
+5a8ac4dd5542992d82986f76,A_all10,hotpotqa,bridge,Barnoldswick,Barnoldswick,barnoldswick,1,1.0,1,1198,0.7298610000871122,False,1,0,0,0.9104546669404954
+5a8f503c5542992414482a34,A_all10,hotpotqa,bridge,English,English,english,1,1.0,1,1153,1.0089067500084639,False,1,0,0,1.0778730420861393
+5a8ec55f5542995a26add50c,A_all10,hotpotqa,bridge,4145 ft,Black Mountain,black mountain,0,0.0,1,1054,0.9169147091452032,False,1,0,0,0.9729383331723511
+5ae1338d55429901ffe4ade1,A_all10,hotpotqa,bridge,the green fairy,Absinthe,absinthe,0,0.0,1,1498,0.8069657499436289,False,1,0,0,0.8860097080469131
+5a7bea3d5542996dd594b847,A_all10,hotpotqa,bridge,Sean Maguire,Sean Maguire,sean maguire,1,1.0,1,1966,0.8747610000427812,False,1,0,0,0.9449479589238763
+5a7f567e5542992097ad2f22,A_all10,hotpotqa,bridge,2001,"Honda K series, 2001",honda k series 2001,0,0.4,1,1834,0.8188954999204725,False,1,0,0,0.8896900829859078
+5ac26ac15542992f1f2b38bc,A_all10,hotpotqa,bridge,Sam Phillips,Sam Phillips,sam phillips,1,1.0,1,1179,0.7179973749443889,False,1,0,0,0.7844426669180393
+5adbcc085542996e6852523c,A_all10,hotpotqa,bridge,"poi, Kalua pig, poke, lomi salmon, opihi, haupia",Poi,poi,0,0.2222222222222222,1,1464,0.7447123338934034,False,1,0,0,0.8061084160581231
+5ae531695542990ba0bbb1fb,A_all10,hotpotqa,bridge,1945,"April 20, 1945",april 20 1945,0,0.5,1,1120,0.7236098339781165,False,1,0,0,0.8276433749124408
+5ac2cb09554299657fa29066,A_all10,hotpotqa,bridge,Texas Longhorns men's basketball team,Texas Longhorns,texas longhorns,0,0.5714285714285715,1,1598,0.9193911659531295,False,1,0,0,0.988190250005573
+5a82817555429954d2e2eb5a,A_all10,hotpotqa,bridge,"""Naked Killer""",Naked Killer (1992),naked killer 1992,0,0.8,1,1295,0.7259637501556426,False,1,0,0,0.7955590409692377
+5ae34b275542992e3233c371,A_all10,hotpotqa,bridge,Outstanding Lighting Design,Drama Desk Award for Outstanding Lighting Design,drama desk award for outstanding lighting design,0,0.6,1,772,0.8136489579919726,False,1,0,0,0.846694208914414
+5a74f5155542993748c89750,A_all10,hotpotqa,comparison,The Colomac Mine,Colomac Mine,colomac mine,1,1.0,1,1564,0.8594044160563499,False,1,0,0,1.0362632081378251
+5add0f635542994ed6169c56,A_all10,hotpotqa,comparison,yes,Yes.,yes,1,1.0,1,992,0.7698061249684542,False,1,0,0,0.8194275409914553
+5ab4428c5542990594ba9bda,A_all10,hotpotqa,comparison,yes,Yes.,yes,1,1.0,1,1355,0.7351206250023097,False,1,0,0,0.8019846668466926
+5a721a7655429971e9dc9271,A_all10,hotpotqa,bridge,Christopher Rich,Doug Dale,doug dale,0,0.0,1,1626,0.7710568329785019,False,1,0,0,0.8381165410391986
+5ae532365542992663a4f150,A_all10,hotpotqa,bridge,2015,2015,2015,1,1.0,1,1317,0.781579582951963,False,1,0,0,0.8396597078535706
+5a72f1cf5542994cef4bc414,A_all10,hotpotqa,bridge,Gary Oldman,Gary Oldman,gary oldman,1,1.0,1,1104,0.7809238329064101,False,1,0,0,0.8829027919564396
+5a749e1855429979e28829c3,A_all10,hotpotqa,comparison,Emilio Ángel Sánchez Vicario,Emilio Sánchez,emilio sánchez,0,0.6666666666666666,1,837,0.7567874591331929,False,1,0,0,0.8033748748712242
+5a8b051255429971feec460e,A_all10,hotpotqa,bridge,U.S. Senator Pat McCarran,Pat McCarran,pat mccarran,0,0.6666666666666666,1,1164,0.757751417113468,False,1,0,0,0.8128228748682886
+5a7616755542992d0ec06028,A_all10,hotpotqa,bridge,"Gulfport, Biloxi",Biloxi,biloxi,0,0.6666666666666666,1,1261,1.047624957980588,False,1,0,0,1.1554502081125975
+5ac0fd56554299012d1db679,A_all10,hotpotqa,bridge,Missouri,Missouri,missouri,1,1.0,1,1114,0.8712600420694798,False,1,0,0,0.9314199169166386
+5adde73f5542992200553b94,A_all10,hotpotqa,bridge,comic,Peter Parker,peter parker,0,0.0,1,1642,0.8063190840184689,False,1,0,0,0.8716713329777122
+5ab506a05542990594ba9cd6,A_all10,hotpotqa,comparison,Sonerila,Scaevola,scaevola,0,0.0,1,922,0.8241203750949353,False,1,0,0,0.8826454589143395
+5a7f57a45542992097ad2f29,A_all10,hotpotqa,bridge,"Liberal ""Venstre"" party",Venstre,venstre,0,0.5,1,1093,0.9247795410919935,False,1,0,0,0.9879668331705034
+5a8dee2455429917b4a5bce1,A_all10,hotpotqa,bridge,Pineapple Express,Milk,milk,0,0.0,1,1692,0.9531416250392795,False,1,0,0,1.0214994999114424
+5a7cd7f055429909bec7683e,A_all10,hotpotqa,bridge,Juilliard School,Juilliard School,juilliard school,1,1.0,1,1233,0.7043057079426944,False,1,0,0,0.7659595829900354
+5a7cb8bc554299452d57b9be,A_all10,hotpotqa,bridge,"27,000","27,000 spectators",27000 spectators,0,0.6666666666666666,1,1134,0.8373307080473751,False,1,0,0,0.8880882088560611
+5ab9547755429970cfb8ea6c,A_all10,hotpotqa,bridge,87,Eighty-eight parish churches,eightyeight parish churches,0,0.0,1,1298,0.736793499905616,False,1,0,0,0.7863892090972513
+5a8cfa2e554299585d9e378b,A_all10,hotpotqa,bridge,professional footballer,professional footballer,professional footballer,1,1.0,1,848,0.6450863329228014,False,1,0,0,0.6904064998961985
+5ab67bd355429954757d32f2,A_all10,hotpotqa,bridge,New York Giants,New York Giants,new york giants,1,1.0,1,1697,0.8189751671161503,False,1,0,0,0.8806002500932664
+5abecdf45542997719eab5d4,A_all10,hotpotqa,bridge,Polk,Polk County,polk county,0,0.6666666666666666,1,1443,1.1526295419316739,False,1,0,0,1.1942677081096917
+5a7e37095542995ed0d166d5,A_all10,hotpotqa,comparison,Sinclair Hill,"Robert Z. Leonard, 1889",robert z leonard 1889,0,0.0,1,735,0.8828579999972135,False,1,0,0,1.024229041999206
+5a8f18d555429918e830d189,A_all10,hotpotqa,bridge,Caistor is a town,Caistor,caistor,0,0.5,1,935,0.6779866248834878,False,1,0,0,0.8045607910025865
+5a7b85ac5542997c3ec971ef,A_all10,hotpotqa,bridge,Robot Overlords,Robot Overlords,robot overlords,1,1.0,1,808,0.8863216249737889,False,1,0,0,0.9266704588662833
+5ae617285542996de7b71b4c,A_all10,hotpotqa,bridge,South African-born,British,british,0,0.0,1,825,0.7783039170317352,False,1,0,0,0.8236128340940922
+5ae7247b5542992ae0d163c1,A_all10,hotpotqa,bridge,"November 10, 2017","November 10, 2017",november 10 2017,1,1.0,1,1534,0.755103416973725,False,1,0,0,0.8142527500167489
+5ae0ae4555429945ae959419,A_all10,hotpotqa,bridge,A mermaid,Mermaid,mermaid,1,1.0,1,1074,0.8180151667911559,False,1,0,0,0.858477707952261
+5ae306115542992decbdcdc4,A_all10,hotpotqa,bridge,Hormel Foods Corporation,Spam,spam,0,0.0,1,1338,0.8911445001140237,False,1,0,0,0.9937650829087943
+5ade4fcc5542997c77adeded,A_all10,hotpotqa,bridge,"Wilhelmus Simon Petrus Fortuijn, known as Pim Fortuyn",Pim Fortuyn,pim fortuyn,0,0.4,1,1316,0.8898180830292404,False,1,0,0,1.033884875010699
+5abdd08d5542991f6610604c,A_all10,hotpotqa,bridge,Guardians of the Galaxy Vol. 2,Guardians of the Galaxy Vol. 2,guardians of galaxy vol 2,1,1.0,1,1338,0.9136567090172321,False,1,0,0,1.0154750829096884
+5a72abb95542992359bc3162,A_all10,hotpotqa,comparison,Smith!,Smith! (1969),smith 1969,0,0.6666666666666666,1,1413,0.9116656670812517,False,1,0,0,1.020834333030507
+5a7f54665542992097ad2f1a,A_all10,hotpotqa,bridge,Bow River and the Elbow River,Bow River and Elbow River,bow river and elbow river,1,1.0,1,1092,0.8271382499951869,False,1,0,0,0.9227568751666695
+5ae0bc185542993d6555ec29,A_all10,hotpotqa,bridge,Ben Savage,James Bridges Jr.,james bridges jr,0,0.0,1,1293,0.9649248751811683,False,1,0,0,1.055776375113055
+5a864d9e5542994775f6073d,A_all10,hotpotqa,comparison,no,No.,no,1,1.0,1,1115,0.8189003341831267,False,1,0,0,0.9443804589100182
+5ae5b25d5542990ba0bbb2bb,A_all10,hotpotqa,comparison,Christopher Haden-Guest,Christopher Guest,christopher guest,0,0.5,1,1286,0.7722431670408696,False,1,0,0,0.9453989169560373
+5ae5e62455429929b0807a07,A_all10,hotpotqa,bridge,Italian,Italian,italian,1,1.0,1,1353,0.857232040958479,False,1,0,0,0.9514537078794092
+5ae0120155429925eb1afbfb,A_all10,hotpotqa,bridge,"My Boss, My Hero","My Boss, My Hero",my boss my hero,1,1.0,1,958,0.7363963748794049,False,1,0,0,0.7905600829981267
+5abe87cb5542993f32c2a156,A_all10,hotpotqa,bridge,state-franchised,National Lottery,national lottery,0,0.0,1,858,1.023558541899547,False,1,0,0,1.0727428749669343
+5ae2b770554299495565db0f,A_all10,hotpotqa,bridge,March and April,March and April,march and april,1,1.0,1,995,0.7103597081732005,False,1,0,0,0.800151125062257
+5a7af2a455429931da12c998,A_all10,hotpotqa,bridge,Miami,Miami,miami,1,1.0,1,1307,0.8193821250461042,False,1,0,0,0.8783560828305781
+5a7af23a55429931da12c994,A_all10,hotpotqa,bridge,The Suite Life of Zack & Cody,The Suite Life of Zack & Cody,suite life of zack cody,1,1.0,1,1544,0.816132792038843,False,1,0,0,0.8802484590560198
+5ab8634e5542990e739ec8de,A_all10,hotpotqa,bridge,The Vanguard Group,"John C. Bogle, period dependent.",john c bogle period dependent,0,0.0,1,1647,0.7257727079559118,False,1,0,0,0.7847673329524696
+5a8836445542997e5c09a5a5,A_all10,hotpotqa,bridge,public,Private,private,0,0.0,1,1956,0.7624600841663778,False,1,0,0,0.8362690000794828
+5ae127c9554299422ee99612,A_all10,hotpotqa,bridge,Nelson County,Nelson County,nelson county,1,1.0,1,951,0.7409081249497831,False,1,0,0,0.785635749809444
+5ac194db55429964131be23a,A_all10,hotpotqa,bridge,Protestantism,Lutheranism,lutheranism,0,0.0,1,1824,0.9004814170766622,False,1,0,0,0.9690506251063198
+5ab8eabb5542991b5579f03d,A_all10,hotpotqa,bridge,Chrysler,"Nardelli, Chrysler",nardelli chrysler,0,0.6666666666666666,1,997,0.7727086669765413,False,1,0,0,0.8289398751221597
+5ab234c65542993be8fa98c6,A_all10,hotpotqa,bridge,Luca Guadagnino,Luca Guadagnino,luca guadagnino,1,1.0,1,1191,1.1957390001043677,False,1,0,0,1.2637727910187095
+5ae524415542992663a4f121,A_all10,hotpotqa,bridge,"Helsinki, Finland",Helsinki,helsinki,0,0.6666666666666666,1,1552,0.6984344169031829,False,1,0,0,0.7525011659599841
+5a7e42df5542994959419954,A_all10,hotpotqa,bridge,Ghanaian national team,Ghana,ghana,0,0.0,1,1279,0.8529212090652436,False,1,0,0,0.9595110001973808
+5abffc0d5542990832d3a1e2,A_all10,hotpotqa,bridge,nuclear weapons,nuclear weapons,nuclear weapons,1,1.0,1,1523,0.781555708963424,False,1,0,0,0.8470759578049183
+5ae6914755429908198fa627,A_all10,hotpotqa,bridge,January 2001,January 2001,january 2001,1,1.0,1,1343,0.8103702918160707,False,1,0,0,0.8743909162003547
+5ae78f3b554299540e5a5608,A_all10,hotpotqa,bridge,CBS,The CW,cw,0,0.0,1,1266,0.7918643748853356,False,1,0,0,0.8394410000182688
+5a8b46925542995d1e6f133c,A_all10,hotpotqa,bridge,"August 11, 1946","August 11, 1946",august 11 1946,1,1.0,1,1194,1.0449555420782417,False,1,0,0,1.2529237079434097
+5ab4f7fc5542991779162d43,A_all10,hotpotqa,bridge,Volta,Volta Region,volta region,0,0.6666666666666666,1,363,0.8038625409826636,False,1,0,0,0.8438501660712063
+5abd13b655429924427fceea,A_all10,hotpotqa,bridge,Jack White,Jack White,jack white,1,1.0,1,1321,0.8676952919922769,False,1,0,0,1.0295719590503722
+5adf37a95542995ec70e8f97,A_all10,hotpotqa,bridge,1838,1838,1838,1,1.0,1,1627,0.8427184158936143,False,1,0,0,0.9747911670710891
+5a78e86f55429974737f78fb,A_all10,hotpotqa,bridge,the long history of Japan,Long history of Japan and the Imperial dynasty.,long history of japan and imperial dynasty,0,0.7272727272727273,1,1454,0.8833772500511259,False,1,0,0,0.9999210839159787
+5a807ceb554299485f598616,A_all10,hotpotqa,bridge,Stephen John Coogan,Steve Coogan,steve coogan,0,0.4,1,1326,0.8295609171036631,False,1,0,0,0.8943674168549478
+5a8c493e554299653c1aa020,A_all10,hotpotqa,bridge,marker pen,marker pen,marker pen,1,1.0,1,1127,0.8541383328847587,False,1,0,0,0.9100889170076698
+5a75404a55429916b01642be,A_all10,hotpotqa,bridge,Syracuse University,Syracuse University,syracuse university,1,1.0,1,2451,1.0657714589033276,False,1,0,0,1.140644707949832
+5a81108855429926c1cdace2,A_all10,hotpotqa,bridge,world's 16th largest city,16th largest city,16th largest city,0,0.8571428571428571,1,1013,0.8053148339968175,False,1,0,0,0.8595147500745952
+5ae340a85542994393b9e668,A_all10,hotpotqa,bridge,Milan,Milan,milan,1,1.0,1,1324,0.8890949578490108,False,1,0,0,0.9475078331306577
+5a8d0be85542994ba4e3dbb2,A_all10,hotpotqa,bridge,Prince George's County,Prince George's County,prince georges county,1,1.0,1,1834,0.8331241251435131,False,1,0,0,0.8837527499999851
+5add43335542995b365faae1,A_all10,hotpotqa,bridge,Mickey Mouse Cup,Mickey Mouse Cup,mickey mouse cup,1,1.0,1,1587,0.7832197910174727,False,1,0,0,0.8519783329684287
+5ae4d8475542993aec5ec0e0,A_all10,hotpotqa,bridge,Giuseppe Verdi,"Giuseppe Verdi, Macbeth",giuseppe verdi macbeth,0,0.8,1,1661,0.7997297090478241,False,1,0,0,0.9174777080770582
+5ab5c263554299488d4d9a18,A_all10,hotpotqa,bridge,Belarus,Belarus,belarus,1,1.0,1,744,0.8488662499003112,False,1,0,0,0.8921194588765502
+5a74a26a55429979e28829d6,A_all10,hotpotqa,comparison,Béla Viktor János Bartók,"Béla Bartók, 25 March 1881",béla bartók 25 march 1881,0,0.4444444444444445,1,1562,0.8678162910509855,False,1,0,0,0.9284484582021832
+5a8d841955429941ae14dfe6,A_all10,hotpotqa,bridge,Eve Hewson,Eve Hewson,eve hewson,1,1.0,1,875,0.8892575409263372,False,1,0,0,0.9465205001179129
+5a809e9f5542996402f6a5b1,A_all10,hotpotqa,bridge,1991,"Slipknot, 1995",slipknot 1995,0,0.0,1,1242,0.781234750058502,False,1,0,0,0.8341400409117341
+5ac2d85e55429921a00ab06b,A_all10,hotpotqa,bridge,Pennsylvania,"Somerset County, Pennsylvania",somerset county pennsylvania,0,0.5,1,1891,0.8804930001497269,False,1,0,0,0.9329003330785781
+5a8319b255429940e5e1a960,A_all10,hotpotqa,bridge,Danny Elfman,"Danny Elfman, 1989",danny elfman 1989,0,0.8,1,2173,0.8947722080629319,False,1,0,0,1.0020948748569936
+5a7aa0a55542990198eaf165,A_all10,hotpotqa,comparison,Jacques Feyder,"Jacques Feyder, 21 July 1885",jacques feyder 21 july 1885,0,0.5714285714285715,1,1161,0.9060037499293685,False,1,0,0,1.0386632080189884
+5ab9ddef5542994dbf019875,A_all10,hotpotqa,comparison,yes,Yes.,yes,1,1.0,1,1032,0.9598652080167085,False,1,0,0,1.02496024989523
+5ae157ed5542990adbacf75d,A_all10,hotpotqa,bridge,23 December 2014,"John Jeremy Lloyd, OBE (23 December 2014)",john jeremy lloyd obe 23 december 2014,0,0.6,1,995,1.0830184170044959,False,1,0,0,1.1356006669811904
+5a8555ea5542992a431d1b07,A_all10,hotpotqa,bridge,The Big Lebowski,The Big Lebowski,big lebowski,1,1.0,1,1415,0.8647258749697357,False,1,0,0,0.9331560409627855
+5ae141a65542997b2ef7d18a,A_all10,hotpotqa,bridge,close range combat,Wing Chun,wing chun,0,0.0,1,1548,0.7456791251897812,False,1,0,0,0.9681420840788633
+5ae4a1ef55429970de88d9e7,A_all10,hotpotqa,bridge,2 March 1972,2 March 1972,2 march 1972,1,1.0,1,1297,0.8358154587913305,False,1,0,0,0.8899203329347074
+5ab90e9755429934fafe6e51,A_all10,hotpotqa,comparison,yes,Yes.,yes,1,1.0,1,751,0.688791082939133,False,1,0,0,0.7386194590944797
+5a8e3ea95542995a26add48d,A_all10,hotpotqa,bridge,"Greenwich Village, New York City",Greenwich Village,greenwich village,0,0.5714285714285715,1,1261,0.8109353750478476,False,1,0,0,0.871034124866128
+5ac2f34455429921a00ab0b6,A_all10,hotpotqa,bridge,New York University School of Law,New York University School of Law,new york university school of law,1,1.0,1,1072,0.9192182919941843,False,1,0,0,0.9478086249437183
+5a7344e95542991f9a20c6ce,A_all10,hotpotqa,bridge,Rudebox,"""So Much for Pretending""",so much for pretending,0,0.0,1,1846,0.837099416879937,False,1,0,0,0.9056760831736028
+5a7b1c6b55429931da12c9ca,A_all10,hotpotqa,comparison,"John Douglas ""Johnny"" Edwards",Johnny Edwards,johnny edwards,0,0.6666666666666666,1,1304,0.861842832993716,False,1,0,0,0.9532006669323891
+5ab341f755429969a97a8114,A_all10,hotpotqa,bridge,1989,1989,1989,1,1.0,1,1619,0.823557874886319,False,1,0,0,0.8687548330053687
+5a8b50475542997f31a41cd4,A_all10,hotpotqa,bridge,world wushu tournament,"Donnie Yen, multiple-time world wushu tournament champion.",donnie yen multipletime world wushu tournament champion,0,0.6,1,1245,1.1763995420187712,False,1,0,0,1.2285422498825938
+5a8cddd1554299441c6b9f3a,A_all10,hotpotqa,bridge,Japan and Hong Kong,Hong Kong,hong kong,0,0.6666666666666666,1,867,0.7605463329236954,False,1,0,0,0.8156155420001596
+5a88f7855542993b751ca8da,A_all10,hotpotqa,bridge,1987,1987,1987,1,1.0,1,1392,0.8380004158243537,False,1,0,0,0.90789012494497
+5ab90d2755429916710eb0f0,A_all10,hotpotqa,bridge,Christopher McCulloch,Christopher McCulloch,christopher mcculloch,1,1.0,1,1684,0.8430135829839855,False,1,0,0,0.953001125017181
+5a7300b85542994cef4bc41a,A_all10,hotpotqa,comparison,India's first dedicated multi-wavelength space observatory.,India's first dedicated multi-wavelength space observatory.,indias first dedicated multiwavelength space observatory,1,1.0,1,1085,0.8465680000372231,False,1,0,0,0.9633651671465486
+5ae7f56e5542993210983fd1,A_all10,hotpotqa,bridge,J. K. Rowling,J. K. Rowling,j k rowling,1,1.0,1,1697,0.8666874999180436,False,1,0,0,0.9958706249017268
+5a7562045542992db947364f,A_all10,hotpotqa,comparison,Saint Louis University,"Saint Louis University, 1818",saint louis university 1818,0,0.8571428571428571,1,1395,0.7298566671088338,False,1,0,0,0.8679020421113819
+5adda7585542997dc790700c,A_all10,hotpotqa,bridge,"Edmonton, Alberta","Edmonton, Alberta",edmonton alberta,1,1.0,1,966,0.7678063330240548,False,1,0,0,0.8165326660964638
+5ab4314955429942dd415ecd,A_all10,hotpotqa,bridge,4080,4080 ft,4080 ft,0,0.6666666666666666,1,1551,0.7997377079445869,False,1,0,0,0.8782092500478029
+5a81a2705542990a1d231e30,A_all10,hotpotqa,bridge,Hannaford,"Wynantskill, New York",wynantskill new york,0,0.0,1,1495,0.7857277921866626,False,1,0,0,0.9023552499711514
+5ae291bb5542996483e649f6,A_all10,hotpotqa,bridge,between 1987 and 2010,"Premiere, 1987 to 2010",premiere 1987 to 2010,0,0.5,1,981,0.9749674580525607,False,1,0,0,1.048262583091855
+5ab207f65542993be8fa98b8,A_all10,hotpotqa,bridge,Preston,Preston,preston,1,1.0,1,1087,0.7907957090064883,False,1,0,0,0.8497069999575615
+5ae152a65542990adbacf74f,A_all10,hotpotqa,bridge,"September 18, 2010","The Scorch Trials, September 18, 2010",scorch trials september 18 2010,0,0.7499999999999999,1,1247,1.2070952078793198,False,1,0,0,1.3228585831820965
+5a739ef955429978a71e904b,A_all10,hotpotqa,bridge,OK Mozart,OK Mozart,ok mozart,1,1.0,1,874,0.7270943750627339,False,1,0,0,0.7767660829704255
+5ab2b61d5542991669774065,A_all10,hotpotqa,bridge,Han Solo,Han Solo,han solo,1,1.0,1,1685,1.2793108748737723,False,1,0,0,1.3455729170236737
+5a88fc4255429938390d4019,A_all10,hotpotqa,bridge,"September 25, 2017","September 25, 2017",september 25 2017,1,1.0,1,1258,0.7191518750041723,False,1,0,0,0.7717057089321315
+5ae2c416554299492dc91c67,A_all10,hotpotqa,bridge,Jaleel Ahmad White,Jaleel White,jaleel white,0,0.8,1,1264,0.917884916998446,False,1,0,0,1.0374534579459578
+5a7a51b95542990783324f0f,A_all10,hotpotqa,bridge,Liam Cunningham,Liam Cunningham (born 2 June 1961),liam cunningham born 2 june 1961,0,0.5,1,1466,0.8619218750391155,False,1,0,0,0.9292456249240786
+5ae3006c55429928c423959f,A_all10,hotpotqa,bridge,"Saint Michael, Barbados",Barbados,barbados,0,0.5,1,1657,0.7905162910465151,False,1,0,0,0.8525725000072271
+5a74122f55429929fddd83da,A_all10,hotpotqa,bridge,Love Drunk,Love Drunk,love drunk,1,1.0,1,813,0.8250802501570433,False,1,0,0,0.8736528330482543
+5a81711455429938b614233e,A_all10,hotpotqa,comparison,yes,Yes.,yes,1,1.0,1,1239,0.9081948751118034,False,1,0,0,0.9496378749608994
+5ae1e4095542997283cd22bf,A_all10,hotpotqa,bridge,Ursus americanus,Ursus americanus,ursus americanus,1,1.0,1,1002,0.7636139169335365,False,1,0,0,0.8585562079679221
+5a8c6d4e5542996e8ac88aa6,A_all10,hotpotqa,comparison,James Searle Dawley,J. Searle Dawley,j searle dawley,0,0.6666666666666666,1,801,0.7443464579991996,False,1,0,0,0.7903748750686646
+5abf11d45542997719eab660,A_all10,hotpotqa,bridge,Canada,Canada,canada,1,1.0,1,1102,0.7009973751846701,False,1,0,0,0.7542198339942843
+5ac11201554299294b21908c,A_all10,hotpotqa,bridge,Oakland County,Oakland County,oakland county,1,1.0,1,1397,0.8937132910359651,False,1,0,0,0.9924053340218961
+5ade063d5542995b365fabcd,A_all10,hotpotqa,bridge,Major League Soccer,Major League Soccer,major league soccer,1,1.0,1,1462,0.8433110001496971,False,1,0,0,0.9102106250356883
+5ab3a83d5542992ade7c6e08,A_all10,hotpotqa,bridge,The Daily Stormer,The Daily Stormer,daily stormer,1,1.0,1,1328,0.8735939159523696,False,1,0,0,0.9373447080142796
+5a79b525554299029c4b5f67,A_all10,hotpotqa,bridge,traditional music,Traditional music of the Andes,traditional music of andes,0,0.6666666666666666,1,1386,0.7099923749919981,False,1,0,0,0.7703034579753876
+5a8b77705542995d1e6f13aa,A_all10,hotpotqa,bridge,Sirius XM Holdings,Sirius XM,sirius xm,0,0.8,1,1187,0.7117744158022106,False,1,0,0,0.7431020829826593
+5a8aeadc55429950cd6afbe0,A_all10,hotpotqa,bridge,"January 14, 2010","January 14, 2010",january 14 2010,1,1.0,1,768,0.7917314579244703,False,1,0,0,0.8387167919427156
+5abd0296554299114383a1d1,A_all10,hotpotqa,bridge,1876,1876,1876,1,1.0,1,1530,0.7643658749293536,False,1,0,0,0.8311175419948995
+5ae4d0ff55429913cc204511,A_all10,hotpotqa,comparison,Greek Fire,Greek Fire,greek fire,1,1.0,1,1784,0.8202487090602517,False,1,0,0,0.888527916977182
+5ac07fff554299294b219006,A_all10,hotpotqa,comparison,tennis,Tennis,tennis,1,1.0,1,779,0.8433544579893351,False,1,0,0,0.8921591250691563
+5ab741005542992aa3b8c800,A_all10,hotpotqa,bridge,Robert Matthew Hurley,Bobby Hurley,bobby hurley,0,0.4,1,1519,0.7885395409539342,False,1,0,0,0.8323315000161529
+5abe4a365542993f32c2a0dc,A_all10,hotpotqa,bridge,more than 120 countries,120 countries,120 countries,0,0.6666666666666666,1,1966,0.8147021669428796,False,1,0,0,0.9217687090858817
+5ab6cebd55429954757d3378,A_all10,hotpotqa,bridge,hunt,Whaling,whaling,0,0.0,1,1361,0.8331442498601973,False,1,0,0,0.8993010830599815
+5abc219655429959677d6a1d,A_all10,hotpotqa,bridge,"the Vertigo series ""Preacher""",Preacher,preacher,0,0.5,1,1704,0.7729010418988764,False,1,0,0,0.8879654160700738
+5ac546975542993e66e8229a,A_all10,hotpotqa,bridge,1844,1844,1844,1,1.0,1,1253,1.00088333315216,False,1,0,0,1.0618122080340981
+5adf4da15542995534e8c780,A_all10,hotpotqa,bridge,Democratic,Democratic,democratic,1,1.0,1,1021,0.8995514579582959,False,1,0,0,1.012571708066389
+5a7f1d3c5542993067513639,A_all10,hotpotqa,bridge,Mercuria Energy Group Ltd,"Mercuria Energy Group Ltd, 2014",mercuria energy group ltd 2014,0,0.888888888888889,1,1691,0.9397384580224752,False,1,0,0,0.9986355411820114
+5ae3c71f5542991a06ce9a22,A_all10,hotpotqa,bridge,Mesopotamia,La Mesopotamia,la mesopotamia,0,0.6666666666666666,1,1063,0.7067846248392016,False,1,0,0,0.7501159589737654
+5a7e32905542991319bc943b,A_all10,hotpotqa,bridge,Curling,Curling,curling,1,1.0,1,1743,0.7992000409867615,False,1,0,0,0.918531582923606
+5a75462d5542996c70cfaed3,A_all10,hotpotqa,bridge,Edison Koon-hei Chen,Edison Chen,edison chen,0,0.8,1,909,0.8431974579580128,False,1,0,0,0.9008219160605222
+5a8effb55542997ba9cb317f,A_all10,hotpotqa,bridge,Matt Lucas,Matt Lucas,matt lucas,1,1.0,1,1357,0.7144260420463979,False,1,0,0,0.7768180000130087
+5abec66b5542997ec76fd360,A_all10,hotpotqa,bridge,A veteran World War I fighter pilot ace,Hermann Göring,hermann göring,0,0.0,1,1224,0.8740260840859264,False,1,0,0,0.9359229579567909
+5a9030ef5542995651fb50e4,A_all10,hotpotqa,bridge,American football,football,football,0,0.6666666666666666,1,1210,1.123438207898289,False,1,0,0,1.164476083824411
+5a762cf0554299109176e6a4,A_all10,hotpotqa,comparison,Bertalan Farkas,Hans Schlegel,hans schlegel,0,0.0,1,1423,0.7754021671134979,False,1,0,0,0.8402701248414814
+5ade1c9e55429939a52fe822,A_all10,hotpotqa,bridge,Saint-Domingue,Haiti,haiti,0,0.0,1,1427,1.0237543748226017,False,1,0,0,1.0811874580103904
+5abb1e1b5542992ccd8e7f19,A_all10,hotpotqa,comparison,Nobel Prize in Literature,Nobel Prize in Literature,nobel prize in literature,1,1.0,1,1268,0.8292065421119332,False,1,0,0,0.8976737919729203
+5a791ce955429974737f798e,A_all10,hotpotqa,bridge,Queensland,Queensland,queensland,1,1.0,1,1397,0.7877341657876968,False,1,0,0,0.8497399170883
+5ae67dba55429908198fa5f0,A_all10,hotpotqa,bridge,"48,982","Southaven, 48,982",southaven 48982,0,0.6666666666666666,1,1206,0.831385042052716,False,1,0,0,0.9044030420482159
+5a7ef6b35542994959419a94,A_all10,hotpotqa,bridge,Emilia-Romagna Region,Bologna,bologna,0,0.0,1,1012,1.1969343749806285,False,1,0,0,1.2547390419058502
+5ae5e8dc554299546bf82fbe,A_all10,hotpotqa,bridge,Hakim Abdullah Jamal,Hakim Abdullah Jamal,hakim abdullah jamal,1,1.0,1,1472,0.7179990001022816,False,1,0,0,0.7839675829745829
+5a89bbb05542992e4fca83a3,A_all10,hotpotqa,bridge,Nick Offerman,Nick Offerman,nick offerman,1,1.0,1,1274,0.8990443330258131,False,1,0,0,0.9560360831674188
+5adcf8155542990d50227d6a,A_all10,hotpotqa,bridge,Maria Brink,Maria Brink,maria brink,1,1.0,1,1253,0.8306421670131385,False,1,0,0,0.8872670829296112
+5a74feb75542996c70cfae6d,A_all10,hotpotqa,comparison,Ali Qushji,Ali Qushji,ali qushji,1,1.0,1,1536,0.9212608749512583,False,1,0,0,1.0064944999758154
+5ae32e125542991a06ce9946,A_all10,hotpotqa,bridge,"35,124",Boston,boston,0,0.0,1,1293,0.7834297919180244,False,1,0,0,0.8860383748542517
+5a8242c155429940e5e1a81d,A_all10,hotpotqa,bridge,Germany,Germany,germany,1,1.0,1,1389,0.8325230411719531,False,1,0,0,1.002268958138302
+5ab2acbc55429929539467d2,A_all10,hotpotqa,bridge,Laysan,Laysan,laysan,1,1.0,1,1327,0.8193117501214147,False,1,0,0,0.9133254170883447
+5abd7d0c55429924427fd010,A_all10,hotpotqa,bridge,Musicology,musicology,musicology,1,1.0,1,1685,0.8202520841732621,False,1,0,0,0.9379142080433667
+5ae6860e5542991bbc976112,A_all10,hotpotqa,bridge,"commentary on Isaac Newton's book ""Principia""","Translation and commentary on Newton's ""Principia""",translation and commentary on newtons principia,0,0.6666666666666666,1,1216,0.8843424171209335,False,1,0,0,0.9515590001828969
+5a849cc95542997175ce1efa,A_all10,hotpotqa,bridge,Boston,Boston,boston,1,1.0,1,1058,0.8817672918085009,False,1,0,0,0.920782458037138
+5ac1a04e5542991316484b63,A_all10,hotpotqa,comparison,no,No.,no,1,1.0,1,910,0.8486651671119034,False,1,0,0,0.9301690829452127
+5ade7a435542997c77adee3a,A_all10,hotpotqa,bridge,Mountbatten family,Mountbatten-Windsor,mountbattenwindsor,0,0.0,1,1375,0.9328756670001894,False,1,0,0,0.9854170000180602
+5a865e8a55429960ec39b67a,A_all10,hotpotqa,comparison,yes,No.,no,0,0.0,1,1431,0.7828555000014603,False,1,0,0,0.8325819589663297
+5adc0e0355429944faac2404,A_all10,hotpotqa,bridge,Sonic Mania,Sonic Mania,sonic mania,1,1.0,1,1243,0.7879905828740448,False,1,0,0,0.8464964581653476
+5a80ecea55429938b6142254,A_all10,hotpotqa,bridge,Queen In-hyun's Man,Queen In-hyun's Man,queen inhyuns man,1,1.0,1,1587,0.8875797081273049,False,1,0,0,0.9560575420036912
+5ae7cea355429952e35ea9c1,A_all10,hotpotqa,bridge,Netflix,Easy,easy,0,0.0,1,1624,0.745461291866377,False,1,0,0,0.8172860001213849
+5a77a44d5542997042120aba,A_all10,hotpotqa,bridge,Baldwin,Baldwin,baldwin,1,1.0,1,928,0.8846839170437306,False,1,0,0,0.951002208981663
+5a775f8a5542994aec3b72ba,A_all10,hotpotqa,bridge,Taylor Swift,Taylor Swift,taylor swift,1,1.0,1,2046,1.1126859590876848,False,1,0,0,1.181822834070772
+5a80870d5542992bc0c4a752,A_all10,hotpotqa,bridge,Matthew Ward Winer,Matthew Winer,matthew winer,0,0.8,1,1527,0.962408791994676,False,1,0,0,1.1220374170225114
+5ae4d7fc5542990ba0bbb16f,A_all10,hotpotqa,comparison,yes,Yes.,yes,1,1.0,1,1161,0.7435508749913424,False,1,0,0,0.8274947910103947
+5abe765a55429976d4830b1f,A_all10,hotpotqa,comparison,Amélie Simone Mauresmo,Ágnes Keleti,ágnes keleti,0,0.0,1,1220,0.8687360000330955,False,1,0,0,0.9392372500151396
+5a84f5195542994c784dda9d,A_all10,hotpotqa,bridge,Israeli Ambassador,Israeli Ambassador to the United States,israeli ambassador to united states,0,0.5714285714285715,1,1215,0.7700193750206381,False,1,0,0,0.8260027091018856
+5ab431e65542991751b4d6e2,A_all10,hotpotqa,bridge,"February 14, 1859","February 14, 1859",february 14 1859,1,1.0,1,1023,0.7981593329459429,False,1,0,0,0.829049542080611
+5ae71f06554299572ea54708,A_all10,hotpotqa,bridge,Ferdinand Magellan,Ferdinand Magellan,ferdinand magellan,1,1.0,1,1390,0.9162810421548784,False,1,0,0,0.9716013339348137
+5abdce1b5542993062266cfe,A_all10,hotpotqa,bridge,Hennepin County,Hennepin County,hennepin county,1,1.0,1,1948,0.7375635001808405,False,1,0,0,0.8033221249934286
+5a8c5eca554299240d9c213d,A_all10,hotpotqa,bridge,"three Macy's stores, Sears, Nordstrom, Bloomingdale's, and Saks Fifth Avenue","Macy's, Sears, Nordstrom, Bloomingdale's, Saks Fifth Avenue",macys sears nordstrom bloomingdales saks fifth avenue,0,0.8235294117647058,1,1905,1.0466225421987474,False,1,0,0,1.1112227078992873
+5a8c8f24554299653c1aa0ba,A_all10,hotpotqa,bridge,World War II,World War II,world war ii,1,1.0,1,1958,0.844994958024472,False,1,0,0,0.9198704578448087
+5ab972485542996be20204f6,A_all10,hotpotqa,bridge,1790,"John Ross, 1790",john ross 1790,0,0.5,1,1463,0.8810907080769539,False,1,0,0,0.9310174589045346
+5a778a8e5542992a6e59deca,A_all10,hotpotqa,bridge,William Fichtner,William Fichtner,william fichtner,1,1.0,1,1643,0.841254583094269,False,1,0,0,0.8844737089239061
+5ab285d1554299449642c8dd,A_all10,hotpotqa,comparison,United States,United States,united states,1,1.0,1,1055,0.9682070000562817,False,1,0,0,1.180085166124627
+5a78e49855429974737f78f3,A_all10,hotpotqa,bridge,560,560,560,1,1.0,1,1128,1.0635576250497252,False,1,0,0,1.1099934168159962
+5a72b3335542994cef4bc3dc,A_all10,hotpotqa,bridge,The Home Rule League,Irish Parliamentary Party,irish parliamentary party,0,0.0,1,1044,0.7953672921285033,False,1,0,0,0.8249626248143613
+5a82bc7455429940e5e1a926,A_all10,hotpotqa,bridge,"""Red Rock West""",Red Rock West,red rock west,1,1.0,1,952,0.8996602080296725,False,1,0,0,0.94905437505804
+5a77b0395542997042120ae1,A_all10,hotpotqa,bridge,Jessica Lange,"Jessica Lange, April 20, 1949",jessica lange april 20 1949,0,0.5714285714285715,1,1069,0.8708512501325458,False,1,0,0,0.935056040994823
+5a90b6985542990a984936c2,A_all10,hotpotqa,bridge,"""The Royal Family""",The Royal Family,royal family,1,1.0,1,1487,0.9767090419773012,False,1,0,0,1.0473967080470175
+5a8a833855429970aeb702fe,A_all10,hotpotqa,bridge,"2,664","2,664 rooms",2664 rooms,0,0.6666666666666666,1,1358,0.8186800421681255,False,1,0,0,0.8772074999287724
+5a7fd95d5542992e7d278dc5,A_all10,hotpotqa,bridge,Golden Globe,Golden Globe nomination,golden globe nomination,0,0.8,1,1072,0.7334217499010265,False,1,0,0,0.7897342080250382
+5ab1e36d554299449642c7f9,A_all10,hotpotqa,comparison,yes,Yes.,yes,1,1.0,1,969,0.6818212908692658,False,1,0,0,0.7232582499273121
+5adfff0755429925eb1afbce,A_all10,hotpotqa,bridge,"Rachel, Nevada","Rachel, Nevada",rachel nevada,1,1.0,1,3388,0.8080733329989016,False,1,0,0,0.8798132080119103
+5ab5e024554299494045f097,A_all10,hotpotqa,comparison,yes,Yes.,yes,1,1.0,1,1524,0.8569597918540239,False,1,0,0,0.9258142909966409
+5abfa2255542993fe9a41e18,A_all10,hotpotqa,comparison,no,Yes.,yes,0,0.0,1,933,0.6955916669685394,False,1,0,0,0.7516475829761475
+5a810506554299260e20a202,A_all10,hotpotqa,bridge,"January 4, 1976","January 4, 1976",january 4 1976,1,1.0,1,1222,0.8755138341803104,False,1,0,0,0.9274958330206573
+5a71231a5542994082a3e5c4,A_all10,hotpotqa,bridge,peach,Peach,peach,1,1.0,1,1147,0.7999259170610458,False,1,0,0,0.8479509172029793
+5a71717d5542994082a3e834,A_all10,hotpotqa,bridge,Larry Richard Drake,Larry Drake,larry drake,0,0.8,1,1438,0.7902392919640988,False,1,0,0,0.847007374977693
+5ab707d65542991d32223761,A_all10,hotpotqa,bridge,Pennsylvania's 18th congressional district,Pennsylvania's 18th congressional district,pennsylvanias 18th congressional district,1,1.0,1,1316,0.9737068749964237,False,1,0,0,1.0393201671540737
+5a74adb455429916b01641c6,A_all10,hotpotqa,comparison,The Ladder,"The Ladder, 1956",ladder 1956,0,0.6666666666666666,1,1859,1.2073517080862075,False,1,0,0,1.3498641250189394
+5abe34095542993f32c2a088,A_all10,hotpotqa,bridge,1874 until 1994,1874 until 1994,1874 until 1994,1,1.0,1,745,0.7487522081937641,False,1,0,0,0.7967916668858379
+5ab28c89554299340b525513,A_all10,hotpotqa,bridge,Reichsführer-SS,Reichsführer-SS,reichsführerss,1,1.0,1,936,0.8332485829014331,False,1,0,0,0.8981760409660637
+5ab626d555429953192ad279,A_all10,hotpotqa,bridge,lower Manhattan,Newark,newark,0,0.0,1,1750,0.6788860410451889,False,1,0,0,0.744416874833405
+5ab3589455429976abd1bc93,A_all10,hotpotqa,bridge,combination of a loop and a roll,combination of a loop and a roll,combination of loop and roll,1,1.0,1,1188,0.8353694169782102,False,1,0,0,0.8978150840848684
+5a7cc59c55429909bec767fb,A_all10,hotpotqa,bridge,15,15 mi,15 mi,0,0.6666666666666666,1,2155,0.9783024580683559,False,1,0,0,1.0488514581229538
+5ab827a555429934fafe6cf5,A_all10,hotpotqa,bridge,70 m and 90 m,70 m and 90 m events,70 m and 90 m events,0,0.9090909090909091,1,1391,0.8912065830081701,False,1,0,0,0.955586165888235
+5a8af1e255429950cd6afc28,A_all10,hotpotqa,bridge,Trent Alexander-Arnold,Trent Alexander-Arnold,trent alexanderarnold,1,1.0,1,1000,0.8623765828087926,False,1,0,0,0.9929433749057353
+5ac11ee45542997d64295a7d,A_all10,hotpotqa,comparison,Flying Padre,Flying Padre,flying padre,1,1.0,1,989,0.6355056250467896,False,1,0,0,0.6842645828146487
+5ae520315542993aec5ec152,A_all10,hotpotqa,bridge,Taylor Swift,Taylor Swift,taylor swift,1,1.0,1,1683,0.8071371249388903,False,1,0,0,0.8476006248965859
+5a8f68795542992414482ab5,A_all10,hotpotqa,bridge,Do Kyung-soo,Do Kyung-soo,do kyungsoo,1,1.0,1,1120,0.9521430840250105,False,1,0,0,1.0439015831798315
+5ae37e525542992e3233c42d,A_all10,hotpotqa,bridge,24 January 76 – 10 July 138,"Hadrian, 76-138 AD",hadrian 76138 ad,0,0.0,1,1543,1.0749386670067906,False,1,0,0,1.1162822500336915
+5ab849d955429916710eb017,A_all10,hotpotqa,bridge,11 November 1918,11 November 1918,11 november 1918,1,1.0,1,1146,0.8103865419980139,False,1,0,0,0.8583535840734839
+5ade51515542992fa25da745,A_all10,hotpotqa,bridge,report Hess's illegal May 1941 flight to Scotland,flew to Scotland,flew to scotland,0,0.36363636363636365,1,1279,1.1404888750985265,False,1,0,0,1.2185441660694778
+5ade02d05542997545bbbe0d,A_all10,hotpotqa,bridge,U.S. Army,"Joe Heck, U.S. Army",joe heck us army,0,0.6666666666666666,1,1665,0.7670534169301391,False,1,0,0,0.8210466250311583
+5ac41850554299194317390b,A_all10,hotpotqa,bridge,Dissection,Dissection,dissection,1,1.0,1,1450,0.7889140420593321,False,1,0,0,0.9261584160849452
+5a727e1b5542991f9a20c497,A_all10,hotpotqa,bridge,Shake It Off,"""Shake It Off""",shake it off,1,1.0,1,1671,1.0325299170799553,False,1,0,0,1.0983408340252936
+5a8d9de2554299068b959d62,A_all10,hotpotqa,comparison,mathematician,Mathematician,mathematician,1,1.0,1,1264,0.873268417082727,False,1,0,0,0.9644853330682963
+5a827ce155429940e5e1a8d7,A_all10,hotpotqa,comparison,Billie Jean King,Billie Jean King,billie jean king,1,1.0,1,1360,0.701048000017181,False,1,0,0,0.7436057499144226
+5ae5415055429908b63265b7,A_all10,hotpotqa,bridge,Downtown,Downtown,downtown,1,1.0,1,1256,0.7749879998154938,False,1,0,0,0.9377903749700636
+5ab5ec0a5542997d4ad1f250,A_all10,hotpotqa,bridge,650 locations,Approximately 650 locations,approximately 650 locations,0,0.8,1,1150,0.9231259161606431,False,1,0,0,0.9867807917762548
+5ae20427554299234fd04397,A_all10,hotpotqa,bridge,Suffolk,Suffolk County,suffolk county,0,0.6666666666666666,1,1429,0.8279812089167535,False,1,0,0,0.8872047080658376
+5adcd7325542994d58a2f6f6,A_all10,hotpotqa,bridge,2013,2013,2013,1,1.0,1,786,0.7417272920720279,False,1,0,0,0.7895726249553263
+5abace6b5542996cc5e49e99,A_all10,hotpotqa,bridge,Che Guevara,Che Guevara,che guevara,1,1.0,1,1488,0.7256813340354711,False,1,0,0,0.7774999579414725
+5ab64cfa55429953192ad2b7,A_all10,hotpotqa,comparison,N. Scott Momaday,Ellen Glasgow,ellen glasgow,0,0.0,1,1004,0.8791950000450015,False,1,0,0,1.1145233341958374
+5ae4bb1255429913cc2044e7,A_all10,hotpotqa,comparison,yes,Yes.,yes,1,1.0,1,1423,0.877301458036527,False,1,0,0,1.0554317079950124
+5abe2b0155429976d4830a83,A_all10,hotpotqa,bridge,26–30 August 1914,"Tannenberg, 26–30 August 1914",tannenberg 26–30 august 1914,0,0.8571428571428571,1,1656,0.8667171658016741,False,1,0,0,1.0708945419173688
+5ae0d52e554299603e418469,A_all10,hotpotqa,bridge,Douglas Jackson,Douglas Jackson,douglas jackson,1,1.0,1,1864,0.8515952080488205,False,1,0,0,0.9078266671858728
+5abc9fb055429959677d6ac9,A_all10,hotpotqa,bridge,Danish,Danish,danish,1,1.0,1,884,0.7124297500122339,False,1,0,0,0.7604605418164283
+5ac083b0554299294b21900d,A_all10,hotpotqa,comparison,cocktail,rum,rum,0,0.0,1,740,0.6399076250381768,False,1,0,0,0.6892285840585828
+5a8b3e985542995d1e6f131c,A_all10,hotpotqa,bridge,"It is based in Sandy Springs, Georgia","Sandy Springs, Georgia",sandy springs georgia,0,0.6,1,1435,0.8074192919302732,False,1,0,0,0.8753925419878215
+5a75f0ea5542994ccc91866c,A_all10,hotpotqa,bridge,The A41,A5117,a5117,0,0.0,1,1202,0.8338738749735057,False,1,0,0,0.8853387092240155
+5a7c6b6655429935c91b519a,A_all10,hotpotqa,bridge,town meeting legislative body,town meeting legislative body,town meeting legislative body,1,1.0,1,1159,0.7804447920061648,False,1,0,0,0.8449720831122249
+5ab295eb554299194fa93412,A_all10,hotpotqa,comparison,no,No.,no,1,1.0,1,1350,0.8171978751197457,False,1,0,0,0.8761937080416828
+5a7137dc5542994082a3e68a,A_all10,hotpotqa,bridge,The National Basketball Association's Rookie of the Year,Rookie of the Year Award,rookie of year award,0,0.6,1,767,0.7504325830377638,False,1,0,0,0.8115942908916622
+5a82d71555429966c78a6a94,A_all10,hotpotqa,comparison,yes,Yes.,yes,1,1.0,1,1363,0.8364388339687139,False,1,0,0,0.8946127500385046
+5abb7ea4554299642a094a96,A_all10,hotpotqa,comparison,1968,1968,1968,1,1.0,1,1303,0.7148480829782784,False,1,0,0,0.7656021669972688
+5a7f00b455429930675135f1,A_all10,hotpotqa,bridge,Alan Passaro,Alan Passaro,alan passaro,1,1.0,1,1149,0.7963915420696139,False,1,0,0,0.8374279998242855
+5ae153915542990adbacf752,A_all10,hotpotqa,comparison,William Michael Albert Broad,Billy Idol,billy idol,0,0.0,1,1182,0.7532080840319395,False,1,0,0,0.8222722499631345
+5a7bf3da5542996dd594b869,A_all10,hotpotqa,bridge,"September 5, 2017","September 5, 2017",september 5 2017,1,1.0,1,1543,0.8765877920668572,False,1,0,0,0.9747910830192268
+5abb4b4a5542993f40c73aea,A_all10,hotpotqa,bridge,University of California,University of California,university of california,1,1.0,1,1410,0.8852560000959784,False,1,0,0,0.9468023341614753
+5ae1f2f3554299234fd0435a,A_all10,hotpotqa,comparison,yes,Yes.,yes,1,1.0,1,1541,0.7617432500701398,False,1,0,0,0.8260479581076652
+5a8f0796554299458435d528,A_all10,hotpotqa,bridge,Eielson Air Force Base,Eielson Air Force Base,eielson air force base,1,1.0,1,1257,0.8514161249622703,False,1,0,0,0.9051399168092757
+5ae81b895542997ec272770c,A_all10,hotpotqa,bridge,1876,1890,1890,0,0.0,1,1430,0.8377115838229656,False,1,0,0,0.8876459158491343
+5ae0f6f5554299422ee99583,A_all10,hotpotqa,bridge,Warner Bros,Warner Bros. Records,warner bros records,0,0.8,1,1195,0.8539480830077082,False,1,0,0,0.9099509168881923
+5a7c6d98554299683c1c6304,A_all10,hotpotqa,bridge,Agent Carter,Agent Carter,agent carter,1,1.0,1,1161,0.934742416953668,False,1,0,0,0.9861505420412868
+5a83de04554299334474609f,A_all10,hotpotqa,bridge,as loud and dirty as possible,loud and dirty,loud and dirty,0,0.6666666666666666,1,1341,0.8062040419317782,False,1,0,0,0.9761398748960346
+5ab29c24554299449642c932,A_all10,hotpotqa,comparison,yes,Yes.,yes,1,1.0,1,1291,0.8250495418906212,False,1,0,0,0.8890901668928564
+5ae20c245542997283cd2367,A_all10,hotpotqa,bridge,South Asia and the Middle East,Henna,henna,0,0.0,1,1092,0.7741345001850277,False,1,0,0,0.8241477499250323
+5ac4efa85542991943173a04,A_all10,hotpotqa,comparison,Genesee River,Genesee River,genesee river,1,1.0,1,1488,0.9364075839985162,False,1,0,0,0.9894561250694096
+5ac385f8554299741d48a279,A_all10,hotpotqa,bridge,Alfred Preis,Alfred Preis,alfred preis,1,1.0,1,1260,0.7635182498488575,False,1,0,0,0.8346548748668283
+5ab4355555429942dd415ee3,A_all10,hotpotqa,bridge,"""Traumnovelle"" (""Dream Story"")","""Traumnovelle""",traumnovelle,0,0.5,1,1208,0.8599729589186609,False,1,0,0,1.058108165860176
+5add23d05542994734353871,A_all10,hotpotqa,comparison,to guard,Farm dogs and livestock guardians.,farm dogs and livestock guardians,0,0.0,1,1595,0.8727896250784397,False,1,0,0,1.0286942499224097
+5ab99a215542996be202056a,A_all10,hotpotqa,bridge,"Aberdeenshire, Scotland",Aberdeenshire,aberdeenshire,0,0.6666666666666666,1,1598,0.8797533330507576,False,1,0,0,0.9451387079898268
+5add15d15542994ed6169c70,A_all10,hotpotqa,bridge,The Allies of World War I,Entente Powers,entente powers,0,0.0,1,1148,0.7899305829778314,False,1,0,0,0.8522873329930007
+5ae5d82f554299546bf82f9a,A_all10,hotpotqa,bridge,3,Three,three,0,0.0,1,1828,0.8111414590384811,False,1,0,0,0.8649427080526948
+5ab29b07554299194fa93440,A_all10,hotpotqa,bridge,"Columbia, Maryland",Columbia,columbia,0,0.6666666666666666,1,2103,0.8844958748668432,False,1,0,0,0.9496834999881685
+5a88bedb554299206df2b35a,A_all10,hotpotqa,bridge,Thames,River Thames,river thames,0,0.6666666666666666,1,1138,0.685507541988045,False,1,0,0,0.9051982499659061
+5abfd3ba5542994516f4550a,A_all10,hotpotqa,comparison,Ross Case,Ross Case,ross case,1,1.0,1,953,0.8191534588113427,False,1,0,0,0.8718313330318779
+5a728b1c5542992359bc30e0,A_all10,hotpotqa,bridge,Jonghyun,Jonghyun,jonghyun,1,1.0,1,1557,0.8962782910093665,False,1,0,0,0.9637571249622852
+5a806aca5542996402f6a503,A_all10,hotpotqa,bridge,Orc characters,"Orc characters, March 2009",orc characters march 2009,0,0.6666666666666666,1,659,0.7301044159103185,False,1,0,0,0.7830528330523521
+5ae4bbf05542995ad6573e32,A_all10,hotpotqa,bridge,People v. Turner,People v. Turner,people v turner,1,1.0,1,1233,0.8438206249848008,False,1,0,0,0.9115668339654803
+5a8638945542994775f6072d,A_all10,hotpotqa,comparison,no,No.,no,1,1.0,1,1429,0.7196152079850435,False,1,0,0,0.760632875142619
+5ab3bcc55542992ade7c6e66,A_all10,hotpotqa,bridge,2002,2002 United States Senate election in Minnesota,2002 united states senate election in minnesota,0,0.25,1,1324,0.7559564579278231,False,1,0,0,0.855347708100453
+5ab7b0775542992aa3b8c83e,A_all10,hotpotqa,bridge,"Belfast, Northern Ireland",Belfast,belfast,0,0.5,1,879,0.9068036249373108,False,1,0,0,0.9615203328430653
+5abd68b45542993062266c77,A_all10,hotpotqa,bridge,Olympic distance runner,Olympian,olympian,0,0.0,1,1886,0.8372355420142412,False,1,0,0,0.9085437918547541
+5ac2a399554299218029dada,A_all10,hotpotqa,bridge,Kathleen O'Brien,Kathleen O'Brien,kathleen obrien,1,1.0,1,1183,0.9240475841797888,False,1,0,0,0.9748026670422405
+5a8f2fed55429918e830d1c7,A_all10,hotpotqa,bridge,rock and roll,rock and roll,rock and roll,1,1.0,1,1118,0.7690836670808494,False,1,0,0,0.8211271669715643
+5a80abb65542996402f6a5df,A_all10,hotpotqa,bridge,Mountain West Conference,Mountain West Conference,mountain west conference,1,1.0,1,1095,0.746807583142072,False,1,0,0,0.7973490420263261
+5a7fc8d05542992e7d278d86,A_all10,hotpotqa,bridge,"Lieutenant Colonel Iceal E. ""Gene"" Hambleton","Iceal ""Gene"" Hambleton",iceal gene hambleton,0,0.6666666666666666,1,1402,0.9015125408768654,False,1,0,0,0.9708166250493377
+5a8f45ca5542997ba9cb320e,A_all10,hotpotqa,comparison,documentary,Documentary film,documentary film,0,0.6666666666666666,1,1395,0.7003969999495894,False,1,0,0,0.765309042064473
+5a87aa135542996e4f3088b8,A_all10,hotpotqa,bridge,British,British,british,1,1.0,1,1409,0.7456755831371993,False,1,0,0,0.8064592920709401
+5ab29346554299545a2cf997,A_all10,hotpotqa,bridge,KXII,KXII,kxii,1,1.0,1,984,0.8154105830471963,False,1,0,0,0.8549246250186116
+5ae789615542997ec2727695,A_all10,hotpotqa,bridge,Martha Coolidge,Martha Coolidge,martha coolidge,1,1.0,1,1025,0.8554740829858929,False,1,0,0,0.9017517499160022
+5ac45b58554299076e296dad,A_all10,hotpotqa,comparison,Shanghai,Shanghai,shanghai,1,1.0,1,1676,0.7960003328043967,False,1,0,0,0.8658280000090599
+5ac43ddf5542995c82c4ad08,A_all10,hotpotqa,bridge,water,water,water,1,1.0,1,1306,0.824706083163619,False,1,0,0,0.8929560000542551
+5ae075455542993d6555eb59,A_all10,hotpotqa,comparison,yes,Yes,yes,1,1.0,1,1030,0.7506738330703229,False,1,0,0,0.7835687082260847
+5a7350585542992359bc32f9,A_all10,hotpotqa,bridge,melodic hard rock,melodic hard rock,melodic hard rock,1,1.0,1,1608,0.7472151659894735,False,1,0,0,0.7888973751105368
+5ae4b55455429913cc2044db,A_all10,hotpotqa,bridge,Scott Eastwood,Adam Beach,adam beach,0,0.0,1,1439,0.8085153750143945,False,1,0,0,0.9253071669954807
+5a8494b15542991dd0999d35,A_all10,hotpotqa,comparison,Allure is an American women’s beauty magazine,"Allure, 1991",allure 1991,0,0.25,1,1099,0.7372375000268221,False,1,0,0,0.8056546670850366
+5abf16965542993fe9a41dd3,A_all10,hotpotqa,bridge,the world,New York City,new york city,0,0.0,1,853,0.841034583048895,False,1,0,0,0.9458142910152674
+5ae60426554299546bf83019,A_all10,hotpotqa,bridge,BraveStarr,BraveStarr,bravestarr,1,1.0,1,1210,0.869920042110607,False,1,0,0,0.9259058330208063
+5ae226755542996483e64906,A_all10,hotpotqa,comparison,LNW-80,"LNW-80, 1982",lnw80 1982,0,0.6666666666666666,1,1414,0.9072868751827627,False,1,0,0,0.9662133750971407
+5a809b575542996402f6a59c,A_all10,hotpotqa,bridge,Dusty Dvoracek,Dusty Dvoracek,dusty dvoracek,1,1.0,1,536,0.794692459050566,False,1,0,0,0.832355875056237
+5ae28058554299495565da90,A_all10,hotpotqa,bridge,1958,"Troy Denning, 1958",troy denning 1958,0,0.5,1,1201,0.8357239582110196,False,1,0,0,1.0905096670612693
+5ae7ff745542994a481bbe6e,A_all10,hotpotqa,bridge,16 March 1987,1987,1987,0,0.5,1,1728,1.172159624984488,False,1,0,0,1.2294612918049097
+5a77c74155429967ab105291,A_all10,hotpotqa,comparison,"Vib Gyor was a band that was formed in Leeds, England.",Vib Gyor,vib gyor,0,0.33333333333333337,1,998,0.6781058330088854,False,1,0,0,0.8199067080859095
+5ab6c47e55429954757d3368,A_all10,hotpotqa,bridge,"University of Oxford, England",University of Oxford,university of oxford,0,0.8571428571428571,1,1206,0.7688603331334889,False,1,0,0,0.8127675000578165
+5a8a7d2b55429930ff3c0dfc,A_all10,hotpotqa,comparison,no,No.,no,1,1.0,1,1319,0.7045006661210209,False,1,0,0,0.7620549579150975
+5a7bbc59554299294a54aaa9,A_all10,hotpotqa,comparison,Costa,Albert Costa,albert costa,0,0.6666666666666666,1,1271,0.9935426251031458,False,1,0,0,1.0460299579426646
+5a89f58f5542992e4fca84af,A_all10,hotpotqa,bridge,Borwick railway station,Borwick,borwick,0,0.5,1,1557,0.7796106250025332,False,1,0,0,0.8348383328411728
+5ae5db98554299546bf82fa6,A_all10,hotpotqa,bridge,1.7 billion,Joseph Michael Graceffa,joseph michael graceffa,0,0.0,1,1542,0.8324319580569863,False,1,0,0,1.0233308339957148
+5ac160bb5542994d76dccdfb,A_all10,hotpotqa,bridge,Southern Progress Corporation,Sunset Publishing Corporation,sunset publishing corporation,0,0.3333333333333333,1,1196,0.9125705829355866,False,1,0,0,0.9675331669859588
+5a7a33205542996a35c1712f,A_all10,hotpotqa,bridge,Province of New York,Province of New Jersey,province of new jersey,0,0.75,1,1681,0.7376670420635492,False,1,0,0,0.8597837910056114
+5a89df265542992e4fca840d,A_all10,hotpotqa,comparison,Dick Smith Super-80,"Dick Smith Super-80, 1981",dick smith super80 1981,0,0.8571428571428571,1,1133,0.867759833810851,False,1,0,0,0.9354657079093158
+5ae3dfb05542992e3233c490,A_all10,hotpotqa,bridge,Jacques Dominique Wilkins,Dominique Wilkins,dominique wilkins,0,0.8,1,1437,0.9903936670161784,False,1,0,0,1.146132041933015
+5a837121554299123d8c2128,A_all10,hotpotqa,comparison,"Kangpenqing (also Gang Benchhen) is a mountain in the Baiku Himalayas of Tibet, China.",Kangpenqing,kangpenqing,0,0.15384615384615385,1,1135,0.8969783328939229,False,1,0,0,0.9538389998488128
+5a77b1a75542992a6e59df8d,A_all10,hotpotqa,bridge,"Truman W. ""True"" Williams","Truman W. ""True"" Williams",truman w true williams,1,1.0,1,1492,0.8656779578886926,False,1,0,0,0.9530162501614541
+5a7c0dab5542997c3ec972d2,A_all10,hotpotqa,bridge,IFBB professional bodybuilding,Ms. Olympia,ms olympia,0,0.0,1,1729,0.8190153748728335,False,1,0,0,0.8828683330211788
+5ade15f35542997545bbbe47,A_all10,hotpotqa,bridge,Steve Jobs,Chrisann Brennan,chrisann brennan,0,0.0,1,1137,0.8935117498040199,False,1,0,0,0.9450456248596311
+5ac5632e5542993e66e823d9,A_all10,hotpotqa,comparison,by,Yes.,yes,0,0.0,1,1277,0.6877817919012159,False,1,0,0,0.7480369580443949
+5ab72b5c5542993667793f63,A_all10,hotpotqa,bridge,American,United States,united states,0,0.0,1,1446,0.8083730838261545,False,1,0,0,0.8595283750910312
+5ae4c35c55429913cc2044fb,A_all10,hotpotqa,bridge,2013,2013,2013,1,1.0,1,1469,0.7186315420549363,False,1,0,0,0.7545927080791444
+5a8284b555429954d2e2eb5f,A_all10,hotpotqa,bridge,"1,467 rooms","1,467 rooms",1467 rooms,1,1.0,1,1221,1.0394280839245766,False,1,0,0,1.1430019158869982
+5a777ca855429949eeb29e6a,A_all10,hotpotqa,comparison,Walt Disney,Walt Disney Pictures,walt disney pictures,0,0.8,1,1373,0.7980914160143584,False,1,0,0,0.9633762079756707
+5ae1dac95542997283cd229b,A_all10,hotpotqa,bridge,SEAL Team Six,SEAL Team Six,seal team six,1,1.0,1,1210,0.8166650838684291,False,1,0,0,0.8764718750026077
+5a808f3f5542992097ad2ffd,A_all10,hotpotqa,bridge,Great Northern Railway,BNSF Railway,bnsf railway,0,0.4,1,3025,0.8122277911752462,False,1,0,0,0.8794568749144673
+5ac009bf5542997d642959a7,A_all10,hotpotqa,bridge,Edward R. Murrow,Washington Agricultural College,washington agricultural college,0,0.0,1,937,0.7501571248285472,False,1,0,0,0.7870190830435604
+5ae6a5d15542991bbc97615d,A_all10,hotpotqa,bridge,24800 mi,24800 mi,24800 mi,1,1.0,1,1131,0.8014785000123084,False,1,0,0,0.9042453328147531
+5ab8111c5542991d3222382b,A_all10,hotpotqa,bridge,"England, Scotland, and Ireland","England, Scotland, and Ireland",england scotland and ireland,1,1.0,1,1030,0.9480166670400649,False,1,0,0,1.049777374835685
+5ab3c7df55429969a97a81be,A_all10,hotpotqa,comparison,Shijiazhuang,Shijiazhuang,shijiazhuang,1,1.0,1,237,0.7867291669826955,False,1,0,0,0.8106522909365594
+5ae682c45542995703ce8b6f,A_all10,hotpotqa,bridge,Hopeless Records,Hopeless Records,hopeless records,1,1.0,1,1931,0.9192017910536379,False,1,0,0,0.9767165831290185
+5a7b542455429927d897bf92,A_all10,hotpotqa,bridge,Corps of Discovery,Lewis and Clark Expedition,lewis and clark expedition,0,0.0,1,1229,1.0124624168965966,False,1,0,0,1.1430735001340508
+5ade00855542997dc7907118,A_all10,hotpotqa,bridge,New York Shakespeare Festival,New York Shakespeare Festival,new york shakespeare festival,1,1.0,1,1511,0.7904796248767525,False,1,0,0,0.9175747090484947
+5adfd0d455429942ec259b4d,A_all10,hotpotqa,bridge,The Andy Williams Christmas Album,We Need a Little Christmas,we need little christmas,0,0.25,1,1383,0.8425357912201434,False,1,0,0,0.9043677500449121
+5a7615fb5542992db9473727,A_all10,hotpotqa,bridge,"""Carmen"", perhaps the most famous ""opéra comique"", is a tragedy",tragedy,tragedy,0,0.2222222222222222,1,1084,0.7059048330411315,False,1,0,0,0.7574607499409467
+5a8747915542994775f607bb,A_all10,hotpotqa,bridge,Dame Eileen June Atkins,Eileen Atkins,eileen atkins,0,0.6666666666666666,1,1042,0.7524473748635501,False,1,0,0,0.7881674158852547
+5a8b34705542995d1e6f130d,A_all10,hotpotqa,bridge,Switzerland,Denmark,denmark,0,0.0,1,1704,0.8259751668665558,False,1,0,0,0.9199645409826189
+5ae7eb43554299540e5a5695,A_all10,hotpotqa,bridge,Texas's 27th congressional district,Texas's 27th congressional district,texass 27th congressional district,1,1.0,1,1675,0.8913768751081079,False,1,0,0,0.9520344589836895
+5abb8a9b5542996cc5e4a016,A_all10,hotpotqa,comparison,Philip José Farmer,Philip José Farmer,philip josé farmer,1,1.0,1,1275,0.9318949999287724,False,1,0,0,0.9956491249613464
+5ab5ac345542992aa134a37f,A_all10,hotpotqa,bridge,"Frederick I, Elector of Saxony","Frederick I, Elector of Saxony, December 2, 1409",frederick i elector of saxony december 2 1409,0,0.7692307692307693,1,1367,1.3272349168546498,False,1,0,0,1.387832332868129
+5a80ddc555429938b6142224,A_all10,hotpotqa,bridge,Stephen Sondheim,Into the Woods by Stephen Sondheim,into woods by stephen sondheim,0,0.5714285714285715,1,1768,0.8287982079200447,False,1,0,0,0.9081356669776142
+5ab7f7465542993667794071,A_all10,hotpotqa,bridge,British Bristol Olympus turbojet,Bristol Olympus turbojet,bristol olympus turbojet,0,0.8571428571428571,1,1037,0.8495032920036465,False,1,0,0,0.998960749944672
+5a8979f4554299669944a52e,A_all10,hotpotqa,bridge,Ann,Ann,ann,1,1.0,1,1041,0.8323082090355456,False,1,0,0,0.941455916967243
+5a8bd2965542997f31a41dd1,A_all10,hotpotqa,comparison,no,No.,no,1,1.0,1,1230,0.8402747090440243,False,1,0,0,0.9023782499134541
+5a8da2b05542994ba4e3dcdc,A_all10,hotpotqa,bridge,Romantic,Romantic era,romantic era,0,0.6666666666666666,1,978,0.8053464170079678,False,1,0,0,0.8587021250277758
+5ac4f9db55429924173fb532,A_all10,hotpotqa,comparison,genus,genus,genus,1,1.0,1,967,0.7336589591577649,False,1,0,0,0.7844842090271413
+5a8cee9b554299441c6b9f87,A_all10,hotpotqa,bridge,GE Appliances,GE Appliances,ge appliances,1,1.0,1,1190,0.8827927501406521,False,1,0,0,0.9354333330411464
+5adfad2b554299603e41835c,A_all10,hotpotqa,bridge,Kenny Young,Kenny Young,kenny young,1,1.0,1,1148,0.7612314999569207,False,1,0,0,0.8213863340206444
+5a8220db5542995ce29dccc1,A_all10,hotpotqa,bridge,Rose Mary Woods,Rose Mary Woods,rose mary woods,1,1.0,1,1297,0.7497519589960575,False,1,0,0,0.887872040970251
+5ab4774d5542991751b4d781,A_all10,hotpotqa,bridge,"In Crash, there is no betting, as in Brag",Brag,brag,0,0.19999999999999998,1,990,0.7802256250288337,False,1,0,0,0.8324029580689967
+5add56ad5542992200553abf,A_all10,hotpotqa,bridge,Beau Rivage,Beau Rivage,beau rivage,1,1.0,1,1952,1.4230542499572039,False,1,0,0,1.4772397079505026
+5ab44ab25542991779162c58,A_all10,hotpotqa,comparison,board game,Camel racing board game; Outrage! board game.,camel racing board game outrage board game,0,0.4444444444444445,1,1327,1.303348584100604,False,1,0,0,1.3624206250533462
+5a8b057255429971feec4611,A_all10,hotpotqa,bridge,Wolf Creek,Coffin Rock,coffin rock,0,0.0,1,1020,0.7572292499244213,False,1,0,0,0.8022329160012305
+5ae4be5c5542995ad6573e3a,A_all10,hotpotqa,bridge,Buck Owens,Gene Watson,gene watson,0,0.0,1,1087,1.2221223330125213,False,1,0,0,1.2824360828381032
+5abaf4535542996cc5e49f35,A_all10,hotpotqa,bridge,Boulder High School,"Boulder High School, 2013",boulder high school 2013,0,0.8571428571428571,1,1550,1.3688327500130981,False,1,0,0,1.4388640420511365
+5adefcf15542995ec70e8f4c,A_all10,hotpotqa,bridge,centre-back,Defender,defender,0,0.0,1,1232,0.7799421669915318,False,1,0,0,0.8287517500575632
+5a883afc5542994846c1ce48,A_all10,hotpotqa,bridge,Chicago,Chicago,chicago,1,1.0,1,1676,0.7049231659621,False,1,0,0,0.7769366668071598
+5a721e0e55429971e9dc928d,A_all10,hotpotqa,comparison,Duke University,"Tufts University, 1852",tufts university 1852,0,0.4,1,1541,0.8530005421489477,False,1,0,0,0.9273747499100864
+5ab66e1355429954757d32b2,A_all10,hotpotqa,comparison,no,No.,no,1,1.0,1,852,0.7985287918709219,False,1,0,0,0.9588549169711769
+5a7fa08d55429969796c1af7,A_all10,hotpotqa,comparison,Drunter und Drüber is a multiplayer board game invented by Klaus Teuber,No.,no,0,0.0,1,777,0.7172215417958796,False,1,0,0,0.8037529578432441
+5ae8202255429952e35eaa3a,A_all10,hotpotqa,bridge,Comme des Garçons,Comme des Garçons,comme des garçons,1,1.0,1,1121,0.7857875418849289,False,1,0,0,0.8524564171675593
+5ab57759554299637185c5a5,A_all10,hotpotqa,bridge,the liberal revolutions of 1848,liberal revolutions of 1848,liberal revolutions of 1848,1,1.0,1,1658,1.3901647089514881,False,1,0,0,1.455553124891594
+5ab96c93554299743d22eb63,A_all10,hotpotqa,comparison,Ezhou,Ezhou,ezhou,1,1.0,1,1363,0.7693019579164684,False,1,0,0,0.8366460409015417
+5ae2d8fb55429928c42394fa,A_all10,hotpotqa,bridge,Brig Gen Augustine Warner Robins,Brig Gen Augustine Warner Robins,brig gen augustine warner robins,1,1.0,1,921,0.7782367919571698,False,1,0,0,0.832649625139311
+5ae2e61455429928c423953e,A_all10,hotpotqa,bridge,Marx Brothers film,Marx Brothers,marx brothers,0,0.8,1,1468,1.0091847078874707,False,1,0,0,1.0544887918513268
+5ac0aa595542992a796ded5a,A_all10,hotpotqa,bridge,Ariel Ramírez,Ariel Ramírez,ariel ramírez,1,1.0,1,1496,0.8673477498814464,False,1,0,0,0.9428832090925425
+5abcf46255429959677d6b6b,A_all10,hotpotqa,bridge,Rhode Island,Rhode Island,rhode island,1,1.0,1,1268,0.7395973328966647,False,1,0,0,0.8689831248484552
+5ac2ab9455429967731025f0,A_all10,hotpotqa,bridge,Best Actor in 2013,Golden Calf for Best Actor,golden calf for best actor,0,0.4444444444444445,1,2003,0.8460482500959188,False,1,0,0,0.917748959036544
+5a8f4c8d554299458435d5a3,A_all10,hotpotqa,bridge,more than 70 countries,70 countries,70 countries,0,0.6666666666666666,1,1046,0.8176648749504238,False,1,0,0,0.8691993341781199
+5a7717635542994aec3b71e3,A_all10,hotpotqa,bridge,Wayne Conley,Kim Bass,kim bass,0,0.0,1,1182,0.7992761668283492,False,1,0,0,0.8510865839198232
+5a89019a5542995153361259,A_all10,hotpotqa,bridge,Japanese,Japan,japan,0,0.0,1,1072,0.798317207954824,False,1,0,0,0.8608888329472393
+5a849c135542992a431d1a7a,A_all10,hotpotqa,bridge,"67,575","67,575",67575,1,1.0,1,1655,0.8206458748318255,False,1,0,0,0.8768672910518944
+5addf3d65542990dbb2f7f0e,A_all10,hotpotqa,comparison,no,Yes.,yes,0,0.0,1,812,0.8921914170496166,False,1,0,0,1.0421775840222836
+5a802b595542995d8a8ddf51,A_all10,hotpotqa,bridge,D-Day,D-Day,dday,1,1.0,1,1320,0.8262755409814417,False,1,0,0,0.9320569580886513
+5a7e5ec25542991319bc947a,A_all10,hotpotqa,comparison,Květa Peschke,Květa Peschke,květa peschke,1,1.0,1,889,0.8960358330514282,False,1,0,0,0.9401694999542087
+5a7dbc175542995ed0d1666b,A_all10,hotpotqa,bridge,Anatoly Vasilyevich Lunacharsky,Anatoly Lunacharsky,anatoly lunacharsky,0,0.8,1,902,0.7632841251324862,False,1,0,0,0.8149949579965323
+5abe953b5542993f32c2a170,A_all10,hotpotqa,bridge,superhero roles as the Marvel Comics,Captain America,captain america,0,0.0,1,1304,0.9102718331851065,False,1,0,0,0.9805641658604145
+5a7521c55542993748c897c6,A_all10,hotpotqa,comparison,Burwash Mine,"Burwash Mine, 1935",burwash mine 1935,0,0.8,1,1549,0.994838333921507,False,1,0,0,1.0492185419425368
+5a8591715542994c784ddb27,A_all10,hotpotqa,bridge,"Tai Frasier in ""Clueless""","Tai Frasier in ""Clueless"" (1995)",tai frasier in clueless 1995,0,0.888888888888889,1,1498,0.8086910410784185,False,1,0,0,0.8712701248005033
+5a82fcbd55429954d2e2ebe8,A_all10,hotpotqa,bridge,Maria Szraiber,Maria Szraiber,maria szraiber,1,1.0,1,1094,0.8618322080001235,False,1,0,0,0.8973087500780821
+5abce7d755429959677d6b3a,A_all10,hotpotqa,bridge,Los Angeles,"Los Angeles, 1983",los angeles 1983,0,0.8,1,1355,0.7773075420409441,False,1,0,0,0.8556035000365227
+5ab9535a5542996be202047e,A_all10,hotpotqa,bridge,ten,Ten episodes,ten episodes,0,0.6666666666666666,1,1335,1.0480606250930578,False,1,0,0,1.1124412501230836
+5ae1faf15542997f29b3c1e3,A_all10,hotpotqa,bridge,1919,1919,1919,1,1.0,1,1141,0.7161641248967499,False,1,0,0,0.7748016249388456
+5a7f22005542993067513656,A_all10,hotpotqa,comparison,Jon Hume,Jon Hume,jon hume,1,1.0,1,1105,0.8628654580097646,False,1,0,0,0.9263603750150651
+5a8a231a55429930ff3c0cb4,A_all10,hotpotqa,bridge,North Dakota and Minnesota,North Dakota and Minnesota,north dakota and minnesota,1,1.0,1,888,0.8034633339848369,False,1,0,0,0.8515922501683235
+5ae37d265542994393b9e6e7,A_all10,hotpotqa,bridge,Tamara Ecclestone,Tamara Ecclestone,tamara ecclestone,1,1.0,1,1283,0.831685374956578,False,1,0,0,0.9296714579686522
+5a8e83545542990e94052b28,A_all10,hotpotqa,bridge,"Detroit, Michigan","Detroit, Michigan",detroit michigan,1,1.0,1,1683,0.890724082943052,False,1,0,0,0.9562582080252469
+5ac5188255429924173fb5a3,A_all10,hotpotqa,bridge,"3,000","over 3,000 people",over 3000 people,0,0.5,1,1466,0.8530001668259501,False,1,0,0,0.9145540839526802
+5a7351785542994cef4bc539,A_all10,hotpotqa,bridge,erotic thriller film,Film,film,0,0.5,1,1509,1.0747154159471393,False,1,0,0,1.133131792070344
+5a74f63e5542993748c89758,A_all10,hotpotqa,bridge,Don Bluth,Don Bluth,don bluth,1,1.0,1,1773,0.8794657499529421,False,1,0,0,0.9501856251154095
+5a8a03245542992e4fca84d5,A_all10,hotpotqa,bridge,singer,Singer,singer,1,1.0,1,1186,1.0444670000579208,False,1,0,0,1.097726499894634
+5abf8e135542990832d3a14f,A_all10,hotpotqa,bridge,Daniel Ricciardo,Daniel Ricciardo,daniel ricciardo,1,1.0,1,1668,1.3221703749150038,False,1,0,0,1.3999288328923285
+5ab5d6155542997d4ad1f1fa,A_all10,hotpotqa,bridge,Deep Purple,Deep Purple,deep purple,1,1.0,1,2014,0.8950235839001834,False,1,0,0,1.0093694580718875
+5ab9379a554299753720f79d,A_all10,hotpotqa,comparison,The University of New South Wales,"University of New South Wales, 1949",university of new south wales 1949,0,0.9090909090909091,1,1389,0.7131317500025034,False,1,0,0,0.8327064579352736
+5ab997ad554299131ca4238c,A_all10,hotpotqa,bridge,Hindustani classical vocalist,"L. Subramaniam, violinist",l subramaniam violinist,0,0.0,1,1107,0.8839208749122918,False,1,0,0,0.9408807919826359
+5ae75a4c5542997b22f6a6f1,A_all10,hotpotqa,bridge,The Itchy & Scratchy Show,Krusty the Clown,krusty clown,0,0.0,1,1739,0.8880032498855144,False,1,0,0,0.9565000000875443
+5a7fc70155429969796c1b59,A_all10,hotpotqa,bridge,AngloGold Ashanti,AngloGold Ashanti,anglogold ashanti,1,1.0,1,1047,0.7734558749943972,False,1,0,0,0.8327309158630669
+5a8f53ad5542992414482a50,A_all10,hotpotqa,bridge,1944,1944,1944,1,1.0,1,1846,0.8110387090127915,False,1,0,0,0.8796616250183433
+5a7c6753554299683c1c62f9,A_all10,hotpotqa,bridge,Girls' Generation,Girls' Generation,girls generation,1,1.0,1,1256,0.83721649996005,False,1,0,0,0.9027800420299172
+5a89706055429951533612f9,A_all10,hotpotqa,bridge,Saint Louis County,Saint Louis County,saint louis county,1,1.0,1,1622,0.7753838750068098,False,1,0,0,0.8419879160355777
+5a8a3e745542996c9b8d5e70,A_all10,hotpotqa,bridge,Arena of Khazan,Arena of Khazan,arena of khazan,1,1.0,1,1146,0.847802208038047,False,1,0,0,0.8953581252135336
+5ae608715542992663a4f244,A_all10,hotpotqa,bridge,Steven Wilson,Steven Wilson,steven wilson,1,1.0,1,1074,0.710355999879539,False,1,0,0,0.7783463329542428
+5a7dbb605542997cc2c47486,A_all10,hotpotqa,bridge,5249,5249,5249,1,1.0,1,738,0.85052345902659,False,1,0,0,0.9037083750590682
+5a76a0005542993569682c64,A_all10,hotpotqa,comparison,John Alan Lasseter,John Lasseter,john lasseter,0,0.8,1,1586,0.7956646669190377,False,1,0,0,0.8516917089000344
+5a90984f55429933b8a20578,A_all10,hotpotqa,bridge,96,96 unsolved murders,96 unsolved murders,0,0.5,1,1517,0.8017746661789715,False,1,0,0,0.8709823340177536
+5ae5e0a6554299546bf82fa9,A_all10,hotpotqa,bridge,1922,1922,1922,1,1.0,1,981,0.764397667022422,False,1,0,0,0.8012405829504132
+5a8701b3554299211dda2b9a,A_all10,hotpotqa,bridge,World Health Organization,World Health Organization,world health organization,1,1.0,1,1136,0.9402832081541419,False,1,0,0,0.9978107081260532
+5a7f89c75542994857a76775,A_all10,hotpotqa,bridge,German,German,german,1,1.0,1,1514,0.7671919171698391,False,1,0,0,0.8432096249889582
+5ae55ed15542992663a4f1ea,A_all10,hotpotqa,bridge,valley of the hazels,valley of the hazels,valley of hazels,1,1.0,1,1144,0.7952051248867065,False,1,0,0,0.8481062499340624
+5ae48d1755429913cc204499,A_all10,hotpotqa,bridge,Tom Ewell,Tom Ewell,tom ewell,1,1.0,1,1067,0.7993013330269605,False,1,0,0,0.8601232499349862
+5ae765185542995703ce8c0f,A_all10,hotpotqa,bridge,XVideos,XVideos,xvideos,1,1.0,1,844,0.7353500830940902,False,1,0,0,0.7680620830506086
+5ae3fd595542995dadf24292,A_all10,hotpotqa,bridge,Thriller,Thriller,thriller,1,1.0,1,1325,0.9486679590772837,False,1,0,0,1.035814416129142
+5a7625e8554299109176e66a,A_all10,hotpotqa,bridge,1865,1865,1865,1,1.0,1,1026,1.0779925000388175,False,1,0,0,1.1755092081148177
+5ab266b5554299340b5254b4,A_all10,hotpotqa,bridge,Citizens for a Sound Economy,Citizens for a Sound Economy,citizens for sound economy,1,1.0,1,2797,0.9980473751202226,False,1,0,0,1.0517282909713686
+5a8edb5c55429917b4a5bde9,A_all10,hotpotqa,bridge,47 years,47 years,47 years,1,1.0,1,1301,0.967101041926071,False,1,0,0,1.1212436249479651
+5a8c92dd554299653c1aa0c4,A_all10,hotpotqa,comparison,Big Pig,Big Pig,big pig,1,1.0,1,1137,0.8430695000570267,False,1,0,0,0.9707927079871297
+5ac132a755429964131be17c,A_all10,hotpotqa,bridge,"Norwood, Massachusetts",Norwood,norwood,0,0.6666666666666666,1,1039,0.6463126670569181,False,1,0,0,0.6961581250652671
+5ab9ddaa5542994dbf019873,A_all10,hotpotqa,bridge,Lord Gort,"Field Marshal John Standish Surtees Prendergast Vereker, 6th Viscount Gort",field marshal john standish surtees prendergast vereker 6th viscount gort,0,0.16666666666666669,1,1588,0.8938605841249228,False,1,0,0,0.9541578749194741
+5a8ea7f25542995085b37468,A_all10,hotpotqa,comparison,yes,California,california,0,0.0,1,1293,0.8917064999695867,False,1,0,0,1.0296800001524389
+5a835c9f5542992ef85e228a,A_all10,hotpotqa,bridge,Continental Army,Continental Army,continental army,1,1.0,1,1418,1.0434096669778228,False,1,0,0,1.1522973328828812
+5ac3e5de554299204fd21ebc,A_all10,hotpotqa,bridge,25 million,25 million records,25 million records,0,0.8,1,1356,0.8709927499294281,False,1,0,0,0.9260368749964982
+5a8782a25542993e715abf95,A_all10,hotpotqa,comparison,Roth v. United States,"Roth v. United States, 1957",roth v united states 1957,0,0.888888888888889,1,1332,0.9763751251157373,False,1,0,0,1.047368915984407
+5a88a5645542997e5c09a679,A_all10,hotpotqa,comparison,Take It Easy,"Personal Preference, 1987",personal preference 1987,0,0.0,1,1416,0.7758631671313196,False,1,0,0,0.8437145000789315
+5ae6316d5542996de7b71b87,A_all10,hotpotqa,bridge,Ricard Rubio i Vives,Ricky Rubio,ricky rubio,0,0.3333333333333333,1,1697,0.9491083328612149,False,1,0,0,1.0109063750132918
+5ac1c18855429964131be279,A_all10,hotpotqa,bridge,American,American,american,1,1.0,1,1473,0.7788134168367833,False,1,0,0,0.8449275000020862
+5a7dc2185542990b8f503a7b,A_all10,hotpotqa,bridge,Travis County,Travis County,travis county,1,1.0,1,1076,0.6679467919748276,False,1,0,0,0.722122750012204
+5ab1f13e554299449642c81c,A_all10,hotpotqa,bridge,aired on PBS stations,PBS,pbs,0,0.4,1,1541,0.9224725421518087,False,1,0,0,0.9728139170911163
+5adf34d35542993a75d26425,A_all10,hotpotqa,bridge,"Gerard ""Gerry"" Adams",Gerry Adams,gerry adams,0,0.8,1,1052,0.6583828330039978,False,1,0,0,0.7217437499202788
+5ab2e3a15542992953946893,A_all10,hotpotqa,bridge,New Jersey,New Jersey,new jersey,1,1.0,1,1308,0.8424936248920858,False,1,0,0,0.9042488751001656
+5a8765ad5542996e4f3087cf,A_all10,hotpotqa,comparison,Robert Florey,Robert Florey,robert florey,1,1.0,1,902,0.8136670000385493,False,1,0,0,0.8569082501344383
+5a90bb4e55429916514e7536,A_all10,hotpotqa,bridge,1927,1927,1927,1,1.0,1,650,0.8175311658997089,False,1,0,0,0.8567322089802474
+5a75da235542992db94736f9,A_all10,hotpotqa,bridge,Francis Schaeffer,Francis Schaeffer,francis schaeffer,1,1.0,1,1287,0.8654153749812394,False,1,0,0,0.9294692080002278
+5a86141f5542996432c571a5,A_all10,hotpotqa,bridge,Harmony Korine,Harmony Korine,harmony korine,1,1.0,1,871,0.7696522499900311,False,1,0,0,0.8054071250371635
+5a77cb5e55429967ab1052a7,A_all10,hotpotqa,bridge,Kodos,Kodos,kodos,1,1.0,1,1575,0.8489634168799967,False,1,0,0,0.9781476249918342
+5a86ed6155429960ec39b6d9,A_all10,hotpotqa,bridge,1966,1966,1966,1,1.0,1,2341,0.7403292080853134,False,1,0,0,0.8565153339877725
+5a7b89a3554299294a54a9e3,A_all10,hotpotqa,bridge,25 million copies,25 million copies,25 million copies,1,1.0,1,1916,0.7663882500492036,False,1,0,0,0.8303246661089361
+5ab1dcab5542993be8fa985e,A_all10,hotpotqa,bridge,Marie,Marie,marie,1,1.0,1,1057,0.6146442499011755,False,1,0,0,0.667662417050451
+5a7c38c955429935c91b5132,A_all10,hotpotqa,bridge,zoonotic,Zoonotic,zoonotic,1,1.0,1,1883,0.7434282500762492,False,1,0,0,0.8107424171175808
+5abc6c2655429959677d6aac,A_all10,hotpotqa,bridge,Duval County,Duval County,duval county,1,1.0,1,1575,0.8315209168940783,False,1,0,0,1.0268934580963105
+5a7a03225542996c55b2dcd5,A_all10,hotpotqa,bridge,Clinchfield Railroad,"Clinchfield Railroad, 1915",clinchfield railroad 1915,0,0.8,1,1689,0.9491651670541614,False,1,0,0,1.0514886248856783
+5a7125b95542994082a3e5d5,A_all10,hotpotqa,bridge,Gardnerville,Gardnerville,gardnerville,1,1.0,1,1136,0.8047685420606285,False,1,0,0,0.8732557501643896
+5adde16a5542997dc7907084,A_all10,hotpotqa,bridge,Liverpool Bay,Liverpool Bay,liverpool bay,1,1.0,1,884,0.7570186250377446,False,1,0,0,0.8139676249120384
+5adcde475542994d58a2f709,A_all10,hotpotqa,bridge,eastern India,Eastern India,eastern india,1,1.0,1,1068,0.9045312090311199,False,1,0,0,0.9663532089907676
+5adcc7515542994ed6169bff,A_all10,hotpotqa,bridge,Venus,Venus,venus,1,1.0,1,1070,0.8166043749079108,False,1,0,0,0.8856285000219941
+5a7471f655429979e2882955,A_all10,hotpotqa,bridge,Wayne Fitzgerald,Wayne Fitzgerald,wayne fitzgerald,1,1.0,1,1163,0.7780712500680238,False,1,0,0,0.9286239170469344
+5a7322165542994cef4bc470,A_all10,hotpotqa,bridge,Aly Raisman,Aly Raisman,aly raisman,1,1.0,1,1389,0.761832958785817,False,1,0,0,0.8242635421920568
+5add8ec55542997545bbbd7e,A_all10,hotpotqa,comparison,yes,No.,no,0,0.0,1,1000,0.7265189168974757,False,1,0,0,0.8192678748164326
+5a7b41b555429931da12ca3f,A_all10,hotpotqa,bridge,23 December 1893,"William Sholto Douglas, 23 December 1893",william sholto douglas 23 december 1893,0,0.6666666666666666,1,1419,0.841821625130251,False,1,0,0,0.9163735001347959
+5a80d2c6554299260e20a17c,A_all10,hotpotqa,bridge,London,London,london,1,1.0,1,1102,0.7602861658670008,False,1,0,0,0.8314270419068635
+5adcfc135542990d50227d87,A_all10,hotpotqa,bridge,Magic Band,Magic Band,magic band,1,1.0,1,1401,0.7726624170318246,False,1,0,0,0.8205854168627411
+5a76a8bb5542993569682c76,A_all10,hotpotqa,bridge,Austria,Austria,austria,1,1.0,1,1147,0.9145195840392262,False,1,0,0,1.012007832992822
+5a74af7e55429916b01641d2,A_all10,hotpotqa,bridge,Johan Leysen,"Johan Leysen, 19 February 1950",johan leysen 19 february 1950,0,0.5714285714285715,1,983,0.9045979159418494,False,1,0,0,1.007511000148952
+5ae4b5935542995ad6573e27,A_all10,hotpotqa,comparison,Jonathan Howsmon Davis,Jonathan Davis,jonathan davis,0,0.8,1,1189,0.6671376249287277,False,1,0,0,0.7091630839277059
+5a7ee0d05542994959419a88,A_all10,hotpotqa,bridge,"""Fudge""",Fudge (1995),fudge 1995,0,0.6666666666666666,1,1884,1.1019239998422563,False,1,0,0,1.1874822911340743
+5ab5e8935542997d4ad1f23b,A_all10,hotpotqa,bridge,Dr. Alberto Taquini,"Dr. Alberto Taquini, 1968",dr alberto taquini 1968,0,0.8571428571428571,1,1750,1.0311640829313546,False,1,0,0,1.0909347501583397
+5ae535bc55429960a22e0260,A_all10,hotpotqa,bridge,God and the just cause,"Frederick VI, ""God and the just cause""",frederick vi god and just cause,0,0.8,1,1188,0.9386455421335995,False,1,0,0,0.9898043749853969
+5a83c2e25542996488c2e4bc,A_all10,hotpotqa,bridge,December 2013,December 2013,december 2013,1,1.0,1,1266,0.8235895410180092,False,1,0,0,0.9417080827988684
+5a7ed2c655429930675135e5,A_all10,hotpotqa,bridge,multiple awards,multiple awards,multiple awards,1,1.0,1,1378,0.759681582916528,False,1,0,0,0.8562563750892878
+5a8bf6cf5542995e66a47525,A_all10,hotpotqa,bridge,"""The Simpsons""' thirteenth season",Thirteenth season,thirteenth season,0,0.8,1,1744,0.9615675420500338,False,1,0,0,1.0126047090161592
+5a8bd43c5542997f31a41dd6,A_all10,hotpotqa,bridge,an Otto Dix painting,Otto Dix painting,otto dix painting,1,1.0,1,890,0.8134132500272244,False,1,0,0,0.8578813751228154
+5a7a83b3554299042af8f652,A_all10,hotpotqa,bridge,"""Murder Request""",Murder Request,murder request,1,1.0,1,736,0.8214055001735687,False,1,0,0,0.8695804998278618
+5ac4f2235542996feb3fe995,A_all10,hotpotqa,bridge,the eldest Von Trapp daughter,Liesl,liesl,0,0.0,1,1055,0.905194791033864,False,1,0,0,0.9688814161345363
+5ab5cd0d554299488d4d9a30,A_all10,hotpotqa,bridge,The State of Nevada,State of Nevada,state of nevada,1,1.0,1,1287,0.868726541986689,False,1,0,0,0.9300462920218706
+5a7294b65542991f9a20c509,A_all10,hotpotqa,bridge,Suspiria,Suspiria,suspiria,1,1.0,1,1113,0.8579654998611659,False,1,0,0,0.9159073748160154
+5ae1cb04554299234fd042fd,A_all10,hotpotqa,bridge,"poet, and writer",Poet,poet,0,0.5,1,1476,0.6877869160380214,False,1,0,0,0.7430066671222448
+5ae3c0245542990afbd1e1c3,A_all10,hotpotqa,bridge,model,"Actress, model, correspondent on ""The Daily Show""",actress model correspondent on daily show,0,0.2857142857142857,1,1480,0.8619839169550687,False,1,0,0,0.9295678748749197
+5a7b4073554299042af8f733,A_all10,hotpotqa,bridge,leg injury,leg injury,leg injury,1,1.0,1,1603,0.81757583306171,False,1,0,0,0.9309030410367996
+5ac156d05542994ab5c67ce9,A_all10,hotpotqa,comparison,yes,"Yes, Disney",yes disney,0,0.6666666666666666,1,1430,0.791762667009607,False,1,0,0,0.8623389159329236
+5abd72d155429933744ab7e0,A_all10,hotpotqa,comparison,film,Film,film,1,1.0,1,954,1.0339148750063032,False,1,0,0,1.0906633329577744
+5a87defa5542993e715abfec,A_all10,hotpotqa,bridge,John Gotti,John Gotti,john gotti,1,1.0,1,1344,0.90679429192096,False,1,0,0,0.9796736249700189
+5a813b6f55429903bc27b951,A_all10,hotpotqa,bridge,Oryzomyini,Oryzomyini,oryzomyini,1,1.0,1,1594,0.8226208749692887,False,1,0,0,0.8991757079493254
+5addda1b5542992200553b55,A_all10,hotpotqa,bridge,Polish,Polish,polish,1,1.0,1,1478,0.8073668328579515,False,1,0,0,0.9620804579462856
+5ab8494d55429916710eb016,A_all10,hotpotqa,comparison,"University of California, Santa Barbara","University of California, Santa Barbara, 1891",university of california santa barbara 1891,0,0.9090909090909091,1,1521,0.9020172921009362,False,1,0,0,0.9710713329259306
+5a7133565542994082a3e65c,A_all10,hotpotqa,bridge,Oldham County,Oldham County,oldham county,1,1.0,1,1398,0.8657419579103589,False,1,0,0,0.9326470419764519
+5a84de255542991dd0999e06,A_all10,hotpotqa,comparison,Nelson Richard DeMille,Nelson DeMille,nelson demille,0,0.8,1,1116,0.9466456668451428,False,1,0,0,1.0122269589919597
+5adfecf0554299603e4183c3,A_all10,hotpotqa,bridge,Treaty of Trianon,Treaty of Trianon,treaty of trianon,1,1.0,1,1245,0.94058349984698,False,1,0,0,0.9929300001822412
+5a84bc5b5542991dd0999dc3,A_all10,hotpotqa,bridge,Ibrium,Ibrium,ibrium,1,1.0,1,2202,0.9506150421220809,False,1,0,0,1.0229088750202209
+5ae1500655429920d52343cc,A_all10,hotpotqa,bridge,Melville,Melville,melville,1,1.0,1,895,0.8572303331457078,False,1,0,0,0.9028770828153938
+5a7e1cd955429965cec5ea76,A_all10,hotpotqa,bridge,November to March,November to March,november to march,1,1.0,1,737,0.8372607920318842,False,1,0,0,0.9074160000309348
+5ab572ff5542992aa134a31b,A_all10,hotpotqa,bridge,Louis King,Louis King,louis king,1,1.0,1,1141,0.7822898752056062,False,1,0,0,0.9214162081480026
+5a7148685542994082a3e761,A_all10,hotpotqa,bridge,Bart Conner,Bart Conner,bart conner,1,1.0,1,1426,0.8198935829568654,False,1,0,0,0.8724731660913676
+5a79395455429970f5fffe7d,A_all10,hotpotqa,bridge,Maxwell Smart,Maxwell Smart,maxwell smart,1,1.0,1,1226,0.775463042082265,False,1,0,0,0.8384851249866188
+5ab472a35542991779162c98,A_all10,hotpotqa,bridge,Plies,Fat Joe,fat joe,0,0.0,1,1417,0.670662083895877,False,1,0,0,0.7303900001570582
+5ac31bbd554299741d48a1f9,A_all10,hotpotqa,bridge,Scarface,Scarface,scarface,1,1.0,1,1299,0.773568624863401,False,1,0,0,0.8265122089069337
+5a7723ce55429966f1a36c9f,A_all10,hotpotqa,bridge,Gareth Barry,Gareth Barry,gareth barry,1,1.0,1,1190,0.8608744579833001,False,1,0,0,1.0932199580129236
+5abce43855429959677d6b18,A_all10,hotpotqa,bridge,Jahseh Dwayne Onfroy,XXXTentacion,xxxtentacion,0,0.0,1,1182,0.7878232919611037,False,1,0,0,0.844797250116244
+5a88abf75542997e5c09a6a1,A_all10,hotpotqa,bridge,Miami,Miami Gardens,miami gardens,0,0.6666666666666666,1,1185,0.9237350418698043,False,1,0,0,0.97713354206644
+5a87bada5542994846c1cddc,A_all10,hotpotqa,bridge,Murray Hill,Murray Hill,murray hill,1,1.0,1,1079,0.7500562909990549,False,1,0,0,0.8178606249857694
+5a7c67c15542990527d55498,A_all10,hotpotqa,bridge,Sir Edmund Barton,Barton,barton,0,0.5,1,1379,0.926240875152871,False,1,0,0,0.9862275840714574
+5ac46bb05542991943173983,A_all10,hotpotqa,comparison,no,No.,no,1,1.0,1,1200,0.7753843339160085,False,1,0,0,1.0435101671610028
+5ab6b13b554299710c8d1f3f,A_all10,hotpotqa,bridge,"in France, as well as to Belgium",France,france,0,0.25,1,1219,0.7524527080822736,False,1,0,0,0.8076132088899612
+5a79eef75542996c55b2dca6,A_all10,hotpotqa,bridge,Daniel Craig,Daniel Craig,daniel craig,1,1.0,1,1390,0.7166466668713838,False,1,0,0,0.7641713749617338
+5a84b7db5542991dd0999db0,A_all10,hotpotqa,comparison,no,Yes.,yes,0,0.0,1,1575,0.8269247908610851,False,1,0,0,0.9270188750233501
+5a8dff3f5542995085b37370,A_all10,hotpotqa,bridge,quantum mechanics,Quantum mechanics,quantum mechanics,1,1.0,1,975,0.7338349579367787,False,1,0,0,0.950221125036478
+5ac1b5de5542994d76dccec6,A_all10,hotpotqa,bridge,My Beautiful Dark Twisted Fantasy,"""My Beautiful Dark Twisted Fantasy""",my beautiful dark twisted fantasy,1,1.0,1,1509,0.8299586251378059,False,1,0,0,0.890194334089756
+5addb7b65542997545bbbdba,A_all10,hotpotqa,comparison,Eschscholzia,Eschscholzia,eschscholzia,1,1.0,1,1671,0.8595828749239445,False,1,0,0,0.9214055831544101
+5ae277575542996483e649b2,A_all10,hotpotqa,bridge,Shaw Brothers,Kissed by the Wolves,kissed by wolves,0,0.0,1,1530,1.1330087909009308,False,1,0,0,1.1974455409217626
+5ae5be02554299546bf82f3e,A_all10,hotpotqa,bridge,Fatih Ozmen,Fatih Ozmen,fatih ozmen,1,1.0,1,2881,0.8108266252093017,False,1,0,0,0.8764117499813437
+5ab8627f5542990e739ec8da,A_all10,hotpotqa,bridge,Corinna and seven-time Formula One World Champion Michael Schumacher,Michael Schumacher,michael schumacher,0,0.3636363636363636,1,799,0.7482765419408679,False,1,0,0,0.7912108330056071
+5a83316b5542993344745fe5,A_all10,hotpotqa,bridge,College Football Scoreboard,College Football Scoreboard,college football scoreboard,1,1.0,1,1301,0.8400212090928108,False,1,0,0,0.9056527910288423
+5a80274e5542992e7d278dfb,A_all10,hotpotqa,bridge,Château d'Hérouville,Château d'Hérouville,château dhérouville,1,1.0,1,1337,0.8475776668637991,False,1,0,0,1.0098983750212938
+5a7c25895542997c3ec972e6,A_all10,hotpotqa,bridge,Orlando Predators,Orlando Predators,orlando predators,1,1.0,1,1767,0.8470848749857396,False,1,0,0,0.9620952499099076
+5ab7af9d5542993667793fe9,A_all10,hotpotqa,comparison,yes,Yes.,yes,1,1.0,1,1581,0.7973830830305815,False,1,0,0,0.9364332091063261
+5a7b5af7554299042af8f752,A_all10,hotpotqa,bridge,265 million,More than 265 million,more than 265 million,0,0.6666666666666666,1,1382,0.9113287089858204,False,1,0,0,0.9706126670353115
+5ac2bbd0554299218029db09,A_all10,hotpotqa,bridge,American,American,american,1,1.0,1,1315,0.858672000002116,False,1,0,0,0.9208467919379473
+5abeb0da5542997ec76fd34b,A_all10,hotpotqa,comparison,yes,"Yes, Disney.",yes disney,0,0.6666666666666666,1,1598,0.7754363329149783,False,1,0,0,0.8411870838608593
+5a736f7c5542991f29ee2e18,A_all10,hotpotqa,bridge,The Cherokee Nation,"Cherokee Nation, September 6, 1839",cherokee nation september 6 1839,0,0.5714285714285715,1,2108,0.8552140002138913,False,1,0,0,0.9086127090267837
+5add16b65542990d50227dd2,A_all10,hotpotqa,bridge,16–21,16–21,16–21,1,1.0,1,1033,0.8655687919817865,False,1,0,0,0.921751415822655
+5a9072dd5542990a98493656,A_all10,hotpotqa,comparison,rock,Rock and punk rock,rock and punk rock,0,0.4,1,924,0.8071201660204679,False,1,0,0,0.8556246249936521
+5addc79d5542995b365fab7b,A_all10,hotpotqa,bridge,To SquarePants or Not to SquarePants,To SquarePants or Not to SquarePants,to squarepants or not to squarepants,1,1.0,1,1557,3.25032537500374,False,1,0,0,10.968840125016868
+5a7df7115542990b8f503b0f,A_all10,hotpotqa,comparison,William Todd Field,"Todd Field, February 24, 1964",todd field february 24 1964,0,0.5,1,706,0.8545919170137495,False,1,0,0,0.9008002919144928
+5a76387d554299109176e6ba,A_all10,hotpotqa,comparison,Am Rong,"Am Rong, 1929",am rong 1929,0,0.8,1,1166,0.8963422500528395,False,1,0,0,0.9628140418790281
+5ab8ed305542991b5579f046,A_all10,hotpotqa,bridge,The United States of America,United States of America,united states of america,1,1.0,1,649,0.7505551248323172,False,1,0,0,8.079960708972067
+5a84a4e35542992a431d1a81,A_all10,hotpotqa,comparison,yes,Yes.,yes,1,1.0,1,977,0.7255137499887496,False,1,0,0,0.8407840409781784
+5a8335d95542993344745ff1,A_all10,hotpotqa,comparison,Sanchez,"Piet Norval, 1992",piet norval 1992,0,0.0,1,675,0.7764344580937177,False,1,0,0,8.330427292035893
+5abcf14f55429959677d6b5b,A_all10,hotpotqa,bridge,Jean Maurice Eugène Clément Cocteau,Jean Cocteau,jean cocteau,0,0.5714285714285715,1,1122,2.9427014579996467,False,1,0,0,3.1402912088669837
+5ac0c1cf5542992a796ded7c,A_all10,hotpotqa,bridge,Ukrainian,Ukrainian,ukrainian,1,1.0,1,1484,0.7187442500144243,False,1,0,0,0.765123083954677
+5a84ad3a5542992a431d1a8b,A_all10,hotpotqa,bridge,Back to December,"""Back to December""",back to december,1,1.0,1,1037,0.9439348748419434,False,1,0,0,1.0302139159757644
+5add6f975542992200553b18,A_all10,hotpotqa,bridge,1002,1002,1002,1,1.0,1,1325,0.7734280000440776,False,1,0,0,0.8788969581946731
+5ae331fb55429928c4239670,A_all10,hotpotqa,bridge,1619,Before 1638,before 1638,0,0.0,1,910,0.8446916248649359,False,1,0,0,0.9156984998844564
+5ab9dd1f554299232ef4a22d,A_all10,hotpotqa,bridge,"Washington, D.C.",Gallaudet University,gallaudet university,0,0.0,1,1269,0.8015792081132531,False,1,0,0,0.9013003341387957
+5abaeda95542992ccd8e7e5d,A_all10,hotpotqa,bridge,Twin Pines/Lone Pine Mall,Twin Pines Mall,twin pines mall,0,0.5714285714285715,1,1227,0.7470697499811649,False,1,0,0,0.973540874896571
+5ade66e1554299728e26c713,A_all10,hotpotqa,bridge,1970s and 1980s,1970s and 1980s,1970s and 1980s,1,1.0,1,2363,1.0420510829426348,False,1,0,0,1.1075898751150817
+5ae1f2d4554299234fd04358,A_all10,hotpotqa,bridge,Rio Gavin Ferdinand,Rio Ferdinand,rio ferdinand,0,0.8,1,780,0.8784271669574082,False,1,0,0,0.9914674579631537
+5ab9b939554299743d22ebca,A_all10,hotpotqa,bridge,Dick DeVos,Dick DeVos,dick devos,1,1.0,1,1377,0.8153312080539763,False,1,0,0,1.0940579581074417
+5ae2098e5542997f29b3c21b,A_all10,hotpotqa,bridge,duck,duck,duck,1,1.0,1,1196,0.7153897918760777,False,1,0,0,0.7592597499024123
+5a8f9c3f554299458435d69a,A_all10,hotpotqa,bridge,CBS,CBS,cbs,1,1.0,1,756,0.7751798329409212,False,1,0,0,0.8234026660211384
+5ab67772554299110f219a12,A_all10,hotpotqa,bridge,video game,horror genre,horror genre,0,0.0,1,1307,0.8011754169128835,False,1,0,0,0.8542595410253853
+5a77c1d95542995d831812a6,A_all10,hotpotqa,bridge,78.5 mi long,78.5 mi,785 mi,0,0.8,1,1249,1.7088984169531614,False,1,0,0,1.7684269580058753
+5ae7ae9a5542993210983ef2,A_all10,hotpotqa,bridge,Tainted Love,"""Tainted Love""",tainted love,1,1.0,1,1235,0.7495668341871351,False,1,0,0,0.8005867919418961
+5ab56e32554299637185c594,A_all10,hotpotqa,comparison,no,Yes.,yes,0,0.0,1,2618,0.9112445840146393,False,1,0,0,1.0047028339467943
+5ae53c9655429960a22e0290,A_all10,hotpotqa,bridge,between 11 or 13 and 18,11 to 18,11 to 18,0,0.4444444444444444,1,1421,0.9416305408813059,False,1,0,0,1.0333420829847455
+5ae4a91d5542995ad6573e09,A_all10,hotpotqa,bridge,black nationalism,Black Panther Party,black panther party,0,0.4,1,1658,0.860950417118147,False,1,0,0,0.9150543748401105
+5a79f04d5542996c55b2dca7,A_all10,hotpotqa,comparison,"University of California, Berkeley","Syracuse University, 1870",syracuse university 1870,0,0.28571428571428575,1,1546,0.9745345001574606,False,1,0,0,1.0247526250313967
+5a8b231055429949d91db4c9,A_all10,hotpotqa,bridge,FX,FX,fx,1,1.0,1,1216,1.4104119578842074,False,1,0,0,1.4994127911049873
+5adc3aff5542996e685252eb,A_all10,hotpotqa,bridge,Sir Derek George Jacobi,Derek Jacobi,derek jacobi,0,0.6666666666666666,1,987,0.9076391248963773,False,1,0,0,1.0040813749656081
+5ab7f1b65542991d322237d3,A_all10,hotpotqa,bridge,Rudolf Abel,Rudolf Abel,rudolf abel,1,1.0,1,1117,0.7696194590535015,False,1,0,0,0.8662398750893772
+5ade7fa3554299728e26c727,A_all10,hotpotqa,bridge,Annals of Chemistry and of Physics,Annales de chimie et de physique,annales de chimie et de physique,0,0.0,1,1230,0.9665568750351667,False,1,0,0,1.0623321658931673
+5a714b645542994082a3e78b,A_all10,hotpotqa,bridge,2010,2010,2010,1,1.0,1,1052,2.1649096249602735,False,1,0,0,2.2648023748770356
+5a8603f655429960ec39b601,A_all10,hotpotqa,bridge,Saint Petersburg Conservatory,Saint Petersburg Conservatory,saint petersburg conservatory,1,1.0,1,1942,0.6686395828146487,False,1,0,0,0.732439500046894
+5ae389fc5542992f92d8230f,A_all10,hotpotqa,bridge,ninth,"""Realty Bites""",realty bites,0,0.0,1,1525,1.018818707903847,False,1,0,0,1.0657656250987202
+5a83938c5542993344746049,A_all10,hotpotqa,bridge,"June 2, 2008","June 2, 2008",june 2 2008,1,1.0,1,1490,0.7950131250545382,False,1,0,0,0.8490329580381513
+5ae3205c55429928c423961e,A_all10,hotpotqa,bridge,Leslie Knope,Leslie Knope,leslie knope,1,1.0,1,1387,1.1608882499858737,False,1,0,0,1.212709499988705
+5ab204795542993be8fa98ad,A_all10,hotpotqa,bridge,"April 20, 1946","April 20, 1946",april 20 1946,1,1.0,1,1263,1.4663809170015156,False,1,0,0,1.578066041925922
+5a760dcd5542994ccc9186a1,A_all10,hotpotqa,bridge,Retina Display,Retina,retina,0,0.6666666666666666,1,1308,0.8884115831460804,False,1,0,0,1.0459799161180854
+5ab3f24c5542992ade7c6eef,A_all10,hotpotqa,bridge,He served as director of the Saint Petersburg Conservatory,In 1910.,in 1910,0,0.0,1,1726,0.8925424159970134,False,1,0,0,1.0466972920112312
+5ae2136d5542997283cd23b6,A_all10,hotpotqa,comparison,Daqing,Daqing,daqing,1,1.0,1,1011,0.924443915951997,False,1,0,0,0.9743761250283569
+5a74f3f55542993748c8974b,A_all10,hotpotqa,bridge,Five Summer Stories,Five Summer Stories,five summer stories,1,1.0,1,1136,0.8756147499661893,False,1,0,0,1.0089663329999894
+5a800ca555429969796c1bac,A_all10,hotpotqa,bridge,Plato,Socrates,socrates,0,0.0,1,1089,0.8178065421525389,False,1,0,0,0.847578875022009
+5a728fbd5542992359bc30f8,A_all10,hotpotqa,bridge,Harlow Cuadra and Joseph Kerekes,Harlow Cuadra and Joseph Kerekes,harlow cuadra and joseph kerekes,1,1.0,1,1182,0.9887554999440908,False,1,0,0,1.0744541669264436
+5ab8736455429916710eb058,A_all10,hotpotqa,comparison,yes,Yes.,yes,1,1.0,1,985,0.7881030419375747,False,1,0,0,0.948290083091706
+5ae2e73a55429928c4239545,A_all10,hotpotqa,bridge,Forrest Gump,Forrest Gump,forrest gump,1,1.0,1,1071,0.8728112080134451,False,1,0,0,0.9102427090983838
+5ab5cb4f554299637185c616,A_all10,hotpotqa,bridge,Los Angeles,Los Angeles,los angeles,1,1.0,1,1824,0.9951818748377264,False,1,0,0,1.0468588329385966
+5aba71b155429955dce3ee2a,A_all10,hotpotqa,bridge,first flume ride in Ireland,First flume ride in Ireland,first flume ride in ireland,1,1.0,1,1282,0.8103932081721723,False,1,0,0,0.8576167079154402
+5ade063d5542997dc7907129,A_all10,hotpotqa,bridge,wealthy businessman,wealthy businessman,wealthy businessman,1,1.0,1,1316,1.0330573751125485,False,1,0,0,1.0768289170227945
+5ab4341c55429942dd415ede,A_all10,hotpotqa,bridge,Tokugawa shogunate,Tokugawa shogunate,tokugawa shogunate,1,1.0,1,1549,0.9594665421172976,False,1,0,0,1.0249728339258581
+5a86f13c554299211dda2b5e,A_all10,hotpotqa,bridge,The University of Texas,University of Texas at Austin,university of texas at austin,0,0.7499999999999999,1,1299,0.7940134999807924,False,1,0,0,0.8469565832056105
+5ab5574b554299488d4d994e,A_all10,hotpotqa,bridge,The Social Network,"""The Social Network""",social network,1,1.0,1,1655,0.8526157499291003,False,1,0,0,0.9166507078334689
+5a72a9145542994cef4bc3c1,A_all10,hotpotqa,bridge,Dante,Dante,dante,1,1.0,1,1488,0.8568559580016881,False,1,0,0,1.0482726250775158
+5adca0845542994d58a2f684,A_all10,hotpotqa,bridge,1943,1943,1943,1,1.0,1,1213,0.7513391668908298,False,1,0,0,0.8545174580067396
+5ac3af895542995ef918c1f0,A_all10,hotpotqa,bridge,Stedelijk Museum Amsterdam,Stedelijk Museum,stedelijk museum,0,0.8,1,1815,0.9523652079515159,False,1,0,0,1.061614917125553
+5ab7c3df5542993667794003,A_all10,hotpotqa,bridge,North End Football Club,Football League,football league,0,0.3333333333333333,1,1104,0.9602498330641538,False,1,0,0,1.0576983748469502
+5a7df6e65542995f4f402353,A_all10,hotpotqa,comparison,Cherie Ann Currie,"Cherie Currie, November 30, 1959",cherie currie november 30 1959,0,0.5,1,1056,0.8097065000329167,False,1,0,0,0.8534040420781821
+5a8f876e5542997ba9cb32a1,A_all10,hotpotqa,comparison,yes,Yes.,yes,1,1.0,1,987,0.6863487921655178,False,1,0,0,0.7391929579898715
+5a8d7f2b554299068b959d0c,A_all10,hotpotqa,bridge,Liberal Party,Liberal Party,liberal party,1,1.0,1,1321,0.9506159590091556,False,1,0,0,1.0040964998770505
+5a89d36e554299515336132a,A_all10,hotpotqa,bridge,Franc Roddam,Franc Roddam,franc roddam,1,1.0,1,1253,1.2340711660217494,False,1,0,0,1.2681841659359634
+5ae31ee75542992decbdcdde,A_all10,hotpotqa,bridge,Tomorrowland,Tomorrowland,tomorrowland,1,1.0,1,1634,0.7852010831702501,False,1,0,0,0.8304523329716176
+5a7e040f5542990b8f503b13,A_all10,hotpotqa,comparison,Bruce Conner,"Bruce Conner, November 18, 1933",bruce conner november 18 1933,0,0.5714285714285715,1,742,0.8734667499084026,False,1,0,0,0.929941707989201
+5ac13e195542994ab5c67cc5,A_all10,hotpotqa,bridge,Kramer's caddy Stan,Stan,stan,0,0.5,1,1524,0.7827363749966025,False,1,0,0,0.8886139171663672
+5a8708ba55429960ec39b701,A_all10,hotpotqa,bridge,hardcore pornography,hardcore pornography,hardcore pornography,1,1.0,1,1960,0.81023766589351,False,1,0,0,0.8689748330507427
+5ab69f9a554299710c8d1ef8,A_all10,hotpotqa,bridge,Sir Arthur Conan Doyle,"Sherlock Holmes, Adrian Conan Doyle and John Dickson Carr, 1954",sherlock holmes adrian conan doyle and john dickson carr 1954,0,0.28571428571428575,1,779,1.4432349579874426,False,1,0,0,1.5039225828368217
+5ab2b6fb5542992953946848,A_all10,hotpotqa,bridge,indoor ski slope,indoor ski slope,indoor ski slope,1,1.0,1,1437,0.7744917911477387,False,1,0,0,0.8847473750356585
+5ae0ba1155429924de1b7156,A_all10,hotpotqa,bridge,Martin Scorsese,Martin Scorsese,martin scorsese,1,1.0,1,1557,1.1587900838349015,False,1,0,0,1.219321833923459
+5abd6db755429933744ab7d0,A_all10,hotpotqa,bridge,Irish,Irish,irish,1,1.0,1,1786,0.798426958033815,False,1,0,0,1.046272834064439
+5ae71bee554299572ea546ea,A_all10,hotpotqa,bridge,Alphonse Gabriel Capone,Al Capone,al capone,0,0.4,1,1284,0.8106554998084903,False,1,0,0,1.0439263340085745
+5adbf0a255429947ff17385a,A_all10,hotpotqa,comparison,no,No.,no,1,1.0,1,942,0.7943967911414802,False,1,0,0,1.0480222499463707
+5a81e89d5542995ce29dcc72,A_all10,hotpotqa,bridge,Real Madrid and the Spain national team,Real Madrid and Spain national team,real madrid and spain national team,1,1.0,1,1263,2.2315201670862734,False,1,0,0,2.286672041984275
+5ab2123155429970612095b9,A_all10,hotpotqa,bridge,museum,Atatürk Museum Mansion,atatürk museum mansion,0,0.5,1,941,0.7984346661251038,False,1,0,0,0.894601667067036
+5add44f35542997545bbbd0c,A_all10,hotpotqa,comparison,The Greatest Game Ever Played,The Greatest Game Ever Played,greatest game ever played,1,1.0,1,1766,0.8389975838363171,False,1,0,0,0.8891336671076715
+5ab48f245542990594ba9c66,A_all10,hotpotqa,comparison,yes,Yes.,yes,1,1.0,1,1450,0.8284378750249743,False,1,0,0,0.8951718751341105
+5abdf8c45542993f32c2a072,A_all10,hotpotqa,bridge,Kona coast,Kona coast,kona coast,1,1.0,1,1076,0.7704306249506772,False,1,0,0,0.8290419159457088
+5a7263e05542997f82783998,A_all10,hotpotqa,bridge,Bonkyll Castle,Bonkyll Castle,bonkyll castle,1,1.0,1,1186,0.8690905838739127,False,1,0,0,0.921117041958496
+5a79f6825542996c55b2dcb4,A_all10,hotpotqa,bridge,1952,1951,1951,0,0.0,1,1391,0.830482249846682,False,1,0,0,0.9036261669825763
+5abee69c5542993fe9a41d8b,A_all10,hotpotqa,bridge,West Bromwich Albion Football Club,West Bromwich Albion,west bromwich albion,0,0.7499999999999999,1,1668,0.86315704183653,False,1,0,0,0.9974456659983844
+5a8297c055429954d2e2eb71,A_all10,hotpotqa,bridge,Cartoon Network Studios,"Brian A. Miller, Cartoon Network Studios",brian miller cartoon network studios,0,0.7499999999999999,1,1640,0.990753292106092,False,1,0,0,1.06307362485677
+5add6b595542992200553b0c,A_all10,hotpotqa,bridge,"Atlanta, Georgia","Atlanta, Georgia",atlanta georgia,1,1.0,1,1159,0.845909166848287,False,1,0,0,1.109718083171174
+5ae0db8955429924de1b71a1,A_all10,hotpotqa,bridge,1993,1993 election,1993 election,0,0.6666666666666666,1,1128,0.9369005411863327,False,1,0,0,1.0644190001767129
+5a7299e75542991f9a20c524,A_all10,hotpotqa,comparison,Monsters vs. Aliens,Monsters vs. Aliens,monsters vs aliens,1,1.0,1,771,0.7770468750968575,False,1,0,0,0.8196272498462349
+5a7e801b5542997cc2c47557,A_all10,hotpotqa,bridge,North Holland,North Holland,north holland,1,1.0,1,1060,0.9099694169126451,False,1,0,0,0.9601780830416828
+5a81b4cc5542995ce29dcc3c,A_all10,hotpotqa,bridge,The Prodigy,The Prodigy,prodigy,1,1.0,1,909,0.8129605420399457,False,1,0,0,0.8542932919226587
+5a879fe05542996e4f30888a,A_all10,hotpotqa,bridge,four operas,Four operas,four operas,1,1.0,1,1612,0.9505581657867879,False,1,0,0,1.0890470838639885
+5a825da055429954d2e2eb17,A_all10,hotpotqa,bridge,Art Deco-style skyscraper,Art Deco,art deco,0,0.4,1,1534,0.8599105000030249,False,1,0,0,0.9251715000718832
+5abd5b0355429933744ab789,A_all10,hotpotqa,bridge,"This road is best known for the Abbey Road Studios and the 1969 album, ""Abbey Road"", by The Beatles.",Abbey Road,abbey road,0,0.2222222222222222,1,1602,0.8345607090741396,False,1,0,0,0.8873511659912765
+5ac23f9555429951e9e684db,A_all10,hotpotqa,bridge,Seldom Jackson,Seldom Jackson,seldom jackson,1,1.0,1,1669,0.8969914589542896,False,1,0,0,0.959416750119999
+5abece075542997ec76fd36d,A_all10,hotpotqa,bridge,"John Bingham, 7th Earl of Lucan",William Shand Kydd,william shand kydd,0,0.0,1,1055,0.8000620829407126,False,1,0,0,0.8425534998532385
+5ac048ea554299294b218f74,A_all10,hotpotqa,bridge,Michael Swango,Michael Swango,michael swango,1,1.0,1,1763,0.8805655830074102,False,1,0,0,0.9229199169203639
+5a7568175542992d0ec05f88,A_all10,hotpotqa,bridge,Serial,Serial (Bad) Weddings,serial bad weddings,0,0.5,1,737,0.8798635420389473,False,1,0,0,0.9463267920073122
+5a8efef05542997ba9cb3178,A_all10,hotpotqa,bridge,New York City,New York City,new york city,1,1.0,1,864,0.9169122078455985,False,1,0,0,0.9550479168538004
+5a804f01554299485f5985bf,A_all10,hotpotqa,comparison,Pro Football Weekly,Pro Football Weekly,pro football weekly,1,1.0,1,1247,0.8495714168529958,False,1,0,0,0.9538106669206172
+5a7326cb5542994cef4bc47f,A_all10,hotpotqa,bridge,was written by all four members of the band,Mylo Xyloto,mylo xyloto,0,0.0,1,1586,1.8042055419646204,False,1,0,0,1.8584844581782818
+5a8b78f055429971feec471a,A_all10,hotpotqa,comparison,yes,Yes.,yes,1,1.0,1,716,1.099986582994461,False,1,0,0,1.1423528329469264
+5ab1e3bb554299340b52541a,A_all10,hotpotqa,bridge,underground hip hop,Political hip hop,political hip hop,0,0.6666666666666666,1,1573,0.9938552910462022,False,1,0,0,1.0492721660993993
+5a73522d5542994cef4bc541,A_all10,hotpotqa,bridge,526,526 people per square mile,526 people per square mile,0,0.33333333333333337,1,1630,1.3576658330857754,False,1,0,0,1.482318124966696
+5a8a5c9855429970aeb702be,A_all10,hotpotqa,bridge,Eric Arthur Blair,George Orwell,george orwell,0,0.0,1,1014,0.9634139169938862,False,1,0,0,1.0474749580025673
+5a862f985542991e771815af,A_all10,hotpotqa,bridge,"American film ""Elephant"" by Gus Van Sant",Gus Van Sant,gus van sant,0,0.6,1,1371,0.9752042919863015,False,1,0,0,1.051990041974932
+5a8f495c5542997ba9cb3220,A_all10,hotpotqa,bridge,downstream,East of Roslin Castle,east of roslin castle,0,0.0,1,2911,1.4069358750712126,False,1,0,0,1.568033125018701
+5ab7b3cc55429928e1fe3893,A_all10,hotpotqa,comparison,no,Africa,africa,0,0.0,1,920,0.7364474998321384,False,1,0,0,0.8978211670182645
+5ae5ef105542996de7b71a72,A_all10,hotpotqa,bridge,Book of Judges,Book of Judges,book of judges,1,1.0,1,2018,0.7948487498797476,False,1,0,0,0.8517812502104789
+5ab57022554299637185c59e,A_all10,hotpotqa,comparison,no,Yes.,yes,0,0.0,1,1203,0.903874333947897,False,1,0,0,0.9675653330050409
+5ab64285554299637185c67c,A_all10,hotpotqa,bridge,41st,41st President,41st president,0,0.6666666666666666,1,1383,1.2324545001611114,False,1,0,0,1.2840782499406487
+5abbc2245542992ccd8e7f8a,A_all10,hotpotqa,bridge,northeastern,Northeastern Attica,northeastern attica,0,0.6666666666666666,1,1413,1.0011999171692878,False,1,0,0,1.0503235829528421
+5adef80b5542993a75d263c4,A_all10,hotpotqa,bridge,Crackle,Crackle,crackle,1,1.0,1,1323,0.8113562089856714,False,1,0,0,0.8645840000826865
+5ac038db554299294b218f57,A_all10,hotpotqa,bridge,Constantine,Constantine,constantine,1,1.0,1,1604,1.1745314169675112,False,1,0,0,1.2298066660296172
+5ab600fb554299488d4d9a82,A_all10,hotpotqa,bridge,Harold Holt,Harold Holt,harold holt,1,1.0,1,1250,0.7482649579178542,False,1,0,0,0.814267999958247
+5a8f45385542997ba9cb320a,A_all10,hotpotqa,comparison,genus,genus,genus,1,1.0,1,1358,1.2320528749842197,False,1,0,0,1.2843609999399632
+5a88981c554299206df2b307,A_all10,hotpotqa,bridge,War,American Civil War,american civil war,0,0.5,1,1322,0.9682984589599073,False,1,0,0,1.049417374888435
+5a7f0c4b5542993067513600,A_all10,hotpotqa,bridge,Native American tribes,Native American tribes,native american tribes,1,1.0,1,1296,0.877559166867286,False,1,0,0,0.9200634169392288
+5a85fa815542996432c57155,A_all10,hotpotqa,bridge,Western Europe,Decadent Movement,decadent movement,0,0.0,1,1361,1.0155341250356287,False,1,0,0,1.0567349169868976
+5ab531e55542990594ba9d24,A_all10,hotpotqa,bridge,Ford Island,Ford Island,ford island,1,1.0,1,1781,0.9857455829624087,False,1,0,0,1.0553670420777053
+5abba91e554299642a094b10,A_all10,hotpotqa,bridge,French and English,"French, English, German, Spanish, Shoshone",french english german spanish shoshone,0,0.5,1,1520,1.1238843339961022,False,1,0,0,1.1760325829964131
+5a7f7e3a5542992097ad2f89,A_all10,hotpotqa,bridge,Edward Albert Heimberger,Eddie Albert,eddie albert,0,0.4,1,1391,0.8758088331669569,False,1,0,0,0.9271016251295805
+5a89cde555429946c8d6e9c4,A_all10,hotpotqa,bridge,Jallianwala Bagh massacre,Jallianwala Bagh massacre,jallianwala bagh massacre,1,1.0,1,1569,0.8292109160684049,False,1,0,0,0.8901829170063138
+5ae791245542997b22f6a7a3,A_all10,hotpotqa,bridge,life insurance,insurance business,insurance business,0,0.5,1,1723,0.8042024159803987,False,1,0,0,0.8491820420604199
+5adcfe5f5542992c1e3a24f0,A_all10,hotpotqa,bridge,great man,Magnate,magnate,0,0.0,1,1162,0.9240334162022918,False,1,0,0,0.9866087920963764
+5a8b67b655429950cd6afcde,A_all10,hotpotqa,bridge,Jürgen M. Geissinger,Schaeffler AG,schaeffler ag,0,0.0,1,1125,0.8435126668773592,False,1,0,0,0.8784492500126362
+5ac0aab35542992a796ded5c,A_all10,hotpotqa,bridge,Julian McMahon,Julian McMahon,julian mcmahon,1,1.0,1,1795,0.9698242910671979,False,1,0,0,1.057923916960135
+5ade4e415542992fa25da73f,A_all10,hotpotqa,bridge,AT&T Center in San Antonio,AT&T Center,att center,0,0.5714285714285715,1,1569,1.1347453340422362,False,1,0,0,1.2137771658599377
+5ae326d85542991a06ce9938,A_all10,hotpotqa,bridge,Dennis Potter.,Dennis Potter,dennis potter,1,1.0,1,1418,0.8264716670382768,False,1,0,0,0.9256391660310328
+5a8a803b55429930ff3c0e04,A_all10,hotpotqa,bridge,ten years of probation,Ten years of probation,ten years of probation,1,1.0,1,1527,1.3085139580070972,False,1,0,0,1.359715708065778
+5a85ac1e5542997b5ce4001f,A_all10,hotpotqa,bridge,4.8%–7.0%,Apfelwein,apfelwein,0,0.0,1,1332,0.752434958005324,False,1,0,0,0.8934532920829952
+5a83c56d5542996488c2e4c3,A_all10,hotpotqa,bridge,Mayfair,Mayfair,mayfair,1,1.0,1,1154,0.8159873329568654,False,1,0,0,0.8617790001444519
+5abbdb9a55429931dba145ad,A_all10,hotpotqa,bridge,Polovtsian Dances,Polovtsian Dances,polovtsian dances,1,1.0,1,1053,0.9353097919374704,False,1,0,0,1.0166455002035946
+5ae0247955429925eb1afc22,A_all10,hotpotqa,bridge,"""Runaways"".",Runaways vol. 2 #7,runaways vol 2 7,0,0.4,1,1755,0.8827157909981906,False,1,0,0,0.9499374169390649
+5a7d54165542995f4f402256,A_all10,hotpotqa,bridge,Yellowcraig,Yellowcraig,yellowcraig,1,1.0,1,1071,0.9374567079357803,False,1,0,0,0.993790291948244
+5ae75c395542991bbc9761f7,A_all10,hotpotqa,bridge,Julia McKenzie,Julia McKenzie,julia mckenzie,1,1.0,1,1151,0.940318750217557,False,1,0,0,1.0481654580216855
+5a7c99d555429935c91b5254,A_all10,hotpotqa,comparison,Elia Kazan,Elia Kazan,elia kazan,1,1.0,1,1046,1.106356916949153,False,1,0,0,1.1547508330550045
+5ab28120554299449642c8cc,A_all10,hotpotqa,comparison,documentary film,Documentary films,documentary films,0,0.5,1,968,0.8794391250703484,False,1,0,0,0.9442873748484999
+5ae479745542996836b02cb1,A_all10,hotpotqa,bridge,Sex Drive,Sex Drive,sex drive,1,1.0,1,1148,0.9541262499988079,False,1,0,0,1.04493616707623
+5ae27b535542996483e649b6,A_all10,hotpotqa,bridge,Axl Rose,Axl Rose,axl rose,1,1.0,1,1472,0.8199768329504877,False,1,0,0,0.9091616671066731
+5a778b1e55429949eeb29ee3,A_all10,hotpotqa,bridge,Nashville Tribute Band,The Nashville Tribute Band,nashville tribute band,1,1.0,1,1365,1.1276571250054985,False,1,0,0,1.1884206249378622
+5ac00278554299012d1db56b,A_all10,hotpotqa,comparison,director,director,director,1,1.0,1,1456,0.7799051250331104,False,1,0,0,0.8647958338260651
+5abbcba05542992ccd8e7fa3,A_all10,hotpotqa,bridge,Margarine Unie,Margarine Unie,margarine unie,1,1.0,1,1383,0.7545623749028891,False,1,0,0,0.8154130831826478
+5ac298805542990b17b15429,A_all10,hotpotqa,bridge,Austral Líneas Aéreas,Austral,austral,0,0.5,1,979,0.8689989161211997,False,1,0,0,0.9399056660477072
+5ae26fad554299495565da6f,A_all10,hotpotqa,bridge,Russian Ark,Russian Ark,russian ark,1,1.0,1,1200,0.9010116660501808,False,1,0,0,0.9439587499946356
+5ac2768d5542990b17b153a8,A_all10,hotpotqa,bridge,19 November 1786,18 or 19 November 1786,18 or 19 november 1786,0,0.7499999999999999,1,1083,0.8880019581411034,False,1,0,0,0.962529957992956
+5ab674ee5542995eadeefff2,A_all10,hotpotqa,bridge,three official languages,Three,three,0,0.5,1,1131,0.9474101250525564,False,1,0,0,1.017379750031978
+5a8eb4d65542990e94052b82,A_all10,hotpotqa,bridge,Terry Gilliam,Terry Gilliam,terry gilliam,1,1.0,1,998,0.7856554999016225,False,1,0,0,0.8944625000003725
+5a84b8555542991dd0999db2,A_all10,hotpotqa,bridge,American,American,american,1,1.0,1,1396,0.8468859589193016,False,1,0,0,0.908864458091557
+5a8af05d55429950cd6afc1a,A_all10,hotpotqa,bridge,Manchester United,Manchester United,manchester united,1,1.0,1,1086,0.8003475000150502,False,1,0,0,0.8564515828620642
+5ac1a4ed5542994d76dcce90,A_all10,hotpotqa,comparison,no,Bret Easton Ellis,bret easton ellis,0,0.0,1,1408,0.7810421250760555,False,1,0,0,0.8342130838427693
+5ae7882b554299540e5a55dd,A_all10,hotpotqa,bridge,great-grandfather,Great-grandfather of Christian Yelich,greatgrandfather of christian yelich,0,0.4,1,1197,0.7220661249011755,False,1,0,0,0.7814641669392586
+5ac05e035542992a796decf7,A_all10,hotpotqa,bridge,Gareth Barry,Gareth Barry,gareth barry,1,1.0,1,1022,0.7835672500077635,False,1,0,0,0.8972261250019073
+5ac41379554299204fd21ef1,A_all10,hotpotqa,comparison,no,No.,no,1,1.0,1,929,1.2981899578589946,False,1,0,0,1.3451302500907332
+5a8c51f0554299240d9c2111,A_all10,hotpotqa,bridge,British Labour Party,Labour Party,labour party,0,0.8,1,1063,1.3170042908750474,False,1,0,0,1.3802301669493318
+5a838a3d554299123d8c215d,A_all10,hotpotqa,bridge,5320 km,E22,e22,0,0.0,1,1053,0.7655829999130219,False,1,0,0,0.8094482910819352
+5ae2952a5542994d89d5b42b,A_all10,hotpotqa,bridge,"June 10, 1982","Tara Lipinski, June 10, 1982",tara lipinski june 10 1982,0,0.7499999999999999,1,1554,1.0260842498391867,False,1,0,0,1.0928651250433177
+5ae2b83c5542992decbdcd7f,A_all10,hotpotqa,bridge,128 pages,128 pages,128 pages,1,1.0,1,1312,1.1796311668585986,False,1,0,0,1.243553375126794
+5adfcc625542992d7e9f93d3,A_all10,hotpotqa,comparison,no,No.,no,1,1.0,1,1494,0.7938259581569582,False,1,0,0,0.892323249951005
+5ab6faec5542991d32223708,A_all10,hotpotqa,comparison,Gabriel José de la Concordia García Márquez,Gabriel García Márquez,gabriel garcía márquez,0,0.6,1,1264,1.150844374904409,False,1,0,0,1.2053364161401987
+5abc36cc55429959677d6a50,A_all10,hotpotqa,comparison,yes,No.,no,0,0.0,1,1260,0.950387499993667,False,1,0,0,1.0465980421286076
+5a7b735c5542997c3ec9718a,A_all10,hotpotqa,bridge,medium and heavy-duty diesel trucks,Hino Motors,hino motors,0,0.0,1,1698,0.8016822498757392,False,1,0,0,0.8679869580082595
+5ae2ff2055429928c4239598,A_all10,hotpotqa,bridge,Transmetropolitan,Red (2003–2004),red 2003–2004,0,0.0,1,1583,0.8480951250530779,False,1,0,0,0.9004377501551062
+5ac4241e5542997ea680ca10,A_all10,hotpotqa,bridge,Somerset County,Somerset County,somerset county,1,1.0,1,893,0.8831982079427689,False,1,0,0,0.9180324578192085
+5ab82d345542990e739ec854,A_all10,hotpotqa,bridge,Mickey's Christmas Carol,Mickey's Christmas Carol,mickeys christmas carol,1,1.0,1,1241,0.9137428749818355,False,1,0,0,1.0377159998752177
+5ae12f16554299422ee9961f,A_all10,hotpotqa,bridge,Nicolas Winding Refn,Nicolas Winding Refn,nicolas winding refn,1,1.0,1,1388,0.92562699993141,False,1,0,0,0.985924458829686
+5a7283355542991f9a20c4b1,A_all10,hotpotqa,bridge,Frederick I,Frederick Barbarossa,frederick barbarossa,0,0.5,1,1310,0.860623249784112,False,1,0,0,0.9107059999369085
+5a81fbc25542990a1d231f09,A_all10,hotpotqa,comparison,yes,Yes.,yes,1,1.0,1,1287,0.7787992919329554,False,1,0,0,0.8440878340043128
+5add114a5542994734353826,A_all10,hotpotqa,bridge,Lalit,Lalit,lalit,1,1.0,1,1577,0.7994026248343289,False,1,0,0,0.8679264578968287
+5a8f43555542992414482a21,A_all10,hotpotqa,bridge,The Tales of Hoffmann,The Tales of Hoffmann,tales of hoffmann,1,1.0,1,1046,0.711063041118905,False,1,0,0,0.7423179999459535
+5adc0d2955429947ff1738e6,A_all10,hotpotqa,comparison,yes,Yes.,yes,1,1.0,1,903,0.84787179203704,False,1,0,0,1.0703235419932753
+5a7fe0b55542994857a76818,A_all10,hotpotqa,comparison,no,No.,no,1,1.0,1,1517,1.0126556251198053,False,1,0,0,1.2340433751232922
+5a8c7232554299585d9e36a6,A_all10,hotpotqa,bridge,Malta,Malta,malta,1,1.0,1,1366,1.147809207905084,False,1,0,0,1.2514467081055045
+5a79fc8b5542994f819ef114,A_all10,hotpotqa,comparison,Karakoram mountain range,Karakoram,karakoram,0,0.5,1,1428,0.9068063329905272,False,1,0,0,0.9465298331342638
+5adfb790554299603e418389,A_all10,hotpotqa,comparison,plant genus,Plant genus,plant genus,1,1.0,1,878,0.8232522499747574,False,1,0,0,0.9175374999176711
+5a88f0d455429946c8d6e8dc,A_all10,hotpotqa,bridge,Macomb County,Macomb County,macomb county,1,1.0,1,934,0.973186583025381,False,1,0,0,1.022508041933179
+5ab52bd1554299637185c4ee,A_all10,hotpotqa,comparison,yes,No.,no,0,0.0,1,1246,0.7883033328689635,False,1,0,0,0.845974416937679
+5ac17c025542994d76dcce70,A_all10,hotpotqa,bridge,South Park Mexican,South Park Mexican,south park mexican,1,1.0,1,1219,0.8326085000298917,False,1,0,0,0.8762967500369996
+5a7f63645542992e7d278cf1,A_all10,hotpotqa,comparison,Vertical Horizon,"LCD Soundsystem, 2002",lcd soundsystem 2002,0,0.0,1,857,0.8171763331629336,False,1,0,0,0.8741650420706719
+5a7b3ec95542995eb53be8d3,A_all10,hotpotqa,bridge,Secretary of Labor,Secretary of Labor,secretary of labor,1,1.0,1,1060,0.740216167178005,False,1,0,0,0.7732455420773476
+5ae10572554299422ee995cd,A_all10,hotpotqa,bridge,Hurricane Faith,Hurricane Faith,hurricane faith,1,1.0,1,2382,0.9273566249758005,False,1,0,0,0.9806179997976869
+5a7666095542992d0ec060db,A_all10,hotpotqa,bridge,Moe Dalitz,Bugsy Siegel,bugsy siegel,0,0.0,1,1207,0.9577868341002613,False,1,0,0,1.045838665915653
+5a7f732d5542992e7d278d02,A_all10,hotpotqa,bridge,Adrian Peter McLaren,"Ryan McLaren, 9 February 1983",ryan mclaren 9 february 1983,0,0.25,1,1249,0.9601422499399632,False,1,0,0,1.046483167214319
+5a8f2ba155429918e830d1b9,A_all10,hotpotqa,bridge,Hong Kong Disneyland,Hong Kong Disneyland,hong kong disneyland,1,1.0,1,1106,0.8769981667865068,False,1,0,0,0.9345939580816776
+5a87bc3f5542996432c57275,A_all10,hotpotqa,comparison,Cascade Locks and Canal,Cascade Locks and Canal,cascade locks and canal,1,1.0,1,1044,1.2549869159702212,False,1,0,0,1.3096766250673681
+5a7c572655429935c91b5166,A_all10,hotpotqa,comparison,Giorgio Ferroni,"Giorgio Ferroni, August 17, 1981.",giorgio ferroni august 17 1981,0,0.5714285714285715,1,905,1.0818192921578884,False,1,0,0,1.2110127080231905
+5ae765bf5542995703ce8c12,A_all10,hotpotqa,bridge,Colonel,Colonel,colonel,1,1.0,1,1195,0.9909220419358462,False,1,0,0,1.0522257501725107
+5a722c2255429971e9dc932c,A_all10,hotpotqa,bridge,SM Lifestyle Cities,Lifestyle Cities,lifestyle cities,0,0.8,1,1247,0.6922525831032544,False,1,0,0,0.7716147908940911
+5a88016b5542997e5c09a58a,A_all10,hotpotqa,bridge,West African descendants,West African descendants,west african descendants,1,1.0,1,1537,0.7875427911058068,False,1,0,0,0.8459492907859385
+5a7c22bb554299683c1c62d3,A_all10,hotpotqa,comparison,"Pacific Lutheran University (PLU), founded by Norwegian Lutheran pioneers in 1890",After,after,0,0.0,1,914,0.7742300000973046,False,1,0,0,0.8042515001725405
+5ae7ea695542994a481bbe17,A_all10,hotpotqa,bridge,Apsley George Benet Cherry-Garrard,Apsley Cherry-Garrard,apsley cherrygarrard,0,0.6666666666666666,1,1014,0.8901895000599325,False,1,0,0,0.9369113340508193
+5adf400a5542993a75d2644e,A_all10,hotpotqa,bridge,German Type 212 class,Type VIIA U-boat,type viia uboat,0,0.28571428571428575,1,1204,0.8106344998814166,False,1,0,0,0.8707519581075758
+5a7f0be055429930675135fe,A_all10,hotpotqa,bridge,Minette Walters,Minette Walters,minette walters,1,1.0,1,685,0.8478989170398563,False,1,0,0,0.9053747078869492
+5a7e075c5542995f4f4023a3,A_all10,hotpotqa,bridge,Rose Garden,Rose Garden,rose garden,1,1.0,1,1126,1.0028563330415636,False,1,0,0,1.0520390409510583
+5ab674b7554299110f219a0c,A_all10,hotpotqa,comparison,"Stanley Lloyd Kaufman, Jr.","Stanley Lloyd Kaufman, Jr.",stanley lloyd kaufman jr,1,1.0,1,1383,0.8458452499471605,False,1,0,0,0.9066835409030318
+5a79e1275542990198eaefe7,A_all10,hotpotqa,bridge,The Art Deco style,Art Deco,art deco,0,0.8,1,1696,0.928732082946226,False,1,0,0,0.9834213329013437
+5adbe75455429944faac23af,A_all10,hotpotqa,bridge,Blackheart Records,Blackheart Records,blackheart records,1,1.0,1,963,0.8996485830284655,False,1,0,0,0.9548058749642223
+5adf95745542995534e8c7f8,A_all10,hotpotqa,bridge,in the village of Aldenham,Bhaktivedanta Manor,bhaktivedanta manor,0,0.0,1,1707,0.8136212090030313,False,1,0,0,0.9025309579446912
+5add97c15542997545bbbd80,A_all10,hotpotqa,comparison,professional tennis player,Tennis,tennis,0,0.5,1,821,0.7674099169671535,False,1,0,0,0.8866970418021083
+5ac440385542997ea680ca4e,A_all10,hotpotqa,bridge,Hessians,Hessians,hessians,1,1.0,1,942,0.7683411249890924,False,1,0,0,0.9882372079882771
+5abaad5855429901930fa88f,A_all10,hotpotqa,comparison,three singles titles,One,one,0,0.0,1,1286,0.7548769591376185,False,1,0,0,0.8156435000710189
+5ac2ffe7554299218029dbb3,A_all10,hotpotqa,bridge,Clark County,Clark County,clark county,1,1.0,1,1491,0.7716541250701994,False,1,0,0,0.8361315838992596
+5ac2d9f65542996773102631,A_all10,hotpotqa,bridge,The Omega Man,"""Dr. Black, Mr. Hyde""",dr black mr hyde,0,0.0,1,1316,1.1018462909851223,False,1,0,0,1.1741136249620467
+5a72e4375542992359bc31bf,A_all10,hotpotqa,bridge,Bob Day,Bob Day,bob day,1,1.0,1,1043,0.8455610000528395,False,1,0,0,0.9238292081281543
+5a8b448255429971feec468c,A_all10,hotpotqa,bridge,directed by Shane Meadows,Shane Meadows,shane meadows,0,0.6666666666666666,1,952,0.8715494161006063,False,1,0,0,1.0842083748430014
+5a8f51695542992414482a3e,A_all10,hotpotqa,bridge,Mercury Seven,Mercury-Redstone 3,mercuryredstone 3,0,0.0,1,1742,0.8754059579223394,False,1,0,0,0.9664692080114037
+5a7fb1e55542995d8a8ddef7,A_all10,hotpotqa,comparison,Grizzly Man,"Grizzly Man, 2005",grizzly man 2005,0,0.8,1,1175,0.8928321660496294,False,1,0,0,0.9533442500978708
+5a8ba59a554299240d9c2058,A_all10,hotpotqa,bridge,1999,1999,1999,1,1.0,1,1367,0.8174089170061052,False,1,0,0,0.8810103330761194
+5a80e47d55429938b6142238,A_all10,hotpotqa,comparison,no,No.,no,1,1.0,1,1111,0.9066754998639226,False,1,0,0,0.9611502499319613
+5a7739f25542994aec3b7234,A_all10,hotpotqa,bridge,Adam Thomas Jones,Adam Jones,adam jones,0,0.8,1,1496,0.7569140829145908,False,1,0,0,0.8108482090756297
+5a72953b5542994cef4bc357,A_all10,hotpotqa,bridge,Tony Burke,Bill Shorten,bill shorten,0,0.0,1,1835,0.9671065839938819,False,1,0,0,1.02025912492536
+5ae1dac85542997283cd229a,A_all10,hotpotqa,bridge,Warrington Town Football Club,Warrington Town,warrington town,0,0.6666666666666666,1,1452,0.8072849579621106,False,1,0,0,0.9191962911281735
+5a8f541e5542992414482a53,A_all10,hotpotqa,bridge,Connie Smith,Connie Smith,connie smith,1,1.0,1,2472,0.88895666715689,False,1,0,0,0.9513851250521839
+5abff65c5542994516f45551,A_all10,hotpotqa,bridge,Thomas Robsahm,Thomas Robsahm,thomas robsahm,1,1.0,1,1058,0.7144297501072288,False,1,0,0,0.7656494998373091
+5ae650fb55429929b0807b2e,A_all10,hotpotqa,bridge,people working in film and the performing arts,Backstage,backstage,0,0.0,1,1258,0.801775166997686,False,1,0,0,0.8551841250155121
+5ae063085542993d6555eb37,A_all10,hotpotqa,bridge,sixth season,sixth season,sixth season,1,1.0,1,1495,1.1166804579552263,False,1,0,0,1.2940931671764702
+5a80297f5542992e7d278e08,A_all10,hotpotqa,comparison,"Maxim ""Max"" Bemis",Max Bemis,max bemis,0,0.8,1,1231,0.7247817921452224,False,1,0,0,0.8127743329387158
+5ab9df1f554299232ef4a239,A_all10,hotpotqa,bridge,George A. Romero,George A. Romero,george romero,1,1.0,1,1084,0.9588605840690434,False,1,0,0,1.0041308340150863
+5ab5eed65542997d4ad1f25c,A_all10,hotpotqa,comparison,Diplolaena,Diplolaena,diplolaena,1,1.0,1,700,0.8229490420781076,False,1,0,0,0.8833547499962151
+5ae72f75554299572ea5476c,A_all10,hotpotqa,bridge,Colonization movement or Black Zionism,Back-to-Africa movement,backtoafrica movement,0,0.28571428571428575,1,1359,0.8689881660975516,False,1,0,0,0.9228029171936214
+5a82028a554299676cceb1d6,A_all10,hotpotqa,bridge,by the moods they elicit,The Curse of Downers Grove,curse of downers grove,0,0.0,1,896,1.078699457924813,False,1,0,0,1.125402000034228
+5ac44813554299194317396b,A_all10,hotpotqa,bridge,Mawson Lakes,Mawson Lakes,mawson lakes,1,1.0,1,1205,0.9200851249042898,False,1,0,0,1.0262538332026452
+5a8325b35542990548d0b18f,A_all10,hotpotqa,bridge,Kathryn Jean Martin,"Kathy Sullivan, Bronwyn Bishop",kathy sullivan bronwyn bishop,0,0.0,1,1058,0.8988279171753675,False,1,0,0,1.0235137918498367
+5abd573c55429924427fcfb7,A_all10,hotpotqa,bridge,NHL,NHL,nhl,1,1.0,1,1112,0.8692544589284807,False,1,0,0,1.0227655000053346
+5abd724b55429924427fcfd9,A_all10,hotpotqa,bridge,Ashland is home to Scribner-Fellows State Forest,Ashland,ashland,0,0.25,1,1102,0.9487679169978946,False,1,0,0,1.0364903749432415
+5ae21ef35542994d89d5b35d,A_all10,hotpotqa,bridge,Washington Huskies,Washington Huskies,washington huskies,1,1.0,1,2216,0.7988177919760346,False,1,0,0,0.9383105000015348
+5ae5366e5542990ba0bbb22b,A_all10,hotpotqa,bridge,Anglo-Saxon Chronicle,Anglo-Saxon Chronicle,anglosaxon chronicle,1,1.0,1,1620,0.929423457942903,False,1,0,0,0.9922747500240803
+5a8bb90f5542996e8ac88a02,A_all10,hotpotqa,bridge,Donald McNichol,"Donald Sutherland, June 14, 2011",donald sutherland june 14 2011,0,0.28571428571428575,1,1857,0.880895207868889,False,1,0,0,0.9861959170084447
+5a75377c55429929fddd8514,A_all10,hotpotqa,bridge,Adelaide Lightning,Adelaide Lightning,adelaide lightning,1,1.0,1,849,0.8084500001277775,False,1,0,0,0.847820125054568
+5a8e068b5542995085b37384,A_all10,hotpotqa,comparison,yes,Yes.,yes,1,1.0,1,1284,0.8750910421367735,False,1,0,0,0.9367906250990927
+5ae5c72a554299546bf82f57,A_all10,hotpotqa,bridge,King Edward,Æthelstan,æthelstan,0,0.0,1,1722,0.9872351249214262,False,1,0,0,1.05073875002563
+5a73b1855542992d56e7e388,A_all10,hotpotqa,bridge,Colin Blakely,Colin Blakely,colin blakely,1,1.0,1,1547,0.8444410001393408,False,1,0,0,0.9538921669591218
+5ab5a3fb5542997d4ad1f19b,A_all10,hotpotqa,bridge,Jacob Gedleyihlekisa Zuma,Jacob Zuma,jacob zuma,0,0.8,1,1460,0.8944852920249104,False,1,0,0,0.9487596668768674
+5ac04a265542997d642959f1,A_all10,hotpotqa,bridge,Royal Navy,Royal Navy,royal navy,1,1.0,1,963,1.0713122501038015,False,1,0,0,1.1301450829487294
+5ade949b5542997c77adee63,A_all10,hotpotqa,bridge,1982,1982,1982,1,1.0,1,792,0.9149974170140922,False,1,0,0,0.9628692921251059
+5ae72c7d5542991e8301cb91,A_all10,hotpotqa,bridge,Mac OS X 10.3,Mac OS X Snow Leopard,mac os x snow leopard,0,0.6666666666666665,1,1310,0.7832047080155462,False,1,0,0,0.8325352079700679
+5a8f5b6f554299458435d5e7,A_all10,hotpotqa,bridge,eastern North America,Appalachian mountain chain,appalachian mountain chain,0,0.0,1,1418,0.8753190410789102,False,1,0,0,0.9355185830499977
+5abab36455429955dce3eed1,A_all10,hotpotqa,bridge,"The song also features rap parts from Darryl, RB Djan and Ryan Babel.",Guest vocal,guest vocal,0,0.0,1,1056,0.7414673329330981,False,1,0,0,0.7856258749961853
+5a883c175542997e5c09a5ae,A_all10,hotpotqa,bridge,Zimbabwe,Zimbabwe,zimbabwe,1,1.0,1,1224,0.7116900829132646,False,1,0,0,0.8045876251999289
+5a7bf0d75542996dd594b85c,A_all10,hotpotqa,bridge,"Joseph ""Joe"" Estevez",Joe Estevez,joe estevez,0,0.8,1,822,0.8450187500566244,False,1,0,0,0.9261818749364465
+5abbdb335542992ccd8e7fc1,A_all10,hotpotqa,comparison,no,No.,no,1,1.0,1,1492,0.794561707880348,False,1,0,0,0.8590161669999361
+5a8d0c74554299585d9e37a1,A_all10,hotpotqa,bridge,Moselle,Moselle,moselle,1,1.0,1,1736,0.8497892499435693,False,1,0,0,0.9486832499969751
+5ac4a5de5542995c82c4ad6e,A_all10,hotpotqa,comparison,yes,No.,no,0,0.0,1,830,0.9917824999429286,False,1,0,0,1.0186127910856158
+5ae608f2554299546bf83026,A_all10,hotpotqa,bridge,The Appalachian Mountains,Appalachian Mountains,appalachian mountains,1,1.0,1,1677,0.9291452078614384,False,1,0,0,1.0474370829761028
+5a8abb115542992d82986f66,A_all10,hotpotqa,comparison,Wilkes-Barre/Scranton International Airport,Wilkes-Barre/Scranton International Airport,wilkesbarrescranton international airport,1,1.0,1,1329,0.8837279579602182,False,1,0,0,0.9740966667886823
+5a7e14a65542995ed0d16686,A_all10,hotpotqa,bridge,Symphony in Black,Symphony in Black,symphony in black,1,1.0,1,1102,0.9176027500070632,False,1,0,0,1.0244840001687407
+5ae1e2765542997f29b3c162,A_all10,hotpotqa,bridge,Wolverhampton Wanderers Football Club,Wolves,wolves,0,0.0,1,1374,0.7873786669224501,False,1,0,0,0.8934897920116782
+5a7b1a82554299042af8f6cf,A_all10,hotpotqa,bridge,Galway,Galway,galway,1,1.0,1,1213,0.8184870409313589,False,1,0,0,0.8818806251510978
+5a7d3470554299452d57bb56,A_all10,hotpotqa,bridge,Compliance,Compliance,compliance,1,1.0,1,1543,0.78736437484622,False,1,0,0,0.884491833858192
+5ab938db5542996be2020454,A_all10,hotpotqa,bridge,Michael Tippett,Michael Tippett,michael tippett,1,1.0,1,1090,0.7356872500386089,False,1,0,0,0.7982327919453382
+5ae172c155429920d52343de,A_all10,hotpotqa,bridge,Parliament,Parliament,parliament,1,1.0,1,1042,1.5212479589972645,False,1,0,0,1.5792516248766333
+5a77c0c05542995d831812a1,A_all10,hotpotqa,bridge,Black Elk,Black Elk,black elk,1,1.0,1,1022,0.7405609579291195,False,1,0,0,0.7836277498863637
+5a81778355429926c1cdad2e,A_all10,hotpotqa,bridge,Lake Wallace,Lake Wallace,lake wallace,1,1.0,1,392,0.9015581659041345,False,1,0,0,1.0306584590580314
+5a8a367a55429930ff3c0d03,A_all10,hotpotqa,bridge,"Atlanta, Georgia, United States","Atlanta, Georgia",atlanta georgia,0,0.6666666666666666,1,1239,1.186288540950045,False,1,0,0,1.425132542150095
+5adc1af75542994650320c75,A_all10,hotpotqa,bridge,1998,"""You Wouldn't Know Love"", 1990",you wouldnt know love 1990,0,0.0,1,1624,0.8308550419751555,False,1,0,0,0.8753180420026183
+5abfdc185542994516f45513,A_all10,hotpotqa,bridge,Bachelor of Commerce,Commerce,commerce,0,0.5,1,1033,0.771528041921556,False,1,0,0,0.8647008331026882
+5ab56555554299494045ef97,A_all10,hotpotqa,bridge,1970s,1970s,1970s,1,1.0,1,1155,0.9773669999558479,False,1,0,0,1.0385092501528561
+5a7b493855429931da12ca58,A_all10,hotpotqa,bridge,Anna Helene Paquin,Anna Paquin,anna paquin,0,0.8,1,943,1.5285841668955982,False,1,0,0,1.5873454159591347
+5a7652435542992d0ec060a5,A_all10,hotpotqa,comparison,Pyotr Ilyich Tchaikovsky,Pyotr Ilyich Tchaikovsky,pyotr ilyich tchaikovsky,1,1.0,1,1362,1.0166343750897795,False,1,0,0,1.2262556250207126
+5a80abec5542996402f6a5e1,A_all10,hotpotqa,bridge,Squam Lake,Squam Lake,squam lake,1,1.0,1,1367,3.128437333041802,False,1,0,0,3.4262418751604855
+5a791a97554299148911f9f2,A_all10,hotpotqa,bridge,"Kimberly Couger ""Kimmy"" Schmidt",Kimmy Schmidt,kimmy schmidt,0,0.6666666666666666,1,1019,0.8402177500538528,False,1,0,0,0.9591532500926405
+5ac55ea55542993e66e82377,A_all10,hotpotqa,bridge,Kurt Julian Weill,Kurt Weill,kurt weill,0,0.8,1,1981,0.8672806671820581,False,1,0,0,1.1431177908089012
+5a78d9c455429970f5fffda7,A_all10,hotpotqa,bridge,Major General Nathan Bedford Forrest,Nathan Bedford Forrest,nathan bedford forrest,0,0.7499999999999999,1,1511,0.9509122089948505,False,1,0,0,1.0696173331234604
+5a76648f5542992db9473795,A_all10,hotpotqa,bridge,Blue Origin,Blue Origin,blue origin,1,1.0,1,1370,0.81660420820117,False,1,0,0,0.9361497920472175
+5a7563a45542996c70cfaeec,A_all10,hotpotqa,bridge,Harvard University,Harvard University,harvard university,1,1.0,1,1398,0.9960345830768347,False,1,0,0,1.1439883750863373
+5adc65e85542996e68525350,A_all10,hotpotqa,comparison,no,No.,no,1,1.0,1,404,0.89064379199408,False,1,0,0,1.2060833747964352
+5ac2efd65542990b17b154c7,A_all10,hotpotqa,bridge,the tenth season,Bigg Boss 10,bigg boss 10,0,0.0,1,1230,0.8293251248542219,False,1,0,0,0.8927857910748571
+5ab2be71554299166977408c,A_all10,hotpotqa,bridge,University Farm,"Michigan Agricultural College, 1922",michigan agricultural college 1922,0,0.0,1,2077,1.1030863749329,False,1,0,0,1.1731484169140458
+5ab32fc355429969a97a80fa,A_all10,hotpotqa,comparison,Emory University.,"Emory University, 1836",emory university 1836,0,0.8,1,1158,0.9339796251151711,False,1,0,0,0.9896622498054057
+5ae5d7b755429929b08079cd,A_all10,hotpotqa,bridge,last seen in 1933,1933,1933,0,0.4,1,1244,0.9174999170936644,False,1,0,0,0.970640790881589
+5abac27855429966062415ff,A_all10,hotpotqa,bridge,1997,"Tara Lipinski, 1998",tara lipinski 1998,0,0.0,1,1359,1.021253417013213,False,1,0,0,1.0705301670823246
+5a74a62b55429916b01641a0,A_all10,hotpotqa,comparison,Prof. Dr. Ulrich Hans Walter,"Ulrich Walter, February 9, 1954",ulrich walter february 9 1954,0,0.4000000000000001,1,1140,1.0054857078939676,False,1,0,0,1.0501331249251962
+5a906c795542990a98493640,A_all10,hotpotqa,bridge,mastered recordings,Mastered recordings,mastered recordings,1,1.0,1,1230,1.0774234579876065,False,1,0,0,1.1386465830728412
+5a8b91d25542995d1e6f13fc,A_all10,hotpotqa,comparison,professional tennis player.,Tennis player,tennis player,0,0.8,1,724,0.7822998750489205,False,1,0,0,0.8496198749635369
+5ac2eec55542990b17b154c1,A_all10,hotpotqa,bridge,"October 22, 2012","October 22, 2012",october 22 2012,1,1.0,1,1548,0.8990874590817839,False,1,0,0,1.0192957920953631
+5a888c9d5542997e5c09a612,A_all10,hotpotqa,comparison,Audioslave,Audioslave,audioslave,1,1.0,1,1736,0.8300505420193076,False,1,0,0,0.8921747501008213
+5a8a6b625542996c9b8d5ed9,A_all10,hotpotqa,bridge,Camber Sands,Camber Sands,camber sands,1,1.0,1,1727,0.9818070000037551,False,1,0,0,1.0518955839797854
+5a7c25035542997c3ec972e5,A_all10,hotpotqa,bridge,Kolkata,Kolkata,kolkata,1,1.0,1,990,0.8102408330887556,False,1,0,0,0.9210680418182164
+5a76dc2d55429972597f13eb,A_all10,hotpotqa,bridge,"""Cheap Thrills"" by Sia","""Cheap Thrills""",cheap thrills,0,0.6666666666666666,1,1253,0.830182959092781,False,1,0,0,0.9183494998142123
+5a7aa2a255429941d65f270e,A_all10,hotpotqa,comparison,Bengt Mikael Stanne,Chester Bennington,chester bennington,0,0.0,1,1229,0.8046445420477539,False,1,0,0,0.8996505420655012
+5a7b23d355429931da12c9f1,A_all10,hotpotqa,comparison,Eric Gaffney,Eric Gaffney,eric gaffney,1,1.0,1,1411,0.9075288330204785,False,1,0,0,0.9699465001467615
+5ac258cc554299636651998e,A_all10,hotpotqa,bridge,Neneh Cherry,Neneh Cherry,neneh cherry,1,1.0,1,1071,0.8236041250638664,False,1,0,0,0.9089932087808847
+5ade157e55429939a52fe802,A_all10,hotpotqa,bridge,Czech Kingdom,Czech Kingdom,czech kingdom,1,1.0,1,1490,0.8299772499594837,False,1,0,0,0.8919317920226604
+5a7b48b15542995eb53be8eb,A_all10,hotpotqa,bridge,Microsoft Office,Microsoft Office file formats,microsoft office file formats,0,0.6666666666666666,1,1196,0.8026355418842286,False,1,0,0,0.8565553748048842
+5a8796f75542996e4f308865,A_all10,hotpotqa,bridge,Chevron Corporation,Chevron Corporation,chevron corporation,1,1.0,1,1467,0.7049627499654889,False,1,0,0,0.762624790892005
+5a7545605542993748c89807,A_all10,hotpotqa,bridge,Samuel Beckett,"Samuel Beckett's ""Eleuthéria""",samuel becketts eleuthéria,0,0.4,1,1150,0.9987853751517832,False,1,0,0,1.0406712091062218
+5adcfb5f5542990d50227d81,A_all10,hotpotqa,comparison,no,No.,no,1,1.0,1,1079,0.9786153330933303,False,1,0,0,1.0465697918552905
+5ac240ef55429951e9e684ef,A_all10,hotpotqa,bridge,2006,2006,2006,1,1.0,1,1193,0.7698929170146585,False,1,0,0,0.9211744170170277
+5ae3fcfc5542995dadf2428c,A_all10,hotpotqa,bridge,"November 20, 1942","Norman Greenbaum, November 20, 1942",norman greenbaum november 20 1942,0,0.7499999999999999,1,779,0.9746593749150634,False,1,0,0,1.01993045816198
+5a713a5a5542994082a3e6a9,A_all10,hotpotqa,bridge,Manchester United,Manchester United F.C.,manchester united fc,0,0.8,1,1632,0.8082718749064952,False,1,0,0,0.8718795420136303
+5ae4094655429970de88d896,A_all10,hotpotqa,bridge,Elvis' Christmas Album,Elvis' Christmas Album,elvis christmas album,1,1.0,1,1584,0.9676252920180559,False,1,0,0,1.02408670890145
+5a738225554299623ed4abc3,A_all10,hotpotqa,comparison,Bedknobs and Broomsticks,"Bedknobs and Broomsticks, 1971",bedknobs and broomsticks 1971,0,0.8571428571428571,1,1324,1.0538367920089513,False,1,0,0,1.140110959066078
+5a81a4135542990a1d231e37,A_all10,hotpotqa,bridge,1909,1909,1909,1,1.0,1,1646,1.367941375123337,False,1,0,0,1.4790444590616971
+5ac072ef554299294b218fe4,A_all10,hotpotqa,bridge,English,England,england,0,0.0,1,1257,0.811166332801804,False,1,0,0,0.8708936248440295
+5a7c7c225542996dd594b93f,A_all10,hotpotqa,bridge,John Safran,John Safran,john safran,1,1.0,1,1246,0.8246459579095244,False,1,0,0,0.8636371660977602
+5ae48e7e55429913cc20449d,A_all10,hotpotqa,bridge,Europe,Europe,europe,1,1.0,1,1211,0.8624212499707937,False,1,0,0,1.0177494171075523
+5addf0fd5542997dc79070d2,A_all10,hotpotqa,bridge,"Edgar Eugene Roland, Jr.",Ed Roland,ed roland,0,0.3333333333333333,1,1220,1.379010709002614,False,1,0,0,1.434145333012566
+5a88364c5542994846c1ce2e,A_all10,hotpotqa,comparison,yes,"Yes, America.",yes america,0,0.6666666666666666,1,802,0.9528317919466645,False,1,0,0,1.045870624948293
+5a7f5c9f55429969796c1a0f,A_all10,hotpotqa,bridge,Spring city,Spring city,spring city,1,1.0,1,1306,0.9478652910329401,False,1,0,0,1.0523407498840243
+5a7e96f655429934daa2fc39,A_all10,hotpotqa,bridge,Kassie DePaiva,Kassie DePaiva,kassie depaiva,1,1.0,1,1248,1.3793408749625087,False,1,0,0,1.5735425828024745
+5ae4563e5542996836b02c7f,A_all10,hotpotqa,bridge,over 600 stores,over 600 stores,over 600 stores,1,1.0,1,2076,0.9557567501906306,False,1,0,0,1.2249964999500662
+5ac50dd05542994611c8b343,A_all10,hotpotqa,bridge,2013,2013,2013,1,1.0,1,1508,1.1126838750205934,False,1,0,0,1.2372769999783486
+5a81c90a5542990a1d231eb4,A_all10,hotpotqa,comparison,no,No.,no,1,1.0,1,1195,0.747345041949302,False,1,0,0,0.8303888749796897
+5a7cbf8c554299452d57b9f4,A_all10,hotpotqa,comparison,Dinosaur,"Dinosaur, 2000",dinosaur 2000,0,0.6666666666666666,1,1726,0.8589745829813182,False,1,0,0,0.9830960421822965
+5a8bbb8c5542995d1e6f142e,A_all10,hotpotqa,bridge,Pakistan,Pakistan,pakistan,1,1.0,1,1072,0.8908938330132514,False,1,0,0,0.9636262499261647
+5a898872554299669944a540,A_all10,hotpotqa,bridge,Anandji Virji Shah,Anandji Virji Shah,anandji virji shah,1,1.0,1,1337,0.9013041669968516,False,1,0,0,0.9990956669207662
+5ac559bd5542993e66e82328,A_all10,hotpotqa,bridge,heavy metal,heavy metal,heavy metal,1,1.0,1,1510,0.8962323751766235,False,1,0,0,0.9922805828973651
+5a7624b85542992db947372c,A_all10,hotpotqa,bridge,"January 18, 1813","January 18, 1813",january 18 1813,1,1.0,1,1023,0.8730664171744138,False,1,0,0,0.9623088748194277
+5ae80d25554299540e5a5709,A_all10,hotpotqa,bridge,John Candy,John Candy,john candy,1,1.0,1,992,0.7713275409769267,False,1,0,0,0.8728156250435859
+5ac51c2255429924173fb5b4,A_all10,hotpotqa,bridge,Doc Hollywood,Doc Hollywood,doc hollywood,1,1.0,1,1001,0.8357493330258876,False,1,0,0,0.9127957499586046
+5a8347d65542996488c2e3f6,A_all10,hotpotqa,bridge,Kurt Russell,Kurt Russell,kurt russell,1,1.0,1,1361,1.000635459087789,False,1,0,0,1.1386288341600448
+5a76f45a5542994aec3b719b,A_all10,hotpotqa,bridge,Fountains of Wayne,Fountains of Wayne,fountains of wayne,1,1.0,1,1579,1.6230483748950064,False,1,0,0,1.690490041160956
+5adde6535542990dbb2f7ef9,A_all10,hotpotqa,comparison,Hail! Hail! Rock 'n' Roll,"Hail! Hail! Rock 'n' Roll, 1986",hail hail rock n roll 1986,0,0.9090909090909091,1,1522,1.1470639579929411,False,1,0,0,1.2130389588419348
+5ae1384355429920d5234329,A_all10,hotpotqa,bridge,artist,Artist,artist,1,1.0,1,990,0.9285512079950422,False,1,0,0,0.9863727090414613
+5a7bb2595542995eb53be99b,A_all10,hotpotqa,comparison,Arthur Hiller Penn,"George Kuchar, August 31, 1942",george kuchar august 31 1942,0,0.0,1,1262,0.9831594999413937,False,1,0,0,1.0474934161175042
+5a71474b5542994082a3e74f,A_all10,hotpotqa,bridge,The Sleaford and North Hykeham by-election,"Sleaford and North Hykeham by-election, 8 December 2016",sleaford and north hykeham byelection 8 december 2016,0,0.7692307692307693,1,1054,0.8987904998939484,False,1,0,0,0.9459409578703344
+5ae5caff554299546bf82f69,A_all10,hotpotqa,bridge,European route E 22,E22,e22,0,0.0,1,1237,1.104919167002663,False,1,0,0,1.1502370829693973
+5adf3ab95542992d7e9f92f3,A_all10,hotpotqa,bridge,Boston Celtics,Boston Celtics,boston celtics,1,1.0,1,1590,0.8322994578629732,False,1,0,0,0.8884068748448044
+5a7a59d15542996c55b2dd67,A_all10,hotpotqa,bridge,"Eve, and Trina","Diamond, Eve, Trina",diamond eve trina,0,0.6666666666666666,1,1707,0.81862987508066,False,1,0,0,0.8801807500422001
+5ac2ae4155429921a00ab030,A_all10,hotpotqa,bridge,Jane Goward,Pru Goward,pru goward,0,0.5,1,996,0.7895417909603566,False,1,0,0,0.851706667104736
+5a729cc25542991f9a20c532,A_all10,hotpotqa,bridge,Paul Avery,Susan Choi,susan choi,0,0.0,1,1021,0.7088738330639899,False,1,0,0,0.7601940419990569
+5ac3a10b5542995ef918c1c3,A_all10,hotpotqa,bridge,Battleship,Battleship,battleship,1,1.0,1,1819,1.1087035830132663,False,1,0,0,1.3364659999497235
+5a7b24fe55429931da12c9f7,A_all10,hotpotqa,comparison,German Spitz,German Spitz,german spitz,1,1.0,1,1396,0.7201257920823991,False,1,0,0,0.9016897501423955
+5a8ae00e5542992d82986fc7,A_all10,hotpotqa,bridge,Sam Tick,Sam Tick,sam tick,1,1.0,1,1524,0.8769078340847045,False,1,0,0,0.945677625015378
+5a83a7e15542992ef85e2347,A_all10,hotpotqa,bridge,Daniel Louis Castellaneta,Dan Castellaneta,dan castellaneta,0,0.4,1,1292,0.881504749879241,False,1,0,0,0.927056249929592
+5a79ea435542996c55b2dc9e,A_all10,hotpotqa,bridge,Rear Adm. J. Edward Snyder,Rear Adm. J. Edward Snyder,rear adm j edward snyder,1,1.0,1,1529,1.0066152920480818,False,1,0,0,1.0743636249098927
+5ae22ede554299234fd0441b,A_all10,hotpotqa,bridge,9Lives,9Lives,9lives,1,1.0,1,1550,0.9458115419838578,False,1,0,0,0.9972029170021415
+5a877fa45542993e715abf84,A_all10,hotpotqa,bridge,Nana Patekar,Nana Patekar,nana patekar,1,1.0,1,1184,0.8592206670437008,False,1,0,0,0.924114165827632
+5a7c6b86554299683c1c62ff,A_all10,hotpotqa,comparison,Hampton Del Ruth,"Hampton Del Ruth, September 7, 1879",hampton del ruth september 7 1879,0,0.6666666666666666,1,964,1.1458847089670599,False,1,0,0,1.2823506670538336
+5a88ca4e55429938390d3fc2,A_all10,hotpotqa,bridge,Prince George of Cambridge,Hugh Grosvenor,hugh grosvenor,0,0.0,1,1429,0.7522552500013262,False,1,0,0,0.8268165830522776
+5a80c79155429938b61421da,A_all10,hotpotqa,bridge,28,Twenty-eight seasons,twentyeight seasons,0,0.0,1,1699,0.7754683340899646,False,1,0,0,0.9072317499667406
+5a7cdd6b55429909bec76858,A_all10,hotpotqa,comparison,Louis XIV,"Edward Sharpe and the Magnetic Zeros, 2007",edward sharpe and magnetic zeros 2007,0,0.0,1,1230,0.9604617080185562,False,1,0,0,1.0208394590299577
+5adf37955542993a75d2642e,A_all10,hotpotqa,bridge,1994,2013,2013,0,0.0,1,1461,0.8713282078970224,False,1,0,0,0.9141209579538554
+5ac2e97d554299657fa290c0,A_all10,hotpotqa,bridge,American,Merck & Co.,merck co,0,0.0,1,1636,0.7382529170718044,False,1,0,0,0.8113012921530753
+5ade79335542997c77adee38,A_all10,hotpotqa,bridge,Ohio River,Ohio River,ohio river,1,1.0,1,1496,0.7750366250984371,False,1,0,0,0.8367496249265969
+5a88c92d5542993b751ca84e,A_all10,hotpotqa,comparison,The Beagle is a breed of small hound,hound,hound,0,0.2857142857142857,1,1038,0.7909977918025106,False,1,0,0,0.8428538341540843
+5a7363ec5542991f29ee2dd7,A_all10,hotpotqa,bridge,Key West,Key West,key west,1,1.0,1,1281,0.8783789579756558,False,1,0,0,0.9423887908924371
+5a8ba60b554299240d9c205b,A_all10,hotpotqa,bridge,Ludwig van Beethoven,Ludwig van Beethoven,ludwig van beethoven,1,1.0,1,1703,0.8125587501563132,False,1,0,0,0.8779032500460744
+5a77510b5542994aec3b728b,A_all10,hotpotqa,bridge,Carl August Nielsen,Carl Nielsen,carl nielsen,0,0.8,1,1152,0.7543703750707209,False,1,0,0,0.8083680409472436
+5adfb4b8554299603e418381,A_all10,hotpotqa,comparison,an opera,Opera,opera,1,1.0,1,1638,0.8745218750555068,False,1,0,0,0.9876071659382433
+5a7528e955429929fddd850e,A_all10,hotpotqa,comparison,Money,"Money, October 1972",money october 1972,0,0.5,1,1081,0.8522406248375773,False,1,0,0,0.9050623751245439
+5ab9188c5542991b5579f0f5,A_all10,hotpotqa,comparison,rock band,Rock,rock,0,0.6666666666666666,1,1042,1.2067092079669237,False,1,0,0,1.2593237499240786
+5ae6c0f35542991bbc97616f,A_all10,hotpotqa,bridge,first baseman and third baseman,First baseman and third baseman,first baseman and third baseman,1,1.0,1,1479,1.3946133749559522,False,1,0,0,1.4503171660471708
+5ae532e955429908b632656f,A_all10,hotpotqa,comparison,Chilopsis,Cunninghamia,cunninghamia,0,0.0,1,1478,0.8327624159865081,False,1,0,0,0.8839106659870595
+5a8911ad554299515336129c,A_all10,hotpotqa,bridge,Miss Universe 2010,Miss Universe 2010,miss universe 2010,1,1.0,1,1545,0.7964428751729429,False,1,0,0,0.9065493338275701
+5ae184185542990adbacf7ac,A_all10,hotpotqa,comparison,yes,Yes.,yes,1,1.0,1,1128,0.8352636659983546,False,1,0,0,0.8954363751690835
+5ab5f854554299637185c64e,A_all10,hotpotqa,bridge,Pakistani,Pakistan,pakistan,0,0.0,1,1406,0.7883951249532402,False,1,0,0,0.8352482910268009
+5a738fb4554299623ed4abf9,A_all10,hotpotqa,comparison,Pulandian District,Pulandian District,pulandian district,1,1.0,1,903,0.9111460000276566,False,1,0,0,1.1012179588433355
+5ab6973f554299110f219a25,A_all10,hotpotqa,bridge,Security Management is the monthly magazine of ASIS International,Security Management,security management,0,0.4,1,1165,0.72945720795542,False,1,0,0,0.9113669171929359
+5a77e62b5542992a6e59dfea,A_all10,hotpotqa,bridge,Tennessee,Tennessee,tennessee,1,1.0,1,1162,0.8252536670770496,False,1,0,0,0.8857082920148969
+5a7cad635542996dd594b97f,A_all10,hotpotqa,bridge,Michele Marie Bachmann,Michele Marie Bachmann,michele marie bachmann,1,1.0,1,954,1.385430125053972,False,1,0,0,1.4446775000542402
+5a901e5c55429933b8a2047c,A_all10,hotpotqa,bridge,Euripides,Euripides,euripides,1,1.0,1,1206,0.7737935001496226,False,1,0,0,0.8982614581473172
+5add2ba55542994ed6169ca8,A_all10,hotpotqa,bridge,Royal College of Music,Royal College of Music,royal college of music,1,1.0,1,1798,0.8842283750418574,False,1,0,0,0.9465806670486927
+5a7ae38c5542992d025e6721,A_all10,hotpotqa,comparison,Teinosuke Kinugasa,"Teinosuke Kinugasa, 1982",teinosuke kinugasa 1982,0,0.8,1,949,0.7500767090823501,False,1,0,0,0.8007866670377553
+5ac32b565542995ef918c154,A_all10,hotpotqa,bridge,North Avenue at Techwood Drive,Grant Field,grant field,0,0.0,1,1315,1.009671499952674,False,1,0,0,1.094841375015676
+5ab84de95542990e739ec8b4,A_all10,hotpotqa,bridge,7.2 million,7.2 million,72 million,1,1.0,1,1107,0.7938280419912189,False,1,0,0,0.834741999860853
+5ab2082f554299722f9b4c9f,A_all10,hotpotqa,comparison,won an Academy Award,Academy Award,academy award,0,0.8,1,924,1.3364089999813586,False,1,0,0,1.3837711249943823
+5a73b8d655429908901be31f,A_all10,hotpotqa,comparison,Stony Brook University,University of New Hampshire,university of new hampshire,0,0.28571428571428575,1,1315,0.7980557919945568,False,1,0,0,0.8775310001801699
+5a8c622a554299240d9c2142,A_all10,hotpotqa,bridge,Ursula Kroeber Le Guin,Ursula K. Le Guin,ursula k le guin,0,0.75,1,1146,1.2512210421264172,False,1,0,0,1.3044595420360565
+5a887293554299206df2b273,A_all10,hotpotqa,bridge,island of Spitsbergen,Spitsbergen,spitsbergen,0,0.5,1,1096,0.757548457942903,False,1,0,0,0.8217277920339257
+5ab871725542990e739ec8f8,A_all10,hotpotqa,comparison,Red House Painters,Red House Painters,red house painters,1,1.0,1,1324,0.7320857499726117,False,1,0,0,0.8186148339882493
+5a713f395542994082a3e6ea,A_all10,hotpotqa,bridge,the State House in Augusta,State House in Augusta,state house in augusta,1,1.0,1,1036,0.8840639579575509,False,1,0,0,0.9304749160073698
+5ac213805542992f1f2b37e7,A_all10,hotpotqa,bridge,November,November 2002,november 2002,0,0.6666666666666666,1,2283,0.8465653751045465,False,1,0,0,0.956175958039239
+5ac275e755429921a00aaf81,A_all10,hotpotqa,bridge,Ghana,Ghana,ghana,1,1.0,1,1238,0.774396708002314,False,1,0,0,0.9243012911174446
+5adc8cb45542994d58a2f651,A_all10,hotpotqa,bridge,Belgian,Belgian,belgian,1,1.0,1,1099,0.7572298748418689,False,1,0,0,0.8496289169415832
+5a7f87755542994857a76769,A_all10,hotpotqa,bridge,Australian,Australian,australian,1,1.0,1,1417,0.8600461250171065,False,1,0,0,0.9226949999574572
+5ae7308d5542991e8301cbb8,A_all10,hotpotqa,bridge,Caligula,Augustus,augustus,0,0.0,1,1746,0.8930087920743972,False,1,0,0,0.9542432499583811
+5ae3e1e95542994393b9e78b,A_all10,hotpotqa,bridge,ABC,ABC,abc,1,1.0,1,964,0.7159893750213087,False,1,0,0,0.7676900830119848
+5ac2a23a55429967731025cc,A_all10,hotpotqa,bridge,David Michael Bautista Jr.,Dave Bautista,dave bautista,0,0.3333333333333333,1,780,0.8981582908891141,False,1,0,0,0.9298647078685462
+5a75d35d5542992d0ec05ffe,A_all10,hotpotqa,comparison,Toppers Pizza,"Toppers Pizza, 1991",toppers pizza 1991,0,0.8,1,1019,0.7366199588868767,False,1,0,0,0.8057408749591559
+5a8f06075542995b44241f2d,A_all10,hotpotqa,bridge,The Lancia Rally,Walter Röhrl,walter röhrl,0,0.0,1,1290,0.8953574169427156,False,1,0,0,1.046245750039816
+5abb14a55542992ccd8e7f06,A_all10,hotpotqa,bridge,just over 1 million,just over 1 million constituents,just over 1 million constituents,0,0.888888888888889,1,1412,0.9856457498390228,False,1,0,0,1.0479547921568155
+5aba97ed55429901930fa84d,A_all10,hotpotqa,bridge,Amazing Stories,Wonder Stories,wonder stories,0,0.5,1,1792,0.8397686250973493,False,1,0,0,0.8982701669447124
+5a90b4fe55429916514e7525,A_all10,hotpotqa,bridge,110,More than 110 films.,more than 110 films,0,0.4,1,2338,0.8687297918368131,False,1,0,0,0.9216175829060376
+5a74994a55429974ef308c2e,A_all10,hotpotqa,bridge,Charlie Wilson,Charlie Wilson,charlie wilson,1,1.0,1,1612,1.0090027919504791,False,1,0,0,1.063626416027546
+5a8719fa55429960ec39b742,A_all10,hotpotqa,comparison,John Wayne Airport,John Wayne Airport,john wayne airport,1,1.0,1,1014,1.2561254578176886,False,1,0,0,1.3181112499441952
+5a8fa89c55429918e830d29f,A_all10,hotpotqa,bridge,Mexico-United States border region,"Various locations during the Indian Wars, Spanish–American War, Philippine–American War, Border War, and World War I.",various locations during indian wars spanish–american war philippine–american war border war and world war i,0,0.10526315789473685,1,1405,1.0454158340580761,False,1,0,0,1.363388166995719
+5abfde655542997719eab6f2,A_all10,hotpotqa,comparison,God Lives Underwater,Pennsylvania,pennsylvania,0,0.0,1,799,0.836574916029349,False,1,0,0,0.8733810828998685
+5a7b55375542995eb53be91f,A_all10,hotpotqa,bridge,Boston Celtics,Boston Celtics,boston celtics,1,1.0,1,1612,0.832240124931559,False,1,0,0,0.9220631669741124
+5abc87a8554299114383a13e,A_all10,hotpotqa,bridge,Richa Sharma,Richa Sharma,richa sharma,1,1.0,1,1030,0.7927992090117186,False,1,0,0,0.8298038328066468
+5a8888e35542997e5c09a5f6,A_all10,hotpotqa,bridge,"Smithfield, Rhode Island",Smithfield,smithfield,0,0.5,1,915,0.8176847919821739,False,1,0,0,0.8677959588821977
+5ab2958a554299449642c911,A_all10,hotpotqa,bridge,Alan Tudyk,Alan Tudyk,alan tudyk,1,1.0,1,1359,0.9099791669286788,False,1,0,0,0.9610931249335408
+5ae3599b5542992e3233c39d,A_all10,hotpotqa,bridge,Chris Corbould and Neil Corbould,"Chris Corbould, Neil Corbould",chris corbould neil corbould,0,0.888888888888889,1,1391,0.9556286248844117,False,1,0,0,1.0143902499694377
+5ac3d10b5542993915413952,A_all10,hotpotqa,comparison,Maria Esther Andion Bueno,Maria Bueno,maria bueno,0,0.6666666666666666,1,1108,0.7614484159275889,False,1,0,0,0.8189721670933068
+5a8dcbc0554299068b959df4,A_all10,hotpotqa,bridge,NATO,Operation Gladio,operation gladio,0,0.0,1,1161,0.8466868328396231,False,1,0,0,0.8977920000907034
+5a76f22055429972597f13fa,A_all10,hotpotqa,comparison,vocalist,Guitarist,guitarist,0,0.0,1,890,1.0508075410034508,False,1,0,0,1.0942072910256684
+5a72a3c45542994cef4bc3ac,A_all10,hotpotqa,bridge,Araminta Ross,Araminta Ross,araminta ross,1,1.0,1,1328,1.1541192079894245,False,1,0,0,1.2170866657979786
+5abe48675542991f66106119,A_all10,hotpotqa,bridge,Celtic,Celtic,celtic,1,1.0,1,1075,1.0323457079939544,False,1,0,0,1.0926062499638647
+5ab6ddb655429953192ad39e,A_all10,hotpotqa,bridge,Montreal,Montreal,montreal,1,1.0,1,1556,1.0844559171237051,False,1,0,0,1.1744624159764498
+5ac5391e5542994611c8b439,A_all10,hotpotqa,bridge,Spanish,Mexican,mexican,0,0.0,1,1309,0.7296082498505712,False,1,0,0,0.7725567910820246
+5ade279e5542992fa25da6fa,A_all10,hotpotqa,bridge,Carbon,Carbon County,carbon county,0,0.6666666666666666,1,1310,1.358919250080362,False,1,0,0,1.497558208880946
+5ae02b6c55429924de1b7044,A_all10,hotpotqa,comparison,Life,"Life, 1883",life 1883,0,0.6666666666666666,1,1178,0.8368698749691248,False,1,0,0,0.900535749970004
+5a8c5794554299240d9c2131,A_all10,hotpotqa,comparison,yes,Yes,yes,1,1.0,1,1295,0.7746909169945866,False,1,0,0,0.9013342082034796
+5a7a633a55429941d65f2609,A_all10,hotpotqa,comparison,Jang Hyun-seung,Jang Hyun-seung,jang hyunseung,1,1.0,1,970,1.1576592498458922,False,1,0,0,1.2231903329957277

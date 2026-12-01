@@ -1,0 +1,51 @@
+qid,system,benchmark,question_type,gold_answer,predicted_answer,predicted_answer_normalized,em,f1,llm_calls,total_tokens,latency_seconds,truncated,hops_used,graph_hops,dead_ends,wall_seconds
+5ae143ed55429920d5234360,B_adaptive,hotpotqa,bridge,1755,1755,1755,1,1.0,1,826,2.145057750167325,False,4,0,0,3.2287031661253422
+5abc19705542993a06baf86e,B_adaptive,hotpotqa,bridge,Dutch,"Halina Reijn, Dutch",halina reijn dutch,0,0.5,1,1103,1.3795904589351267,False,3,0,0,1.7431324580684304
+5ac3e0f7554299194317388b,B_adaptive,hotpotqa,bridge,Kevin Spacey,Kevin Spacey,kevin spacey,1,1.0,1,1052,0.966226875083521,False,3,0,0,1.0330083339940757
+5ae518655542993aec5ec139,B_adaptive,hotpotqa,bridge,40 members,40 members,40 members,1,1.0,1,656,0.6403104579076171,False,2,0,0,0.7404120001010597
+5ab985eb554299131ca42360,B_adaptive,hotpotqa,comparison,Greyia,Calibanus,calibanus,0,0.0,1,1690,1.1442304160445929,False,4,0,0,1.4620982080232352
+5a8753d95542994846c1cd63,B_adaptive,hotpotqa,comparison,yes,No.,no,0,0.0,1,659,0.8746859170496464,False,3,0,0,0.9425818747840822
+5ab97d0a5542996be202051e,B_adaptive,hotpotqa,bridge,John André,John André,john andré,1,1.0,1,1401,1.0575145829934627,False,3,0,0,1.2069914999883622
+5adef1b35542993a75d263af,B_adaptive,hotpotqa,bridge,Salma Hayek Pinault,Salma Hayek,salma hayek,0,0.8,1,860,0.8211862500756979,False,3,0,0,0.8891795419622213
+5a73b55855429978a71e9086,B_adaptive,hotpotqa,bridge,Gatwick Airport,Gatwick Airport,gatwick airport,1,1.0,1,1614,0.8138406670186669,False,4,0,0,1.06271370803006
+5ae80919554299540e5a56f6,B_adaptive,hotpotqa,bridge,The Changing Scottish Landscape,"""The Changing Scottish Landscape""",changing scottish landscape,1,1.0,1,870,0.8571401662193239,False,3,0,0,1.097669083159417
+5ae361605542994393b9e69b,B_adaptive,hotpotqa,bridge,"""Home of the Submarine Force""",Naval Submarine Base New London,naval submarine base new london,0,0.22222222222222224,1,743,0.7725822499487549,False,2,0,0,1.0247779998462647
+5ac3a76e554299741d48a2be,B_adaptive,hotpotqa,bridge,U2,U2,u2,1,1.0,1,1031,0.7164723330643028,False,3,0,0,1.0465312921442091
+5a7557d75542992d0ec05f68,B_adaptive,hotpotqa,bridge,Laurie Metcalf,Laurie Metcalf,laurie metcalf,1,1.0,1,1555,0.9191405419260263,False,4,0,0,1.0720200000796467
+5a8d12ca5542994ba4e3dbe2,B_adaptive,hotpotqa,bridge,"Nairobi, Kenya",Nairobi,nairobi,0,0.6666666666666666,1,871,0.6967682498507202,False,2,0,0,0.7833987909834832
+5ab7f6d35542993667794070,B_adaptive,hotpotqa,bridge,Cyclic Defrost,Cyclic Defrost,cyclic defrost,1,1.0,1,905,0.8510777908377349,False,2,0,0,1.0282941670157015
+5ac3d9135542995c82c4ac4c,B_adaptive,hotpotqa,bridge,729 at the 2010 census,729,729,0,0.4,1,1318,0.813797292066738,False,2,0,0,0.9383228339720517
+5ae129115542990adbacf722,B_adaptive,hotpotqa,bridge,Francis McPeake,"""Wild Mountain Thyme""",wild mountain thyme,0,0.0,1,1655,1.026862292084843,False,4,0,0,1.3836525408551097
+5a86769c5542994775f60776,B_adaptive,hotpotqa,bridge,Slaughterhouse-Five,Slaughterhouse-Five,slaughterhousefive,1,1.0,1,714,0.8680850001983345,False,2,0,0,1.1342239580117166
+5ab31864554299233954ff06,B_adaptive,hotpotqa,bridge,strings,Sarod,sarod,0,0.0,1,1011,0.8897567500825971,False,2,0,0,1.056153625017032
+5a7b1023554299042af8f6c2,B_adaptive,hotpotqa,comparison,Ride a Wild Pony,"The Many Adventures of Winnie the Pooh, March 11, 1977",many adventures of winnie pooh march 11 1977,0,0.0,1,1516,0.965683541027829,False,4,0,0,1.286694916896522
+5ac19f405542991316484b5b,B_adaptive,hotpotqa,comparison,dogs,dog breeds,dog breeds,0,0.0,1,708,0.8327500419691205,False,2,0,0,1.1400372090283781
+5ae382ee5542992e3233c430,B_adaptive,hotpotqa,bridge,Modern thinkers associated with classical realism are Carl von Clausewitz,Classical Realism,classical realism,0,0.33333333333333337,1,1438,0.8430005840491503,False,4,0,0,1.209809583844617
+5adcdf455542994ed6169c11,B_adaptive,hotpotqa,bridge,Royal Air Force,Battle of Britain,battle of britain,0,0.0,1,943,0.8319626250304282,False,4,0,0,1.0799582910258323
+5ac35a7e554299741d48a257,B_adaptive,hotpotqa,bridge,Norwegian language,Norwegian,norwegian,0,0.6666666666666666,1,1379,0.7391329170204699,False,2,0,0,0.8407287090085447
+5ab2659e554299340b5254b2,B_adaptive,hotpotqa,bridge,the Parthian Empire,Parthian Empire,parthian empire,1,1.0,1,645,0.8580389998387545,False,2,0,0,0.9207328329794109
+5adcbb815542994ed6169bde,B_adaptive,hotpotqa,bridge,Stone Brewing,Stone Brewing,stone brewing,1,1.0,1,1122,0.8675654998514801,False,4,0,0,0.9833685839548707
+5a74f8bd5542993748c8976a,B_adaptive,hotpotqa,bridge,Tim Cluess,Tim Cluess,tim cluess,1,1.0,1,780,0.9647307079285383,False,2,0,0,1.0274824590887874
+5ade25ed5542997c77aded70,B_adaptive,hotpotqa,bridge,the Cold War (1947–91),Cold War,cold war,0,0.8,1,1451,0.8891172499861568,False,4,0,0,1.0126109591219574
+5a78ae8b5542990784727730,B_adaptive,hotpotqa,bridge,about 115 miles (185 km),115 miles,115 miles,0,0.5714285714285715,1,1172,0.7791491248644888,False,4,0,0,0.8855506670661271
+5ae12a4b55429920d52342df,B_adaptive,hotpotqa,bridge,Puli Alam,Logar Province,logar province,0,0.0,1,1386,0.9709127079695463,False,3,0,0,1.0484587498940527
+5ae22eae554299495565da30,B_adaptive,hotpotqa,bridge,310,310,310,1,1.0,1,1261,0.8121047499589622,False,3,0,0,1.0765771670266986
+5ab6aa4c55429953192ad359,B_adaptive,hotpotqa,bridge,"""Kitty Hawk""",Kitty Hawk,kitty hawk,1,1.0,1,1433,0.8168949170503765,False,4,0,0,1.1068414160981774
+5adf3e835542993a75d26442,B_adaptive,hotpotqa,bridge,Marvel,"Nick Fury, Agent of S.H.I.E.L.D.",nick fury agent of shield,0,0.0,1,1000,0.9175003750715405,False,4,0,0,1.1503455410711467
+5a8ee3a755429917b4a5be02,B_adaptive,hotpotqa,bridge,"Harry Lillis ""Bing"" Crosby Jr.",Bing Crosby,bing crosby,0,0.5714285714285715,1,776,0.78103066701442,False,4,0,0,0.8620452501345426
+5ac0dcf25542996f0d89cc2c,B_adaptive,hotpotqa,bridge,Jane Mayer,Jane Mayer,jane mayer,1,1.0,1,1052,1.0932217501103878,False,3,0,0,1.237936417106539
+5a7e618155429949594199b0,B_adaptive,hotpotqa,bridge,Albany,Albany,albany,1,1.0,1,1675,1.322319583967328,False,4,0,0,1.5713538751006126
+5ab916e155429919ba4e23a4,B_adaptive,hotpotqa,bridge,Chiwetel Ejiofor,Chiwetel Ejiofor,chiwetel ejiofor,1,1.0,1,612,1.3591260828543454,False,2,0,0,1.5711597080808133
+5a713b325542994082a3e6b5,B_adaptive,hotpotqa,bridge,Agra,Agra,agra,1,1.0,1,1049,0.9561507089529186,False,4,0,0,1.2281811251305044
+5a87c13f5542996e4f30890c,B_adaptive,hotpotqa,bridge,Rome,Rome,rome,1,1.0,1,1329,0.6526701250113547,False,4,0,0,0.9049947499297559
+5a8843cd5542994846c1ce75,B_adaptive,hotpotqa,bridge,Buffalo,Mwabvi river,mwabvi river,0,0.0,1,1231,0.8587425840087235,False,4,0,0,1.0315495000686496
+5ab90d8955429916710eb0f1,B_adaptive,hotpotqa,bridge,Smoothie King Center,Smoothie King Center,smoothie king center,1,1.0,1,1270,0.8388529578223825,False,4,0,0,1.2079646249767393
+5ae788fa55429952e35ea964,B_adaptive,hotpotqa,bridge,extensive use of segues,jam band sound,jam band sound,0,0.0,1,921,0.8448802910279483,False,4,0,0,1.0611125829163939
+5ae1925a554299492dc91b48,B_adaptive,hotpotqa,bridge,Charlotte Carnegie,James Kenneth Stephen,james kenneth stephen,0,0.0,1,502,0.805768916849047,False,2,0,0,0.8725842498242855
+5ae1443855429920d5234362,B_adaptive,hotpotqa,bridge,World War II,World War II,world war ii,1,1.0,1,1692,0.8987850830890238,False,4,0,0,1.0283535420894623
+5ac54c435542993e66e822d1,B_adaptive,hotpotqa,bridge,Oklahoma State University,Oklahoma State,oklahoma state,0,0.8,1,1765,0.812397165922448,False,4,0,0,0.9388673750218004
+5a7a77425542995eb53be83e,B_adaptive,hotpotqa,comparison,Brady Seals,Nick Carter,nick carter,0,0.0,1,1062,0.7279464171733707,False,4,0,0,0.8485848328564316
+5a7153d05542994082a3e7dc,B_adaptive,hotpotqa,comparison,Nusretiye Mosque,Nusretiye Mosque,nusretiye mosque,1,1.0,1,1217,0.7340032500214875,False,4,0,0,0.8357090409845114
+5ae361805542992e3233c3c9,B_adaptive,hotpotqa,bridge,Georgetown University,Georgetown University,georgetown university,1,1.0,1,1665,0.9067334579303861,False,4,0,0,1.047520583961159
+5a72688c5542997f827839b2,B_adaptive,hotpotqa,comparison,Turkey,Turkey,turkey,1,1.0,1,1043,0.7906604160089046,False,4,0,0,0.9469456670340151
+5a7ce0ce554299452d57ba92,B_adaptive,hotpotqa,bridge,William McKinley,William McKinley,william mckinley,1,1.0,1,1277,0.8884569171350449,False,3,0,0,0.9604604998603463

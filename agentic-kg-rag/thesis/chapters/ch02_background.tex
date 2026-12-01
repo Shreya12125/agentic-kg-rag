@@ -1,0 +1,40 @@
+\label{chap.2}
+This chapter gives the background needed to follow the rest of the thesis.
+
+\section{Retrieval-Augmented Generation}
+A large language model answers from what it learnt during training, which is fixed at training time, and it can state a wrong fact with confidence. Retrieval-augmented generation addresses this by fetching passages relevant to the question and giving them to the model as part of its input \cite{lewis2020rag}. A RAG system therefore has a retriever that chooses the passages and a generator that writes the answer. In this thesis the generator, gpt-4o-mini \cite{openai2024gpt4omini}, is never trained. It is called through an API with a fixed instruction, the retrieved text (its context) and the question. Text is counted in tokens, the word pieces the model reads and writes, and since providers charge per token, the tokens of a call measure its cost. The temperature is set to zero, so that the model picks its most likely next token, but its output is still not fully deterministic (Section~\ref{sec:bg-stats}).
+
+\section{Embeddings and Similarity}
+\label{sec:bg-embed}
+A sentence encoder maps a text to a fixed-length vector, its embedding, such that texts with similar meanings have nearby vectors \cite{reimers2019sbert}. The encoder used here is all-MiniLM-L6-v2 \cite{minilm_model}, distilled from a larger model \cite{wang2020minilm}, with 384-dimensional vectors. Writing $\mathbf{e}(x)$ for the embedding of a text $x$, similarity is measured by the cosine
+\begin{equation}
+	\cos\big(\mathbf{e}(x), \mathbf{e}(y)\big) = \frac{\mathbf{e}(x) \cdot \mathbf{e}(y)}{\lVert \mathbf{e}(x) \rVert \, \lVert \mathbf{e}(y) \rVert},
+	\label{eq:cos}
+\end{equation}
+which lies between $-1$ and $1$. All embeddings are normalised to unit length, so the cosine is the dot product. Dense retrieval embeds every passage and the question and returns the passages with the highest cosine, here with an exact FAISS index \cite{johnson2019faiss}. Its known weakness is that it finds what looks like the question: a passage about an entity the question does not mention can be exactly what is needed and still score low, which is the core difficulty of multi-hop questions.
+
+\section{Knowledge Graphs}
+A knowledge graph stores facts as triples $(s, r, o)$, a subject, a relation and an object, such as (Men with Brooms, composer, Paul Gross). Each entity is a node and each triple a directed edge labelled with its relation. In Wikidata every entity has an identifier called a QID, so two mentions with the same QID are the same entity however they are written. In a graph built from text, entities have only their names, and deciding whether two names refer to the same entity (entity resolution, or merging) becomes a problem of its own. Graphs are held in memory with NetworkX \cite{hagberg2008networkx} as directed multigraphs. A walk starts from a set of nodes, the frontier, and moves along outgoing edges, each move being a graph hop. Matching the question's entities to graph nodes is called entity linking, and the mentions are usually found by named entity recognition (NER) \cite{honnibal2020spacy}.
+
+\section{Multi-Hop Questions}
+A multi-hop question needs two or more facts to be combined, and its reasoning chain is the sequence of triples leading from the question's entities to the answer. 2WikiMultiHopQA \cite{ho2020twowiki} labels each question with one of four types:
+\begin{itemize}
+	\item \emph{compositional}: a chain of two facts, the second about the entity the first reaches (\enquote{Where was the director of film X born?});
+	\item \emph{inference}: two facts whose combination gives a relation, such as a grandparent from two parent facts;
+	\item \emph{comparison}: the same attribute of two entities, compared (\enquote{Which film came out first, X or Y?});
+	\item \emph{bridge-comparison}: a comparison whose attributes are each reached through a chain (\enquote{Do the directors of films X and Y have the same nationality?}).
+\end{itemize}
+HotpotQA \cite{yang2018hotpotqa} uses two types, \emph{bridge} and \emph{comparison}. The entity a chain passes through, such as the director above, is called the bridge entity, and it is what single-shot retrieval most often misses. Both datasets are used in their distractor setting, in which every question comes with ten passages: those needed to answer it and related but useless distractors.
+
+\section{Evaluation Metrics}
+\label{sec:bg-metrics}
+Answers are scored with the two metrics of SQuAD \cite{rajpurkar2016squad}. Prediction and gold answer are first lower-cased, stripped of punctuation and of the articles \enquote{a}, \enquote{an} and \enquote{the}, and whitespace is collapsed. Exact match (EM) is 1 if the two strings are then identical and 0 otherwise. F1 treats them as bags of tokens: with $p$ the share of predicted tokens in the gold answer and $r$ the share of gold tokens in the prediction, $\mathrm{F1} = 2pr/(p + r)$, or 0 when no token is shared. EM is strict, so \enquote{French} for \enquote{France} scores 0, and many answers marked wrong by lexical matching are in fact correct \cite{kamalloo2023evaluating}. EM and F1 are therefore always reported together.
+
+\section{Comparing Systems Statistically}
+\label{sec:bg-stats}
+The paired bootstrap estimates a confidence interval for the difference between two systems that answered the same questions \cite{efron1993bootstrap}. For systems $X$ and $Y$ with per-question scores $x_i$ and $y_i$, the question indices are resampled with replacement $B$ times, the mean difference
+\begin{equation}
+	\bar{d}^{(b)} = \frac{1}{n} \sum_{i \in S_b} (x_i - y_i)
+	\label{eq:boot}
+\end{equation}
+is computed for each resample $b$, and its 2.5th and 97.5th percentiles form a 95\% interval. A difference is called significant when its interval excludes zero. McNemar's test compares two systems using only the questions on which exactly one of them is right \cite{mcnemar1947note}, and Holm's procedure adjusts $p$-values for multiple comparisons \cite{holm1979simple}. Proportions on small samples are given Wilson score intervals \cite{wilson1927probable}. The minimum detectable effect is the smallest true difference an experiment would detect with 80\% power at the 5\% level, which says what a null result rules out. Youden's $J$ \cite{youden1950index}, the true-positive rate minus the false-positive rate, is used to choose a threshold that best separates two groups.

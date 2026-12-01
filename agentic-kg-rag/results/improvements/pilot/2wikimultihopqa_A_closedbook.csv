@@ -1,0 +1,51 @@
+qid,system,benchmark,question_type,gold_answer,predicted_answer,predicted_answer_normalized,em,f1,llm_calls,total_tokens,latency_seconds,truncated,hops_used,graph_hops,dead_ends,wall_seconds
+91edc89c0bdc11eba7f7acde48001122,A_closedbook,2wikimultihopqa,compositional,Cahiers du cinéma,Les Films Du Losange,les films du losange,0,0.28571428571428575,1,58,2.2100057499483228,False,0,0,0,2.210039291996509
+cd80e22a08d711ebbd9aac1f6bf848b6,A_closedbook,2wikimultihopqa,bridge_comparison,yes,Switzerland,switzerland,0,0.0,1,64,1.069299791008234,False,0,0,0,1.0693158749490976
+ab94845c0baf11ebab90acde48001122,A_closedbook,2wikimultihopqa,inference,Theuderic I,Gottfried,gottfried,0,0.0,1,53,1.1198911250103265,False,0,0,0,1.1199074578471482
+d347b6500bdb11eba7f7acde48001122,A_closedbook,2wikimultihopqa,compositional,Austria,India,india,0,0.0,1,54,1.0618651669938117,False,0,0,0,1.0618857499212027
+672e556408de11ebbd9eac1f6bf848b6,A_closedbook,2wikimultihopqa,comparison,Friedrich Paschen,Ernst Bessey,ernst bessey,0,0.0,1,58,0.9411591670941561,False,0,0,0,0.9411932078655809
+396b04e7089911ebbd77ac1f6bf848b6,A_closedbook,2wikimultihopqa,bridge_comparison,Blood Of The Losers,Blood Of The Losers,blood of losers,1,1.0,1,63,0.78004354191944,False,0,0,0,0.7800623748917133
+f6e8ecc80bae11ebab90acde48001122,A_closedbook,2wikimultihopqa,inference,Gruffudd Fychan II,Owain Glyndŵr,owain glyndŵr,0,0.0,1,59,0.7997612918261439,False,0,0,0,0.7998013747856021
+390da94e08a411ebbd7cac1f6bf848b6,A_closedbook,2wikimultihopqa,bridge_comparison,Dokuz Dağın Efesi,Dokuz Dağın Efesi,dokuz dağın efesi,1,1.0,1,71,0.7338125421665609,False,0,0,0,0.7338309579063207
+01b2d6ae0bdd11eba7f7acde48001122,A_closedbook,2wikimultihopqa,compositional,1027,Not available.,not available,0,0.0,1,57,0.7357986671850085,False,0,0,0,0.7358185828197747
+21eb30140bde11eba7f7acde48001122,A_closedbook,2wikimultihopqa,compositional,Mount Holyoke College,Columbia University,columbia university,0,0.0,1,60,0.8610503331292421,False,0,0,0,0.8610677500255406
+8c6ba65608e511ebbda4ac1f6bf848b6,A_closedbook,2wikimultihopqa,bridge_comparison,Bir Türk'E Gönül Verdim,"Brutti Di Notte, 1979",brutti di notte 1979,0,0.0,1,72,0.8042306248098612,False,0,0,0,0.8042514161206782
+435eb4480baf11ebab90acde48001122,A_closedbook,2wikimultihopqa,inference,Vladimir II Monomakh,Vladimir I,vladimir i,0,0.4,1,54,1.0452402918599546,False,0,0,0,1.0452568749897182
+2cc66d74089011ebbd72ac1f6bf848b6,A_closedbook,2wikimultihopqa,bridge_comparison,Life Hits,Life Hits,life hits,1,1.0,1,59,0.8466369169764221,False,0,0,0,0.8466811669059098
+95f1b1b6087511ebbd67ac1f6bf848b6,A_closedbook,2wikimultihopqa,bridge_comparison,Insaciable,A Night's Adventure,nights adventure,0,0.0,1,60,0.874176082899794,False,0,0,0,0.8742081250529736
+fcc41df80bda11eba7f7acde48001122,A_closedbook,2wikimultihopqa,compositional,Calgary,"Toronto, Canada",toronto canada,0,0.0,1,59,0.9304797081276774,False,0,0,0,0.9305078750476241
+eec1dcfb08b911ebbd88ac1f6bf848b6,A_closedbook,2wikimultihopqa,bridge_comparison,Battle Of Memories,"Battle Of Memories, 1988",battle of memories 1988,0,0.8571428571428571,1,67,0.6905585001222789,False,0,0,0,0.690595000050962
+d64d24180bd911eba7f7acde48001122,A_closedbook,2wikimultihopqa,compositional,"Weston-super-Mare, Somerset","Santiago, Chile",santiago chile,0,0.0,1,58,0.8551947909872979,False,0,0,0,0.8552196251694113
+5d18eb8408e311ebbda4ac1f6bf848b6,A_closedbook,2wikimultihopqa,bridge_comparison,Hanuman Patal Vijay,"Young And Dangerous: The Prequel, 1996",young and dangerous prequel 1996,0,0.0,1,75,0.9418865831103176,False,0,0,0,0.9419044170062989
+8b16280408ce11ebbd94ac1f6bf848b6,A_closedbook,2wikimultihopqa,comparison,yes,No.,no,0,0.0,1,60,1.0097325420938432,False,0,0,0,1.009768957970664
+8dfa054a0bda11eba7f7acde48001122,A_closedbook,2wikimultihopqa,compositional,28 November 1993,"June 22, 1994",june 22 1994,0,0.0,1,60,0.8608173748943955,False,0,0,0,0.8608362090308219
+a7f5782a0bdb11eba7f7acde48001122,A_closedbook,2wikimultihopqa,compositional,Dearborn,Melbourne,melbourne,0,0.0,1,51,0.7399385841563344,False,0,0,0,0.7399596250616014
+9f500386089111ebbd73ac1f6bf848b6,A_closedbook,2wikimultihopqa,bridge_comparison,Rolling In Money,"A Fine, Windy Day",fine windy day,0,0.0,1,70,0.8121478329412639,False,0,0,0,0.8121807081624866
+95561eb008e111ebbda2ac1f6bf848b6,A_closedbook,2wikimultihopqa,bridge_comparison,Best Of The Best 3: No Turning Back,Ven Mi Corazón Te Llama,ven mi corazón te llama,0,0.0,1,74,0.781961458036676,False,0,0,0,0.7819852081593126
+f8819f3308a011ebbd78ac1f6bf848b6,A_closedbook,2wikimultihopqa,bridge_comparison,Her Luck In London,The Death Kiss,death kiss,0,0.0,1,61,0.7427423750050366,False,0,0,0,0.7427615420892835
+22a62e140bde11eba7f7acde48001122,A_closedbook,2wikimultihopqa,compositional,23 October 1378,"Isabella of Castile, November 26, 1504",isabella of castile november 26 1504,0,0.0,1,69,0.7649731668643653,False,0,0,0,0.7649940000846982
+f64d2f04086111ebbd5dac1f6bf848b6,A_closedbook,2wikimultihopqa,bridge_comparison,Darwin'S Nightmare,Hell To Pay,hell to pay,0,0.0,1,63,0.8852501669898629,False,0,0,0,0.8852740409784019
+fec1cc4a087911ebbd67ac1f6bf848b6,A_closedbook,2wikimultihopqa,bridge_comparison,Así En El Cielo Como En La Tierra,Buck And The Preacher,buck and preacher,0,0.0,1,71,0.846430541947484,False,0,0,0,0.8464576248079538
+0729da3c0bde11eba7f7acde48001122,A_closedbook,2wikimultihopqa,compositional,23 August 1478,"Margaret of France, 1483.",margaret of france 1483,0,0.0,1,68,0.7701677079312503,False,0,0,0,0.7701830421574414
+65a915cc0bda11eba7f7acde48001122,A_closedbook,2wikimultihopqa,compositional,Hungarian,Transylvania,transylvania,0,0.0,1,55,0.6899981249589473,False,0,0,0,0.6900107080582529
+77dc576a0bdd11eba7f7acde48001122,A_closedbook,2wikimultihopqa,compositional,London,New York City,new york city,0,0.0,1,58,1.272459666011855,False,0,0,0,1.272476291982457
+d18d25fa084f11ebbd56ac1f6bf848b6,A_closedbook,2wikimultihopqa,bridge_comparison,Twisted Mistress,"Köpekler Adası, March 23, 2018",köpekler adası march 23 2018,0,0.0,1,72,1.4565078751184046,False,0,0,0,1.456528167007491
+1a3535d20bdd11eba7f7acde48001122,A_closedbook,2wikimultihopqa,compositional,Filmfare Award,Filmfare Award,filmfare award,1,1.0,1,57,0.740333833033219,False,0,0,0,0.7403545840643346
+cab3205608d411ebbd98ac1f6bf848b6,A_closedbook,2wikimultihopqa,comparison,Der Wixxer,"Der Wixxer, 2004",der wixxer 2004,0,0.8,1,61,0.925475207855925,False,0,0,0,0.9255007079336792
+06df84220bda11eba7f7acde48001122,A_closedbook,2wikimultihopqa,compositional,Weferlingen,Bayreuth,bayreuth,0,0.0,1,66,0.7222309170756489,False,0,0,0,0.7222725409083068
+36ecf33a0bde11eba7f7acde48001122,A_closedbook,2wikimultihopqa,compositional,"UCLA School of Theater, Film and Television",Harvard University,harvard university,0,0.0,1,55,0.7602925419341773,False,0,0,0,0.7603214168921113
+c2ccbd23087811ebbd67ac1f6bf848b6,A_closedbook,2wikimultihopqa,comparison,no,United States,united states,0,0.0,1,67,0.6392706669867039,False,0,0,0,0.6393127909395844
+ce9cda1608a111ebbd79ac1f6bf848b6,A_closedbook,2wikimultihopqa,comparison,Vindhyarani,"My Friend Pinto, 2010",my friend pinto 2010,0,0.0,1,61,1.0775208750274032,False,0,0,0,1.0775457920972258
+c4bdfbea08c911ebbd92ac1f6bf848b6,A_closedbook,2wikimultihopqa,comparison,Ausaf Ali,Ausaf Ali,ausaf ali,1,1.0,1,53,0.7998002499807626,False,0,0,0,0.7998280839528888
+500cf3b40bda11eba7f7acde48001122,A_closedbook,2wikimultihopqa,compositional,Torre Annunziata,Nepal,nepal,0,0.0,1,58,0.802354124840349,False,0,0,0,0.8023783748503774
+f0441dea0bd911eba7f7acde48001122,A_closedbook,2wikimultihopqa,compositional,Luxembourgish,"Newark, New Jersey",newark new jersey,0,0.0,1,55,0.7293229580391198,False,0,0,0,0.7293435838073492
+afc5b57c0bdd11eba7f7acde48001122,A_closedbook,2wikimultihopqa,compositional,United States,Battle of the Little Bighorn,battle of little bighorn,0,0.0,1,55,0.8145364590454847,False,0,0,0,0.8145579998381436
+e66957060baf11ebab90acde48001122,A_closedbook,2wikimultihopqa,inference,"Karl Alexander, 5th Prince of Thurn and Taxis",Vladimir Adlerberg,vladimir adlerberg,0,0.0,1,54,0.9251715419813991,False,0,0,0,0.9252022921573371
+e1d2c3a708af11ebbd83ac1f6bf848b6,A_closedbook,2wikimultihopqa,bridge_comparison,Outlaw King,"Outlaw King, 2018",outlaw king 2018,0,0.8,1,63,0.8108000420033932,False,0,0,0,0.8108286669012159
+2e2fabfc095e11ebbdafac1f6bf848b6,A_closedbook,2wikimultihopqa,comparison,Scandal At The Girls' School,"Scandal At The Girls' School, 2023",scandal at girls school 2023,0,0.888888888888889,1,70,0.8896717501338571,False,0,0,0,0.8896928331814706
+0d4b4cfc0bde11eba7f7acde48001122,A_closedbook,2wikimultihopqa,compositional,American,United States,united states,0,0.0,1,52,0.753180667059496,False,0,0,0,0.7531969998963177
+16915f740bdc11eba7f7acde48001122,A_closedbook,2wikimultihopqa,compositional,Le Plessis-Bouchard,"Rome, 1981",rome 1981,0,0.0,1,63,0.8260537090245634,False,0,0,0,0.8260799169074744
+7cb81afc0bd911eba7f7acde48001122,A_closedbook,2wikimultihopqa,compositional,New York,"New York City, New York",new york city new york,0,0.5714285714285715,1,64,0.8871544171124697,False,0,0,0,0.8871736659202725
+ff2926840bd911eba7f7acde48001122,A_closedbook,2wikimultihopqa,compositional,Yuen Siu-tien,Zhang Yimou,zhang yimou,0,0.0,1,62,0.7455854581203312,False,0,0,0,0.7456129170022905
+bf3aacfc086211ebbd5dac1f6bf848b6,A_closedbook,2wikimultihopqa,bridge_comparison,Land And Freedom,Land And Freedom,land and freedom,1,1.0,1,60,0.8213216671720147,False,0,0,0,0.8213378749787807
+08292515088411ebbd6dac1f6bf848b6,A_closedbook,2wikimultihopqa,comparison,Sampathige Savaal,"Stella's Oorlog, 2019",stellas oorlog 2019,0,0.0,1,69,1.0896246249321848,False,0,0,0,1.089638375211507

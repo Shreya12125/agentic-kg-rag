@@ -1,0 +1,27 @@
+Extract the facts stated in the passage below as (subject, relation, object) triples, in the style of Wikidata statements.
+
+Subject:
+- The specific named entity the fact is about: a person, place, organization, work, event, etc., explicitly named in the passage.
+- Never a pronoun or a generic phrase such as "he", "the film", "the series", "the company". Write the full name it refers to instead (usually the passage title, "{title}").
+
+Relation:
+- A short lowercase noun phrase naming an attribute of the subject, such that "<subject>'s <relation> is <object>." is a true English sentence about the subject.
+- Use one of these whenever it fits: instance of, genre, occupation, country, country of citizenship, nationality, place of birth, date of birth, place of death, date of death, spouse, father, mother, child, sibling, educated at, employer, member of, position held, award received, founder, founded date, headquarters location, location, located in, part of, director, producer, screenwriter, composer, performer, cast member, author, publisher, record label, original broadcaster, publication date, release date, first broadcast date, inception date, owned by, parent organization, capital, population, area, league, sports team, notable work, character role.
+- Otherwise coin a similar noun phrase. Never a verb, a preposition, or "is".
+
+Direction:
+- The subject is the entity the fact describes and the object is the value of that attribute. "X is part of Y" is (X, part of, Y); "Y was directed by Z" is (Y, director, Z); "A was founded in B in 1990" is (A, location, B) and (A, founded date, 1990).
+
+Object:
+- A specific named entity, a date, or a quantity, written as the passage gives it. For "instance of" or "genre", a short category name (e.g. "television series", "film", "village"), not a description.
+- Never a descriptive clause or sentence fragment.
+
+Other rules:
+- Use only facts the passage states. Do not add outside knowledge.
+- One fact per triple; a fact with several values becomes several triples.
+- Skip anything that cannot be expressed in this form.
+
+Passage title: {title}
+Passage: {text}
+
+Respond with JSON only, in exactly this form: {{"triples": [["subject", "relation", "object"], ...]}}

@@ -1,0 +1,26 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption[Per-type paired differences on the evaluation sample in the three graph settings]{Per-type paired differences on the evaluation sample in the three graph settings. B is the original run of Table~\ref{tab:main}. Differences are paired (same questions); intervals are 95\% bootstrap intervals (10{,}000 resamples, seed 42). $^{\dagger}$: interval includes zero.}
+\label{tab:types-all}
+\begin{tabular}{llcccc}
+\toprule
+Setting & Type & C $-$ B (EM) & PC-C $-$ B (EM) & PC-C $-$ C (EM) & PC-C $-$ B (F1) \\
+\midrule
+Training only & Compositional & \begin{tabular}[c]{@{}c@{}}$-$0.147\\ {\tiny [$-$0.192, $-$0.102]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.000$^{\dagger}$\\ {\tiny [$-$0.051, 0.049]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.147\\ {\tiny [0.114, 0.183]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$-$0.076\\ {\tiny [$-$0.124, $-$0.028]}\end{tabular} \\
+ & Inference & \begin{tabular}[c]{@{}c@{}}$+$0.019$^{\dagger}$\\ {\tiny [$-$0.065, 0.103]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.028$^{\dagger}$\\ {\tiny [$-$0.056, 0.121]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.009$^{\dagger}$\\ {\tiny [$-$0.019, 0.047]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$-$0.027$^{\dagger}$\\ {\tiny [$-$0.108, 0.055]}\end{tabular} \\
+ & Comparison & \begin{tabular}[c]{@{}c@{}}$+$0.133\\ {\tiny [0.062, 0.204]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.111\\ {\tiny [0.040, 0.182]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$-$0.022$^{\dagger}$\\ {\tiny [$-$0.058, 0.009]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$-$0.055$^{\dagger}$\\ {\tiny [$-$0.119, 0.008]}\end{tabular} \\
+ & Bridge-comp. & \begin{tabular}[c]{@{}c@{}}$+$0.306\\ {\tiny [0.224, 0.384]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.283\\ {\tiny [0.201, 0.361]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$-$0.023$^{\dagger}$\\ {\tiny [$-$0.068, 0.023]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$-$0.019$^{\dagger}$\\ {\tiny [$-$0.095, 0.054]}\end{tabular} \\
+\midrule
+Masked & Compositional & \begin{tabular}[c]{@{}c@{}}$-$0.127\\ {\tiny [$-$0.176, $-$0.080]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.022$^{\dagger}$\\ {\tiny [$-$0.031, 0.073]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.149\\ {\tiny [0.114, 0.187]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$-$0.057\\ {\tiny [$-$0.108, $-$0.007]}\end{tabular} \\
+ & Inference & \begin{tabular}[c]{@{}c@{}}$+$0.056$^{\dagger}$\\ {\tiny [$-$0.037, 0.150]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.084$^{\dagger}$\\ {\tiny [$-$0.009, 0.187]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.028$^{\dagger}$\\ {\tiny [$-$0.009, 0.075]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.011$^{\dagger}$\\ {\tiny [$-$0.074, 0.097]}\end{tabular} \\
+ & Comparison & \begin{tabular}[c]{@{}c@{}}$+$0.133\\ {\tiny [0.062, 0.204]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.124\\ {\tiny [0.053, 0.196]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$-$0.009$^{\dagger}$\\ {\tiny [$-$0.036, 0.018]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$-$0.041$^{\dagger}$\\ {\tiny [$-$0.104, 0.020]}\end{tabular} \\
+ & Bridge-comp. & \begin{tabular}[c]{@{}c@{}}$+$0.306\\ {\tiny [0.224, 0.384]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.301\\ {\tiny [0.215, 0.384]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$-$0.005$^{\dagger}$\\ {\tiny [$-$0.046, 0.037]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$-$0.017$^{\dagger}$\\ {\tiny [$-$0.095, 0.059]}\end{tabular} \\
+\midrule
+Unmasked & Compositional & \begin{tabular}[c]{@{}c@{}}$-$0.062\\ {\tiny [$-$0.118, $-$0.007]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.241\\ {\tiny [0.178, 0.301]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.303\\ {\tiny [0.258, 0.345]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.147\\ {\tiny [0.091, 0.202]}\end{tabular} \\
+ & Inference & \begin{tabular}[c]{@{}c@{}}$+$0.196\\ {\tiny [0.093, 0.299]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.336\\ {\tiny [0.224, 0.449]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.140\\ {\tiny [0.075, 0.215]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.251\\ {\tiny [0.156, 0.344]}\end{tabular} \\
+ & Comparison & \begin{tabular}[c]{@{}c@{}}$+$0.147\\ {\tiny [0.071, 0.222]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.111\\ {\tiny [0.040, 0.182]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$-$0.036$^{\dagger}$\\ {\tiny [$-$0.076, 0.004]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$-$0.058$^{\dagger}$\\ {\tiny [$-$0.123, 0.006]}\end{tabular} \\
+ & Bridge-comp. & \begin{tabular}[c]{@{}c@{}}$+$0.247\\ {\tiny [0.164, 0.324]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.301\\ {\tiny [0.215, 0.379]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.055\\ {\tiny [0.014, 0.100]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$-$0.013$^{\dagger}$\\ {\tiny [$-$0.092, 0.062]}\end{tabular} \\
+\bottomrule
+\end{tabular}
+\end{table}

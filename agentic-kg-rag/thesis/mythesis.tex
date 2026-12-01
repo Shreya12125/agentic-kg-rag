@@ -1,0 +1,257 @@
+%AMRITA UNIVERSITY PH.D latex template...Created by Chungath, CYS-CBE%
+
+\documentclass[a4paper, 12pt]{report}
+%\renewcommand{\bibname}{References}
+\usepackage[margin=0.8in]{geometry}
+
+\usepackage{bold-extra}
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage [english]{babel}
+\usepackage [autostyle, english = american]{csquotes}
+\MakeOuterQuote{"}
+%\usepackage[a4paper,top=30mm,bottom=30mm]{geometry}
+\usepackage{setspace}
+\onehalfspacing
+\graphicspath{{images/}{figures/}}
+\usepackage{amsthm}
+%\usepackage{hyperref}
+%\hypersetup{colourlinks=true,linkcolour=blue}
+\usepackage{array}
+%\usepackage{parskip}
+\usepackage{cite}
+\usepackage{longtable}
+\usepackage{fancyhdr}
+\usepackage{titletoc}
+\theoremstyle{definition}
+\newtheorem{Definition}{Definition}[section]
+
+% Packages added for this thesis (preamble only; no class or style file is changed).
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, positioning, fit, shapes.geometric}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{caption}
+\captionsetup{font=small, labelfont=bf}
+\usepackage{url}
+\usepackage{siunitx}
+\usepackage{listings}
+\lstset{basicstyle=\ttfamily\scriptsize, breaklines=true, columns=fullflexible, frame=single, keepspaces=true}
+\input{generated/results_macros}
+\input{generated/build_commit}
+
+\newcommand{\ThesisTitle}{Agentic Knowledge Graph Retrieval with Path-Conditioned Traversal for Multi-Hop Question Answering}
+
+%-------------------------------------------------------------
+% title page
+\begin{document}
+	\pagenumbering{gobble}
+	\thispagestyle{empty}
+	\begin{large}
+		\begin{center}
+			{\Large\bfseries{AGENTIC KNOWLEDGE GRAPH RETRIEVAL WITH PATH-CONDITIONED TRAVERSAL FOR MULTI-HOP QUESTION ANSWERING}}\\
+			\vspace{1.3cm}
+			A Thesis \\
+			\vspace{.1cm}
+			Submitted in partial fulfilment for the Degree of\\
+			\vspace{.1cm}
+			BACHELOR OF TECHNOLOGY\\
+			\vspace{.1cm}
+            in
+            \vspace{.1cm}
+            \\ COMPUTER SCIENCE AND ENGINEERING (ARTIFICIAL INTELLIGENCE) \\
+			\vspace{1cm}
+			by\\ \vspace{0.2cm}
+			\vspace{.1cm}
+			{\Large\bfseries{SHRUTI SIVAKUMAR (CB.SC.U4AIE23254)}} \\
+            {\Large\bfseries{VIDA NADHEERA S (CB.SC.U4AIE23244)}} \\
+            {\Large\bfseries{SHREYA SRIRAM (CB.SC.U4AIE23248)}} \\
+            \vspace{3cm}
+
+			\includegraphics[scale=0.8]{univA.png}\\
+			\vfill
+			DEPARTMENT OF ARTIFICIAL INTELLIGENCE\\
+			\Large{\textbf{AMRITA VISHWA VIDYAPEETHAM}}\\
+			{\large COIMBATORE CAMPUS (INDIA)}\\
+			\vspace*{.3cm}
+			OCTOBER 2026
+		\end{center}
+	\end{large}
+	%------------------------------------------------------------------------------------
+	% bonafide certificate
+	\newpage
+	\begin{center}
+
+		{\large DEPARTMENT OF ARTIFICIAL INTELLIGENCE}\\
+		\Large{ \textbf{AMRITA VISHWA VIDYAPEETHAM}}\\
+			{\large COIMBATORE CAMPUS}\\
+		\vspace*{2.2cm}
+		%\includegraphics[width=5cm,height=5cm,keepaspectratio]{university.jpg}
+		\includegraphics[scale=0.8]{univA.png}\\
+		\vspace*{1.5cm}
+		{\Large \textbf{BONAFIDE CERTIFICATE}}
+	\end{center}
+	\vspace*{.8cm}
+	{\sloppy\noindent This is to certify that the thesis entitled \enquote{\textbf{\ThesisTitle}} submitted by \textbf{Shruti Sivakumar, Roll. No: CB.SC.U4AIE23254}, \textbf{Vida Nadheera S, Roll. No: CB.SC.U4AIE23244} and \textbf{Shreya Sriram, Roll. No: CB.SC.U4AIE23248} for the award of the \textbf{Degree of Bachelor of Technology} under the \textbf{Faculty of Engineering} is a bonafide record of the work carried out by him/her under my guidance and supervision at \enquote{Department of Artificial Intelligence}, Amrita Vishwa Vidyapeetham, Coimbatore Campus.\par}
+	%\vspace*{0.5cm}
+    \vfill
+    Submitted for the examination held on 28 October 2026
+    \vfill
+    \textbf{INTERNAL EXAMINER}    \hspace{5cm}      \textbf{EXTERNAL EXAMINER}
+    \vfill
+\begin{center}
+		\textbf{Dr. Ardra P. S.}\\
+	Thesis Advisor,\\
+	Assistant Professor (Sr. Gd.),\\
+	Department of Artificial Intelligence,\\
+	Amrita Vishwa Vidyapeetham,\\
+	Coimbatore Campus,\\
+	India.
+\end{center}
+
+	%-------------------------------------------------------------------------------
+	% Declaration page
+	\newpage
+	\begin{center}
+	{\large DEPARTMENT OF ARTIFICIAL INTELLIGENCE}\\
+	\Large{ \textbf{AMRITA VISHWA VIDYAPEETHAM}}\\
+
+	{\large COIMBATORE CAMPUS}\\
+
+
+		\vspace*{2.5cm}
+		\large {\textbf{DECLARATION}}
+		\vspace*{.3cm}
+	\end{center}
+
+	{\sloppy\noindent We,\textbf{ Shruti Sivakumar},  \textbf{Reg. No: CB.SC.U4AIE23254}, \textbf{ Vida Nadheera S},  \textbf{Reg. No: CB.SC.U4AIE23244} and \textbf{ Shreya Sriram},  \textbf{Reg. No: CB.SC.U4AIE23248} hereby declare that this thesis entitled \enquote{\textbf{\ThesisTitle}} is the record of the original work done by us under the guidance of \textbf{Dr. Ardra P. S.}, Assistant Professor (Sr. Gd.), Department of Artificial Intelligence, Amrita Vishwa Vidyapeetham, Coimbatore Campus. To the best of our knowledge, this work has not formed the basis for the award of any degree/diploma/associateship/fellowship or a similar award to any candidate in any University.\par}\vspace{\baselineskip}
+
+	\vspace*{1cm}
+	\noindent{\bf Place:\hfill Signature of the Students} \\
+	\noindent {\bf Date: }
+	\vfill
+	\begin{center}
+		\large{COUNTERSIGNED}\\
+	\end{center}
+	\vspace{0.6in}
+
+\begin{center}
+		\textbf{Dr. K.P Soman}\\
+	Professor and Dean, \\
+	Department of Artificial Intelligence \\ Amrita Vishwa Vidyapeetham,\\
+	Coimbatore Campus,\\
+	India.
+\end{center}
+
+	%-----------------------------------------------------------------------------
+	\clearpage
+	\pagenumbering{roman}
+	\begin{singlespace}
+	\tableofcontents
+	\end{singlespace}
+
+	\chapter*{Acknowledgements}
+	\addcontentsline{toc}{chapter}{Acknowledgements}
+	\input{chapters/acknowledgements}
+	\chapter*{Contribution Statement}
+	\addcontentsline{toc}{chapter}{Contribution Statement}
+	\input{chapters/contribution}
+	\begin{singlespace}
+	\listoffigures
+	\addcontentsline{toc}{chapter}{List of figures}
+	\listoftables
+	\addcontentsline{toc}{chapter}{List of tables}
+	\end{singlespace}
+	\newpage
+%\chapter*{Abbreviations}
+\section*{{\huge Abbreviations}\hfill} \addcontentsline{toc}{chapter}{\textbf{Abbreviations}}
+\vspace{1.2cm}
+\begin{tabular}{lll}
+%\vspace{.5cm}
+API ~~~~&--&~~~~ Application Programming Interface\\
+CI ~~~~&--&~~~~ Confidence Interval\\
+EM ~~~~&--&~~~~ Exact Match\\
+F1 ~~~~&--&~~~~ Harmonic mean of token precision and recall\\
+KG ~~~~&--&~~~~ Knowledge Graph\\
+KGQA ~~~~&--&~~~~ Knowledge Graph Question Answering\\
+LLM ~~~~&--&~~~~ Large Language Model\\
+NER ~~~~&--&~~~~ Named Entity Recognition\\
+PC-C ~~~~&--&~~~~ System C with path-conditioned edge scoring\\
+QA ~~~~&--&~~~~ Question Answering\\
+QID ~~~~&--&~~~~ Wikidata item identifier\\
+RAG ~~~~&--&~~~~ Retrieval-Augmented Generation\\
+\end{tabular}
+\newpage
+\section*{{\huge List of symbols}\hfill} \addcontentsline{toc}{chapter}{\textbf{List of symbols}}
+\vspace{1.2cm}
+\begin{tabular}{lll}
+$ q $ ~~~~&--&~~~~ A question\\
+$ \mathcal{D}_q $ ~~~~&--&~~~~ The ten passages given with question $q$\\
+$ \mathcal{G} = (\mathcal{V}, \mathcal{E}) $ ~~~~&--&~~~~ Knowledge graph with nodes $\mathcal{V}$ and labelled edges $\mathcal{E}$\\
+$ (s, r, o) $ ~~~~&--&~~~~ A triple: subject, relation, object\\
+$ \mathcal{F} $ ~~~~&--&~~~~ Frontier: the graph nodes a walk can move from\\
+$ \mathbf{e}(\cdot) $ ~~~~&--&~~~~ Sentence encoder, mapping text to a unit vector\\
+$ \cos(\cdot,\cdot) $ ~~~~&--&~~~~ Cosine similarity\\
+$ k $ ~~~~&--&~~~~ Passages retrieved per retrieval step\\
+$ T_B, T_C $ ~~~~&--&~~~~ Step budgets of Systems B and C\\
+$ \theta $ ~~~~&--&~~~~ Dead-end threshold of graph traversal\\
+$ \tau $ ~~~~&--&~~~~ Stopping threshold of adaptive stopping\\
+$ P_h $ ~~~~&--&~~~~ Verbalised path before graph hop $h$\\
+$ \Delta $ ~~~~&--&~~~~ Paired difference in a metric between two systems\\
+\end{tabular}
+\chapter*{Abstract}
+\addcontentsline{toc}{chapter}{Abstract}
+\input{chapters/abstract}
+
+\clearpage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+\chapter{Introduction}
+\input{chapters/ch01_introduction}
+\chapter{Background}
+\input{chapters/ch02_background}
+\chapter{Related Work}
+\input{chapters/ch03_related}
+\chapter{Problem Formulation}
+\input{chapters/ch04_problem}
+\chapter{Methodology}
+\input{chapters/ch05_method}
+\chapter{Experimental Setup}
+\input{chapters/ch06_setup}
+\chapter{Results}
+\input{chapters/ch07_results}
+\chapter{Analysis and Discussion}
+\input{chapters/ch08_discussion}
+\chapter{Limitations and Threats to Validity}
+\input{chapters/ch09_limitations}
+\chapter{Conclusion and Scope for further Research}
+\input{chapters/ch10_conclusion}
+\appendix
+\chapter{Reproducing the Results}
+\input{chapters/appA_reproduction}
+\chapter{Prompt Templates}
+\input{chapters/appB_prompts}
+\chapter{Additional Tables}
+\input{chapters/appC_tables}
+\chapter{Annotation Protocol}
+\input{chapters/appD_annotation}
+
+%\addcontentsline{toc}{chapter}{\textbf{References}}
+\newpage
+\renewcommand{\bibname}{References}
+\bibliographystyle{ieeetr}
+\addcontentsline{toc}{chapter}{References}
+\begin{singlespace}
+\bibliography{references}
+\end{singlespace}
+
+\chapter*{List of Publications \\ \large(Based on the Research Work)}
+\addcontentsline{toc}{chapter}{List of Publications Based on the Research Work}
+\noindent Nil
+
+\end{document}

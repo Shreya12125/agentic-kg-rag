@@ -1,0 +1,27 @@
+\label{chap.9}
+This chapter gathers the limitations of the work, most of which have been stated next to the results they affect, so that every conclusion can be judged against all of them at once.
+
+\section{Internal Validity}
+\paragraph{The graph contains the evaluation chains.} The pooled 2WikiMultiHopQA graph includes the validation split, so every evaluation question's chain is in the unmasked graph. Every System C result is therefore reported in three settings, with the training-split graph as primary. The masked graph also removes true facts a complete graph would contain, and the training-split graph covers fewer of the sample's seed entities (\Rp[0]{derived.kg.train.present_share} against \Rp[0]{derived.kg.devtrain.present_share}), so it is sparser as well as cleaner. Neither reproduces a real, complete knowledge base.
+
+\paragraph{Gold seed identifiers.} System C starts from gold entity identifiers that Systems A and B do not receive, and these include the bridge entity of chain questions. Removing the bridge entity, or using the learned linker, made no significant difference, but both checks used only the unmasked graph. The learned linker with the training-split graph was not run, and whether the comparison-question lead depends on the gold seeds was not isolated.
+
+\paragraph{Design on the evaluation sample.} $\theta$, the path-conditioning rule and the linker's mention rules were designed on the 2WikiMultiHopQA evaluation sample, so System C's results there are in-sample. Path conditioning held up end to end on the held-out set, but $\theta$ was never chosen on held-out data and is not optimal. The held-out set was also used to check the linker and to calibrate $\tau$; neither set a parameter of System C or PC-C.
+
+\paragraph{The offline diagnosis.} The second-hop analysis started from the gold bridge entity and the gold first edge, and live walks were not logged hop by hop, so the share of live second-hop failures caused by threshold rejection was not measured directly. The source of the comparison-question lead, the cause of the HotpotQA deficit and PC-C's drop on bridge-comparison questions at four steps are likewise untested explanations.
+
+\section{Construct Validity}
+\paragraph{Metrics.} EM and F1 are lexical: EM rejects a correct answer phrased differently, and F1 rewards partial overlap that may not be correct. They ranked Systems C and B differently on 2WikiMultiHopQA, which is why both are reported. An alias-aware EM existed only for 2WikiMultiHopQA, and no human or model judgement of correctness was made. The unavailable-answer share is a phrase-matching proxy not checked by hand.
+
+\paragraph{Cost.} Per-question cost counts the tokens of the single call. It leaves out the local encoder and the graph's memory at question time, about \Rd[1]{costs.build2w.mem_max_gb} GB for 2WikiMultiHopQA. End-to-end time was measured on 100 questions on one machine, and dollar figures use the model's list prices at release. The 2WikiMultiHopQA construction cost is that of assembling existing triples, not of building a graph from text, and the HotpotQA break-even figures describe a cheaper but less accurate system.
+
+\paragraph{Graph quality.} The extracted graph was checked on \Ri{misc.verify.correct.n} edges by one team member, giving a wide interval (\Rpci{misc.verify.correct}) and no measure of agreement between annotators. The loose connectivity rule produces false links, so the cost of conservative merging is only an upper bound.
+
+\section{Statistical Conclusion Validity}
+Two identical runs changed between \Rp[0]{nondet.min_flip} and \Rp[0]{nondet.max_flip} of the answers and moved exact match by up to \Rd{nondet.max_em_diff}, while most configurations were run once; the bootstrap intervals cover the choice of questions but not this variation. About sixty configurations were compared, mostly exploratory, and Holm's correction covers only the six planned comparisons, so some exploratory differences reported as significant would not survive a full correction. Per-type groups are as small as \Ri{2w.s.A.n_inference} inference questions, where a non-significant difference does not show the absence of an effect.
+
+\section{External Validity}
+All experiments use the distractor setting, in which retrieval is nearly saturated, so behaviour over a large open collection is not shown. Only two datasets were used; MuSiQue, in the zeroth-review plan, was not evaluated. The HotpotQA graph was extracted only from the sample's passages, and 2WikiMultiHopQA's Wikidata relations read naturally in the template, which likely favours the walk over graphs with free-phrase relations. A single language model and encoder were used throughout.
+
+\section{Literature Search and Reproducibility}
+The positioning of path conditioning rests on a search of the web, OpenAlex and arXiv for work that conditions later retrieval or traversal steps on earlier ones. It found the subgraph retriever of Zhang et al.\ \cite{zhang2022subgraph} and multi-hop dense retrieval \cite{xiong2021mdr}, but no report of the threshold interaction for a training-free walker; this is a statement about the search, not proof that none exists. Every table, figure and number is generated from stored result files. The wall-clock time of the extraction run and the rows deleted after the machine slept were not logged, and one row of the extraction-prompt comparison (verb- and preposition-style relations) is omitted because its original procedure could not be reproduced.

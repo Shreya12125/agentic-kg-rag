@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption[Further configurations on the 2WikiMultiHopQA evaluation sample (unmasked graph)]{Further configurations on the 2WikiMultiHopQA evaluation sample (unmasked graph). Each configuration is compared with a baseline from the same group of runs: A and B diagnostics with the October repeat runs of A and B, source passages with the original PC-C run made with it, and the three- and four-hop runs with the ablation runs at the same budget. Differences are paired (same questions); intervals are 95\% bootstrap intervals (10{,}000 resamples, seed 42). $^{\dagger}$: interval includes zero.}
+\label{tab:diag2w}
+\begin{tabular}{lrrrlc}
+\toprule
+Configuration & EM & F1 & Tokens & vs. & $\Delta$EM [95\% CI] \\
+\midrule
+PC-C + source passages & 0.494 & 0.621 & 354 & PC-C (original) & $-$0.010 [$-$0.040, 0.020]$^{\dagger}$ \\
+PC-C, three hops & 0.500 & 0.647 & 307 & C, 3 hops & $+$0.117 [0.093, 0.140] \\
+PC-C, four hops & 0.486 & 0.671 & 581 & C, 4 hops & $+$0.082 [0.060, 0.104] \\
+A, all ten passages & 0.288 & 0.551 & 950 & A (repeat) & $+$0.043 [0.014, 0.072] \\
+A, no context (closed book) & 0.176 & 0.265 & 61 & A (repeat) & $-$0.069 [$-$0.101, $-$0.038] \\
+B, top-passage reformulation & 0.280 & 0.520 & 656 & B (repeat) & $+$0.004 [$-$0.014, 0.022]$^{\dagger}$ \\
+PC-C, repeated run & 0.508 & 0.584 & 157 & PC-C (original) & $+$0.004 [$-$0.005, 0.013]$^{\dagger}$ \\
+\bottomrule
+\end{tabular}
+\end{table}

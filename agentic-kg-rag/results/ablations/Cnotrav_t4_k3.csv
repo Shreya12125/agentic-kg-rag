@@ -1,0 +1,1001 @@
+qid,system,benchmark,question_type,gold_answer,predicted_answer,predicted_answer_normalized,em,f1,llm_calls,total_tokens,latency_seconds,truncated,hops_used,graph_hops,dead_ends,wall_seconds
+91edc89c0bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Cahiers du cinéma,Les Films du Losange,les films du losange,0,0.28571428571428575,1,1292,1.4335465000476688,False,4,0,0,1.5438681249506772
+cd80e22a08d711ebbd9aac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,yes,No.,no,0,0.0,1,413,0.8121434580534697,False,4,0,0,0.8726633749902248
+ab94845c0baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Theuderic I,Theudebert I,theudebert i,0,0.5,1,1021,0.8896452500484884,False,4,0,0,1.0311139998957515
+d347b6500bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Austria,Germany,germany,0,0.0,1,504,0.7744754168670624,False,4,0,0,0.8571468328591436
+672e556408de11ebbd9eac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Friedrich Paschen,"Ernst Bessey, 1957",ernst bessey 1957,0,0.0,1,932,0.80676179099828,False,4,0,0,0.8976282919757068
+396b04e7089911ebbd77ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Blood Of The Losers,"Blood of the Losers, 2008",blood of losers 2008,0,0.8571428571428571,1,446,1.122138791019097,False,4,0,0,1.1801881659775972
+f6e8ecc80bae11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Gruffudd Fychan II,Owain Glyndŵr,owain glyndŵr,0,0.0,1,1331,1.3112115000840276,False,4,0,0,1.4012071669567376
+390da94e08a411ebbd7cac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Dokuz Dağın Efesi,"Dokuz Dağın Efesi, August 4, 2012",dokuz dağın efesi august 4 2012,0,0.6666666666666666,1,813,1.4105060840956867,False,4,0,0,1.569495749892667
+01b2d6ae0bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,1027,"Albert III, Count of Namur, born 1027",albert iii count of namur born 1027,0,0.25,1,892,1.105555959045887,False,4,0,0,1.2045832499861717
+21eb30140bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Mount Holyoke College,Temple University,temple university,0,0.0,1,620,0.8961363749112934,False,4,0,0,0.9742016671225429
+8c6ba65608e511ebbda4ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Bir Türk'E Gönül Verdim,Bir Türk'e Gönül Verdim,bir türke gönül verdim,1,1.0,1,423,0.8564002078492194,False,4,0,0,0.9626929168589413
+435eb4480baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Vladimir II Monomakh,Vladimir II Monomakh,vladimir ii monomakh,1,1.0,1,1424,0.8940125000663102,False,4,0,0,0.9721403329167515
+2cc66d74089011ebbd72ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Life Hits,Life Hits,life hits,1,1.0,1,338,0.8384479999076575,False,4,0,0,0.9743005419149995
+95f1b1b6087511ebbd67ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Insaciable,Insaciable,insaciable,1,1.0,1,693,0.7826632079668343,False,4,0,0,0.8850842090323567
+fcc41df80bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Calgary,"Calgary, Alberta",calgary alberta,0,0.6666666666666666,1,663,0.9219840841833502,False,4,0,0,0.9949163750279695
+eec1dcfb08b911ebbd88ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Battle Of Memories,"Battle of Memories, 1981",battle of memories 1981,0,0.8571428571428571,1,488,0.9271975418087095,False,4,0,0,1.0450956670101732
+d64d24180bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"Weston-super-Mare, Somerset","Weston-super-Mare, Somerset",westonsupermare somerset,1,1.0,1,595,0.8186129578389227,False,4,0,0,0.8760027079842985
+5d18eb8408e311ebbda4ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Hanuman Patal Vijay,"Hanuman Patal Vijay, 1951",hanuman patal vijay 1951,0,0.8571428571428571,1,1055,1.2436834580730647,False,4,0,0,1.4524893339257687
+8b16280408ce11ebbd94ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,No.,no,0,0.0,1,763,0.8580051250755787,False,4,0,0,0.9955524581018835
+8dfa054a0bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,28 November 1993,28 November 1993,28 november 1993,1,1.0,1,1348,1.0342105838935822,False,4,0,0,1.2156206250656396
+a7f5782a0bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Dearborn,"Australia, 2008",australia 2008,0,0.0,1,1030,0.8064240422099829,False,4,0,0,0.8800829579122365
+9f500386089111ebbd73ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Rolling In Money,"Rolling in Money, 1885",rolling in money 1885,0,0.8571428571428571,1,492,0.8351033341605216,False,4,0,0,0.8866892911028117
+95561eb008e111ebbda2ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Best Of The Best 3: No Turning Back,"Best of the Best 3: No Turning Back, 1995",best of best 3 no turning back 1995,0,0.9333333333333333,1,1017,1.085895458003506,False,4,0,0,1.2613536668941379
+f8819f3308a011ebbd78ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Her Luck In London,"The Death Kiss, May 2, 1951",death kiss may 2 1951,0,0.0,1,933,1.067084665875882,False,4,0,0,1.1548454170115292
+22a62e140bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,23 October 1378,September 1407,september 1407,0,0.0,1,1140,0.974976958008483,False,4,0,0,1.075107416138053
+f64d2f04086111ebbd5dac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Darwin'S Nightmare,"Hell to Pay, 2014",hell to pay 2014,0,0.0,1,853,0.8679504168685526,False,4,0,0,0.9644685410894454
+fec1cc4a087911ebbd67ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Así En El Cielo Como En La Tierra,"Buck and the Preacher, 1972",buck and preacher 1972,0,0.0,1,1747,1.0168838331010193,False,4,0,0,1.160312042105943
+0729da3c0bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,23 August 1478,23 August 1478,23 august 1478,1,1.0,1,1043,0.7759945411235094,False,4,0,0,0.8430362502112985
+65a915cc0bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Hungarian,Transylvania,transylvania,0,0.0,1,1792,0.9401702079921961,False,4,0,0,1.095393457915634
+77dc576a0bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,London,England,england,0,0.0,1,604,0.8575369170866907,False,4,0,0,0.9790122089907527
+d18d25fa084f11ebbd56ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Twisted Mistress,"Twisted Mistress, 6 February 1989",twisted mistress 6 february 1989,0,0.5714285714285715,1,1055,0.8956780410371721,False,4,0,0,0.996318917023018
+1a3535d20bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Filmfare Award,Filmfare Award for Best Music Director (1958),filmfare award for best music director 1958,0,0.4444444444444445,1,1276,0.8368012090213597,False,4,0,0,0.9364599999971688
+cab3205608d411ebbd98ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Der Wixxer,"Der Wixxer, 2004",der wixxer 2004,0,0.8,1,1126,0.969711999874562,False,4,0,0,1.0733457910828292
+06df84220bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Weferlingen,Weferlingen,weferlingen,1,1.0,1,1136,0.8695467079523951,False,4,0,0,0.9687737089116126
+36ecf33a0bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"UCLA School of Theater, Film and Television","UCLA School of Theater, Film and Television",ucla school of theater film and television,1,1.0,1,608,0.9274375829845667,False,4,0,0,0.9998340830206871
+c2ccbd23087811ebbd67ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,no,No.,no,1,1.0,1,733,1.3279802920296788,False,4,0,0,1.4253447910305113
+ce9cda1608a111ebbd79ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Vindhyarani,"Vindhyarani, 1948",vindhyarani 1948,0,0.6666666666666666,1,916,0.8865525419823825,False,4,0,0,0.9900283329188824
+c4bdfbea08c911ebbd92ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Ausaf Ali,Ausaf Ali,ausaf ali,1,1.0,1,428,0.7987970840185881,False,4,0,0,0.894893208052963
+500cf3b40bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Torre Annunziata,Torre Annunziata,torre annunziata,1,1.0,1,1316,0.7765382078941911,False,4,0,0,0.8779461670201272
+f0441dea0bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Luxembourgish,Luxembourg,luxembourg,0,0.0,1,1230,0.8189274161122739,False,4,0,0,0.9205087081063539
+afc5b57c0bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,United States,Standing Rock Indian Reservation,standing rock indian reservation,0,0.0,1,1390,0.8851363330613822,False,4,0,0,1.0668239169754088
+e66957060baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,"Karl Alexander, 5th Prince of Thurn and Taxis",Karl Alexander Fürst von Thurn und Taxis,karl alexander fürst von thurn und taxis,0,0.5333333333333333,1,967,1.0749625840689987,False,4,0,0,1.1670126249082386
+e1d2c3a708af11ebbd83ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Outlaw King,"Outlaw King, 2018",outlaw king 2018,0,0.8,1,788,0.9382226669695228,False,4,0,0,1.0320182091090828
+2e2fabfc095e11ebbdafac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Scandal At The Girls' School,"Dangerous Night, 2003",dangerous night 2003,0,0.0,1,641,0.8595172499772161,False,4,0,0,0.9519021671731025
+0d4b4cfc0bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,American,United States,united states,0,0.0,1,1338,1.0092226669657975,False,4,0,0,1.1189127918332815
+16915f740bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Le Plessis-Bouchard,Le Plessis-Bouchard,le plessisbouchard,1,1.0,1,717,0.7567594170104712,False,4,0,0,0.8454899159260094
+7cb81afc0bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,New York,"Glen Cove, Long Island, New York",glen cove long island new york,0,0.5,1,1038,0.9169418751262128,False,4,0,0,1.0816465830430388
+ff2926840bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Yuen Siu-tien,Yuen Siu-tien,yuen siutien,1,1.0,1,952,0.9822825838346034,False,4,0,0,1.1350335839670151
+bf3aacfc086211ebbd5dac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Land And Freedom,"Land and Freedom, 1936",land and freedom 1936,0,0.8571428571428571,1,690,0.9078799581620842,False,4,0,0,1.1100531669799238
+08292515088411ebbd6dac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Sampathige Savaal,"Sampathige Savaal, 1974",sampathige savaal 1974,0,0.8,1,1147,0.8746177079156041,False,4,0,0,0.9736205409280956
+dfe5c5e8088211ebbd6dac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Richard Cawley,Richard Cawley,richard cawley,1,1.0,1,771,1.0461849579587579,False,4,0,0,1.2841901660431176
+7b3f24c80bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,New York,"New York, New York",new york new york,0,0.6666666666666666,1,1198,0.9555348330177367,False,4,0,0,1.1582578748930246
+c6339a040bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Melbourne,Not specified.,not specified,0,0.0,1,786,0.8128528750967234,False,4,0,0,0.9741998750250787
+9bdc27880bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"Lodi, New Jersey","Lodi, New Jersey",lodi new jersey,1,1.0,1,799,1.1171765408944339,False,4,0,0,1.2694923330564052
+95fc33400bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,French,French,french,1,1.0,1,1333,0.7437575000803918,False,4,0,0,0.8871654169633985
+680863e20bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Gräfelfing,"Gräfelfing, Bavaria",gräfelfing bavaria,0,0.6666666666666666,1,644,0.9803921671118587,False,4,0,0,1.1985325829591602
+1c5985f60bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,4 October 1872,4 October 1872,4 october 1872,1,1.0,1,1837,0.9454760001972318,False,4,0,0,1.0460356250405312
+6034a51a093811ebbdaeac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,No.,no,0,0.0,1,557,0.732659500092268,False,4,0,0,0.8499651250895113
+01245b60088411ebbd6dac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,"Occhio, Malocchio, Prezzemolo E Finocchio","Occhio, Malocchio, Prezzemolo E Finocchio, 1938",occhio malocchio prezzemolo e finocchio 1938,0,0.9090909090909091,1,1084,1.0009312920738012,False,4,0,0,1.16707908292301
+6392cf220bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Flora,Flora,flora,1,1.0,1,674,0.8802651669830084,False,4,0,0,0.9889984170440584
+21906d320bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,kauvery hospital,"Kauvery Hospital, Chennai",kauvery hospital chennai,0,0.8,1,1408,1.0480156249832362,False,4,0,0,1.1364325832109898
+474ea44a0bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,"James FitzGerald, 6th Earl of Desmond","Thomas FitzGerald, 7th Earl of Desmond",thomas fitzgerald 7th earl of desmond,0,0.6666666666666666,1,1416,0.9157303748652339,False,4,0,0,1.0639121669810265
+063270da08af11ebbd83ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Attack Of Life: The Bang Tango Movie,King Kong (2005 Film),king kong 2005 film,0,0.0,1,1502,1.2300465828739107,False,4,0,0,1.3765658750198781
+dcfe2a500bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Nuremberg,Nuremberg,nuremberg,1,1.0,1,1353,0.8653040418867022,False,4,0,0,1.0216405000537634
+16a549d40bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Francis,"Charles, Duke of Vendôme",charles duke of vendôme,0,0.0,1,777,0.9467092910781503,False,4,0,0,1.0281484581064433
+8cdd86760baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Tadc mac Briain,Toirdelbach Ua Briain,toirdelbach ua briain,0,0.3333333333333333,1,1201,0.9195140840020031,False,4,0,0,1.1378163329791278
+a00f22640bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,California Institute of the Arts,California Institute of the Arts,california institute of arts,1,1.0,1,711,0.8207595830317587,False,4,0,0,0.9781228329520673
+4ca173ac0bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Concepción,"Concepción, Chile",concepción chile,0,0.6666666666666666,1,600,0.9182045410852879,False,4,0,0,1.0534969170112163
+3bb9590e0bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Khutughtu Khan,Toghon Temür,toghon temür,0,0.0,1,1459,0.9342325842007995,False,4,0,0,1.0444981248583645
+a638412a0bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Film and Television Institute of India,"Film and Television Institute of India, Pune",film and television institute of india pune,0,0.923076923076923,1,701,0.9413784998469055,False,4,0,0,1.032484957948327
+f4a616ac0bae11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,"Adelaide, Countess of Soissons",Unknown,unknown,0,0.0,1,1447,0.8426875420846045,False,4,0,0,0.945251541910693
+1222be100baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Emine Hatun,Valide Sultan Emine Hatun,valide sultan emine hatun,0,0.6666666666666666,1,762,0.8909739160444587,False,4,0,0,0.9724632920697331
+080aff1c0bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Westminster,Germany,germany,0,0.0,1,1672,0.9603017079643905,False,4,0,0,1.1618591248989105
+1c0f99380bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"Buffalo, New York",Ireland,ireland,0,0.0,1,1186,0.7685389998368919,False,4,0,0,0.9388296250253916
+04f1ab4808c611ebbd90ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Ek Haseena Thi Ek Deewana Tha,"Ek Haseena Thi Ek Deewana Tha, 2017",ek haseena thi ek deewana tha 2017,0,0.923076923076923,1,766,0.8175929998978972,False,4,0,0,0.9232898328918964
+38056cd40bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,21 March 1858,21 March 1858,21 march 1858,1,1.0,1,725,0.8187228748574853,False,4,0,0,0.9171321250032634
+4925ce16086c11ebbd61ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,No.,no,0,0.0,1,737,0.741889625089243,False,4,0,0,0.9049395420588553
+3e5580c00bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Thomas-Jacques Taschereau,Thomas-Jacques Taschereau,thomasjacques taschereau,1,1.0,1,1008,0.9264246658422053,False,4,0,0,1.0347911668941379
+f66aecd208bc11ebbd89ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,yes,No.,no,0,0.0,1,777,0.8036061660386622,False,4,0,0,0.940053999889642
+6a667eb40bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Eva Funck,Thomas Funck,thomas funck,0,0.5,1,604,0.8917636252008379,False,4,0,0,1.0436721669975668
+c8edf21008d811ebbd9cac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,yes,No.,no,0,0.0,1,695,0.8200052089523524,False,4,0,0,0.8882159169297665
+bbc587ba0bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Kelheim,Kelheim,kelheim,1,1.0,1,1229,0.8426349579822272,False,4,0,0,0.9674541661515832
+6b0a2728087811ebbd67ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Lalengzama Vangchhia,Lalengzama Vangchhia,lalengzama vangchhia,1,1.0,1,509,0.9161008750088513,False,4,0,0,0.9802695829421282
+f7c2a5380bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,London,"Poets' Corner, Westminster Abbey",poets corner westminster abbey,0,0.0,1,624,1.062510458054021,False,4,0,0,1.1452224580571055
+c664947c086f11ebbd62ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,A Sound Of Trumpets,"A Sound of Trumpets, 1964",sound of trumpets 1964,0,0.8571428571428571,1,502,0.923192375106737,False,4,0,0,1.0078949590679258
+20d63fe60bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,7 December 1894,"Ferdinand de Lesseps, 7 December 1894",ferdinand de lesseps 7 december 1894,0,0.6666666666666666,1,1241,1.1606119580101222,False,4,0,0,1.3830157918855548
+b897a2aa08cb11ebbd92ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,João Da Mata,"João da Mata, October 9, 1923",joão da mata october 9 1923,0,0.6666666666666666,1,444,0.9595383331179619,False,4,0,0,1.0333302081562579
+060cb332087711ebbd67ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Goran Veselinovski,Goran Veselinovski,goran veselinovski,1,1.0,1,485,0.9167332500219345,False,4,0,0,0.9886646249797195
+c2c7992e08bd11ebbd8aac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Budak Nafsu,The Bilingual Lover,bilingual lover,0,0.0,1,980,0.8410162080544978,False,4,0,0,1.0091209579259157
+77bf469e0bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Toronto,Canada,canada,0,0.0,1,683,0.8209113751072437,False,4,0,0,0.9751062078867108
+77f5a3dc0bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,"Rainier III, Prince of Monaco",Rainier III,rainier iii,0,0.5714285714285715,1,852,0.772351291961968,False,4,0,0,0.876477916026488
+3c9ec66a089011ebbd72ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,No.,no,0,0.0,1,1190,0.8907489590346813,False,4,0,0,1.0587966251187027
+20806979089c11ebbd78ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,"Aloha, Bobby And Rose","Aloha, Bobby and Rose, 1941",aloha bobby and rose 1941,0,0.888888888888889,1,931,0.9948697919026017,False,4,0,0,1.1521565839648247
+8afe75c40bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Filipino,Filipino,filipino,1,1.0,1,861,0.8425136250443757,False,4,0,0,0.9759105830453336
+85cc412008b611ebbd88ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,yes,No.,no,0,0.0,1,553,1.0376491250935942,False,4,0,0,1.1299105000216514
+1eb0c10808d611ebbd98ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,The Man From Lost River,"The Man From Lost River, 1960",man from lost river 1960,0,0.888888888888889,1,789,1.1574782920069993,False,4,0,0,1.2705562501214445
+6db45b3208bf11ebbd8aac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Return Of The Hero,Return of the Hero,return of hero,1,1.0,1,464,0.9112177500501275,False,4,0,0,0.9984465418383479
+1a76997408a311ebbd7bac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Vagabonderne På Bakkegården,"Crime Against Joe, 2000",crime against joe 2000,0,0.0,1,838,0.841422124998644,False,4,0,0,0.9229762500617653
+c7ea6b080baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Eutropia,Flavia Maximiana Theodora,flavia maximiana theodora,0,0.0,1,1050,0.8950413749553263,False,4,0,0,1.0394851248711348
+391fed160bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Countess Amalie Henriette of Solms-Baruth,Princess Feodora of Leiningen,princess feodora of leiningen,0,0.22222222222222224,1,1013,0.8748956669587642,False,4,0,0,0.9678622919600457
+714be734088c11ebbd6fac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Slums Of Berlin,"Slums of Berlin, 1974",slums of berlin 1974,0,0.8571428571428571,1,1025,1.1788014171179384,False,4,0,0,1.339624792104587
+55660c0a086b11ebbd5fac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Toto In Paris,"The Railroad Man, 1914",railroad man 1914,0,0.0,1,521,0.867869749898091,False,4,0,0,0.932002334157005
+5f2bce30088111ebbd6dac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,yes,No.,no,0,0.0,1,1123,1.4645791659131646,False,4,0,0,1.5722786250989884
+28986e180bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Banbury,Edgecote Moor,edgecote moor,0,0.0,1,1541,0.8962066250387579,False,4,0,0,1.0018150410614908
+008b58060baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Anne Brudenell,Philippa de Beauchamp,philippa de beauchamp,0,0.0,1,1082,0.9481247090734541,False,4,0,0,1.0525080829393119
+7be06c080baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Chiang Kai-shek,Chiang Kai-shek,chiang kaishek,1,1.0,1,1478,1.0737572910729796,False,4,0,0,1.188871500082314
+952c943508a311ebbd7bac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Leverian Collection,"Leverian Collection, 1775",leverian collection 1775,0,0.8,1,820,0.9046514590736479,False,4,0,0,1.0875172500964254
+fbef09ef089511ebbd75ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Rangila Ratan,"Rangila Ratan, 9 January 2013",rangila ratan 9 january 2013,0,0.5714285714285715,1,741,1.259275124873966,False,4,0,0,1.4137187500018626
+f3fb7e0708b411ebbd88ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,I'Ll Take Sweden,"I'll Take Sweden, 1910",ill take sweden 1910,0,0.8571428571428571,1,586,0.8004156660754234,False,4,0,0,0.8775520001072437
+c4f5ca80089611ebbd76ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,A Medal For Benny,"King of Chinatown, 1893",king of chinatown 1893,0,0.0,1,543,1.313014541985467,False,4,0,0,1.485077624907717
+086e57720bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,British,British,british,1,1.0,1,896,0.7927446248941123,False,4,0,0,0.8724832918960601
+803aef7808d311ebbd96ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,yes,No.,no,0,0.0,1,1742,0.9302933330181986,False,4,0,0,1.1834226669743657
+40b3f66a08cb11ebbd92ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Venussian Tabutasco,"Venussian Tabutasco, 2004",venussian tabutasco 2004,0,0.8,1,660,1.3500073328614235,False,4,0,0,1.4725966670084745
+f7a6322e08c511ebbd8fac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,yes,No.,no,0,0.0,1,875,0.7763850830961019,False,4,0,0,0.8725042089354247
+9bdf26a0085a11ebbd5cac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Neil Lloyd Macky,Domenico Cosselli,domenico cosselli,0,0.0,1,1074,0.9672309590969235,False,4,0,0,1.0824205831158906
+bf3fd3ba08cd11ebbd93ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Man On The Tracks,Man on the Tracks,man on tracks,1,1.0,1,651,0.933474084129557,False,4,0,0,1.0971560420002788
+2e4716e6089d11ebbd78ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Legend Of The Inca Bridge,"Leyenda del puente inca, 1889",leyenda del puente inca 1889,0,0.22222222222222224,1,1975,0.9554191250354052,False,4,0,0,1.038043291773647
+61c4c7c008de11ebbd9eac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,"Romeo, Juliet And Darkness","Romeo, Juliet and Darkness, 2004",romeo juliet and darkness 2004,0,0.888888888888889,1,477,1.1759080418851227,False,4,0,0,1.2769890001509339
+3717fcf80bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Hawaii,Hawaii,hawaii,1,1.0,1,844,0.889086666982621,False,4,0,0,0.973249709000811
+76b367b4088311ebbd6dac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,More About The Children Of Noisy Village,"The Gigolos, 28 November 1969",gigolos 28 november 1969,0,0.0,1,1056,0.9607686251401901,False,4,0,0,1.1504685000982136
+69ef20980bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Bollnäs,Sweden,sweden,0,0.0,1,862,0.8406259999610484,False,4,0,0,0.9285690421238542
+ab1d47a108d211ebbd96ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,no,No.,no,1,1.0,1,702,0.8642747499980032,False,4,0,0,1.0049407919868827
+2b81a68e099611ebbdb0ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,Yes,yes,1,1.0,1,331,1.0408779999706894,False,4,0,0,1.168309791944921
+e0681b8c0bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"June 5, 1962","June 5, 1962",june 5 1962,1,1.0,1,1064,0.846677124965936,False,4,0,0,0.9487624999601394
+57c12b50094711ebbdaeac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,I'M In Love Again,I'M In Love Again,im in love again,1,1.0,1,663,0.9868681670632213,False,4,0,0,1.1922788328956813
+237d904a0bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Ansbach,Brandenburg,brandenburg,0,0.0,1,2101,0.8017410840839148,False,4,0,0,0.9421412497758865
+2c06f0a60bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Baghdad,'Adud al-Dawla,adud aldawla,0,0.0,1,1887,1.0670700001064688,False,4,0,0,1.3118312910664827
+21852d1e0bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Pirkko Saisio,Pirkko Saisio,pirkko saisio,1,1.0,1,918,1.012618666049093,False,4,0,0,1.14050495903939
+3c9020cd097811ebbdb0ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,The Quick And The Undead,"The Quick and the Undead, 2006",quick and undead 2006,0,0.8571428571428571,1,1386,0.9844626670237631,False,4,0,0,1.25598237500526
+84d526bd088711ebbd6dac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,yes,"Yes, Italian.",yes italian,0,0.6666666666666666,1,602,0.8939003339037299,False,4,0,0,1.0629980419762433
+6b6a5a7f092e11ebbdaeac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,La Marca De Satanás,"La Marca de Satanás, 1957",la marca de satanás 1957,0,0.888888888888889,1,757,1.0762937909457833,False,4,0,0,1.2073459171224385
+c0085d55088111ebbd6dac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Counterblast,"High Society Blues, 1894",high society blues 1894,0,0.0,1,633,0.9735340839251876,False,4,0,0,1.093206875026226
+7529522e0bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,London,Not specified.,not specified,0,0.0,1,1860,0.9145449590869248,False,4,0,0,1.0996977919712663
+6e921fa8085d11ebbd5cac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,Yes.,yes,1,1.0,1,765,0.9220735840499401,False,4,0,0,1.1037678751163185
+f6201efa0bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Ona Munson,Lorraine Miller,lorraine miller,0,0.0,1,871,0.7704522910062224,False,4,0,0,0.9003153329249471
+6d68448a0bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Sanremo Music Festival,Sanremo Music Festival 2015,sanremo music festival 2015,0,0.8571428571428571,1,995,1.0004897078033537,False,4,0,0,1.2000744158867747
+eb3fdf6208bb11ebbd88ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,The Man In The Funny Suit,The Man in the Funny Suit,man in funny suit,1,1.0,1,1518,0.8667357079684734,False,4,0,0,0.9581793749239296
+1ca3370c0bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,America,American,american,0,0.0,1,1323,1.2986967500764877,False,4,0,0,1.4076745419297367
+ca7775140bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Moshé Mizrahi,Moshé Mizrahi,moshé mizrahi,1,1.0,1,583,1.0033404999412596,False,4,0,0,1.1045664590783417
+955eafcc089f11ebbd78ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Curumsey Damjee,Curumsey Damjee (1918),curumsey damjee 1918,0,0.8,1,934,0.8687127919401973,False,4,0,0,1.0049775000661612
+03e971d208d911ebbd9cac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,yes,Chinese,chinese,0,0.0,1,862,0.9399002501741052,False,4,0,0,1.09490712499246
+547835de087f11ebbd6bac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Park So-Jin,Park So-jin,park sojin,1,1.0,1,549,0.9499537921510637,False,4,0,0,1.010616417042911
+77803f9c084b11ebbd56ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,What'S Your Hurry?,What's Your Hurry? - 1920,whats your hurry 1920,0,0.8571428571428571,1,899,0.7601667079143226,False,4,0,0,0.8378045840654522
+5b66327608f011ebbda8ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Sigismund Toduță,"Sigismund Toduță, 17 May 1908",sigismund toduță 17 may 1908,0,0.5714285714285715,1,1458,0.8969798749312758,False,4,0,0,1.1450759158469737
+432d5c5c08aa11ebbd80ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Waldorf University,"Colegio Israelita de México, 1924",colegio israelita de méxico 1924,0,0.0,1,752,1.0817554579116404,False,4,0,0,1.2173877081368119
+0464f5040bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Cahiers du cinéma,Paris,paris,0,0.0,1,704,1.2832777078729123,False,4,0,0,1.382841584039852
+1aec8f200bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Hsinbyumashin,Queen of Alenandaw,queen of alenandaw,0,0.0,1,727,0.7479342091828585,False,4,0,0,0.9095352918375283
+5d87207a0bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Sultan-Agha Khanum,Sultan-Agha Khanum,sultanagha khanum,1,1.0,1,1182,1.2653324159327894,False,4,0,0,1.3659767920617014
+12372ebd08e711ebbda5ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Kenny Begins,"Kenny Begins, 2009",kenny begins 2009,0,0.8,1,948,1.5755725419148803,False,4,0,0,1.7485836250707507
+8d91d1b60bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Ramon Berenguer IV,Alfonso II of Aragon,alfonso ii of aragon,0,0.0,1,883,0.7977531249634922,False,4,0,0,0.9451114169787616
+9564cd35089311ebbd75ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,no,No.,no,1,1.0,1,483,0.85911695798859,False,4,0,0,0.9775425840634853
+b86223c60bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"Durban, South Africa","Durban, South Africa",durban south africa,1,1.0,1,1112,0.8786364579573274,False,4,0,0,0.9762291249353439
+a3561235086b11ebbd5fac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,La Ragazzola,"La Ragazzola, 1965",la ragazzola 1965,0,0.8,1,458,0.9847115001175553,False,4,0,0,1.0825282090809196
+1e1d8778088e11ebbd70ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,The Countess Died Of Laughter,"Naa Mechida Huduga, 19 May 2008",naa mechida huduga 19 may 2008,0,0.0,1,2107,1.0035630830097944,False,4,0,0,1.1097016669809818
+0bad718c0bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Sir Malcolm Drummond of Cargill,"John Drummond, 1st Lord Drummond",john drummond 1st lord drummond,0,0.20000000000000004,1,1028,1.0234977500513196,False,4,0,0,1.1327839170116931
+ef5046be0bae11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Eleanor de Clare,Anne Ferrers,anne ferrers,0,0.0,1,1886,0.799428999889642,False,4,0,0,0.9029249160084873
+8a0ed810089d11ebbd78ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Happy Days In Aranjuez,"Happy Days in Aranjuez, August 13, 1888",happy days in aranjuez august 13 1888,0,0.7272727272727273,1,766,0.9769417499192059,False,4,0,0,1.0980652910657227
+cd0964240bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Montélimar,Not specified.,not specified,0,0.0,1,1096,0.8056378329638392,False,4,0,0,0.908349041827023
+632cef18089111ebbd73ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,The Last Face,"The Last Face, 2016",last face 2016,0,0.8,1,1064,0.8418795000761747,False,4,0,0,0.9951563749928027
+e0bdd2a808d211ebbd96ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Maker Of Men,"Maker of Men, 1889",maker of men 1889,0,0.8571428571428571,1,590,0.8757096249610186,False,4,0,0,1.0165442088618875
+754af08e0bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Mathew Knowles,Mathew Knowles,mathew knowles,1,1.0,1,1715,0.8190759581048042,False,4,0,0,0.9159063331317157
+2fd031c00bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,State University of New York at Purchase,State University of New York at Purchase,state university of new york at purchase,1,1.0,1,561,0.9633432081900537,False,4,0,0,1.0560561250895262
+7e32dd080bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Madrid,Madrid,madrid,1,1.0,1,771,1.1419160419609398,False,4,0,0,1.2191290410701185
+8a742e660bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Emmy Award,International Emmy Award,international emmy award,0,0.8,1,885,0.8415688751265407,False,4,0,0,1.1599011248908937
+57c03881088f11ebbd72ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,The Girl In 419,"The Girl in 419, January 11, 1894",girl in 419 january 11 1894,0,0.6666666666666666,1,525,1.0010065000969917,False,4,0,0,1.2030165418982506
+145752ee085e11ebbd5cac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Kim Ho,"Kim Ho, November 24, 1944",kim ho november 24 1944,0,0.5714285714285715,1,612,1.0603432499337941,False,4,0,0,1.1784408341627568
+482773fc0baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,"Sir Edward Buxton, 2nd Baronet","Sir Thomas Buxton, 1st Baronet",sir thomas buxton 1st baronet,0,0.6,1,1430,0.9878845829516649,False,4,0,0,1.1082422921899706
+de64290e0bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Sochaczew,Not specified.,not specified,0,0.0,1,1226,0.7764745419844985,False,4,0,0,0.8837077501229942
+fe1fa9c008d211ebbd96ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Finnbjörn Þorvaldsson,Finnbjörn Þorvaldsson,finnbjörn þorvaldsson,1,1.0,1,651,0.9110039588995278,False,4,0,0,0.9898478749673814
+b118f26308f011ebbda8ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Brahima Cissé,"Brahima Cissé, 10 February 1976",brahima cissé 10 february 1976,0,0.5714285714285715,1,728,1.0670899581164122,False,4,0,0,1.1759495409205556
+8df60c32088411ebbd6dac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,No.,no,0,0.0,1,1312,0.9808750420343131,False,4,0,0,1.1367236669175327
+c4aa6c280bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Mary Eaton,Mary Eaton,mary eaton,1,1.0,1,920,0.8142339999321848,False,4,0,0,0.8946247920393944
+6837abca0bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,"Princess Madeleine, Duchess of Hälsingland and Gästrikland",Princess Madeleine,princess madeleine,0,0.4444444444444445,1,767,0.862423500046134,False,4,0,0,1.1193796249572188
+55605b7a08b811ebbd88ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Daredevil'S Time,"Daredevil's Time, 1977",daredevils time 1977,0,0.8,1,698,1.0228216249961406,False,4,0,0,1.277010333025828
+363fd4380bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Barcelona,Not specified.,not specified,0,0.0,1,1051,0.8257102919742465,False,4,0,0,0.9307989170774817
+18abce6a08ae11ebbd83ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Deadly Eyes,"Deadly Eyes, Robert Clouse (1928)",deadly eyes robert clouse 1928,0,0.5714285714285715,1,889,0.957699374994263,False,4,0,0,1.0472275000065565
+e41c14820bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Cahiers du cinéma,Christophe Honoré,christophe honoré,0,0.0,1,961,0.8675405001267791,False,4,0,0,0.9496197500266135
+c5e7570c0bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Madrid,Madrid,madrid,1,1.0,1,937,0.7824016660451889,False,4,0,0,0.8712215831037611
+dc80e30908da11ebbd9cac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Buster & Chauncey'S Silent Night,"Buster & Chauncey's Silent Night, 1998",buster chaunceys silent night 1998,0,0.888888888888889,1,579,0.8742771670222282,False,4,0,0,0.9307322921231389
+daad21e40bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"Williamstown, Vermont","Williamstown, Vermont",williamstown vermont,1,1.0,1,771,0.8679567920044065,False,4,0,0,1.0062202080152929
+f1a04d600bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Helsingfors,Helsingfors,helsingfors,1,1.0,1,743,0.8897019999567419,False,4,0,0,0.9682304169982672
+07d6f60c085c11ebbd5cac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,The Man With The Glass Eye,"The Man with the Glass Eye, 1914",man with glass eye 1914,0,0.888888888888889,1,720,0.8929341249167919,False,4,0,0,0.9505761668551713
+1c16807e08a211ebbd7aac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Aladdin'S Other Lamp,"Aladdin's Other Lamp, 1918",aladdins other lamp 1918,0,0.8571428571428571,1,1017,1.354283792199567,False,4,0,0,1.5635059589985758
+f8fe7fc80bae11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Chhatrasal,Maharaja Chhatrasal,maharaja chhatrasal,0,0.6666666666666666,1,602,0.9394189589656889,False,4,0,0,1.000934958923608
+bc5a9fef086c11ebbd61ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Sakari Simelius,Sakari Simelius,sakari simelius,1,1.0,1,774,0.8158604160416871,False,4,0,0,0.912029666826129
+bacc6ba00bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Johan Donner,Kai Donner,kai donner,0,0.5,1,630,0.7435677079483867,False,4,0,0,0.8599816248752177
+f1c093bc0bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Saarbrücken,Germany,germany,0,0.0,1,805,0.8738895000424236,False,4,0,0,0.9395797080360353
+2b9500fe0bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,22 June 1893,22 June 1893,22 june 1893,1,1.0,1,1026,0.8958644161466509,False,4,0,0,1.0421272912062705
+0a98773a0bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,drive-by shooting,murdered in a drive-by shooting,murdered in driveby shooting,0,0.6666666666666666,1,1277,0.8423923328518867,False,4,0,0,0.9242310000117868
+07f2140e0bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Roman,Unknown,unknown,0,0.0,1,744,0.9458989161066711,False,4,0,0,1.0390323749743402
+5f1e6610092a11ebbdaeac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Bare Wires,Bare Wires,bare wires,1,1.0,1,682,0.8479686670470983,False,4,0,0,1.025683542015031
+bac6c6d9092211ebbdaeac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,Yes.,yes,1,1.0,1,486,0.9447457080241293,False,4,0,0,1.1751224158797413
+8f4637ae0bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"hanged, drawn and quartered",Executed in 1326.,executed in 1326,0,0.0,1,1422,0.871890916954726,False,4,0,0,1.0550451250746846
+92a7eb4a0bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Wolgast,Franzburg,franzburg,0,0.0,1,1224,0.7905366248451173,False,4,0,0,1.0855524998623878
+11562eb0090711ebbdadac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,Yes.,yes,1,1.0,1,1372,0.8144029169343412,False,4,0,0,0.9472113340161741
+2ec440560bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Ptolemy IX Lathyros,Antiochus IX,antiochus ix,0,0.4,1,1002,0.8311657500453293,False,4,0,0,0.9616444581188262
+36ba28ed089611ebbd76ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,no,No.,no,1,1.0,1,1155,1.068336833966896,False,4,0,0,1.1788419589865953
+3cddcc46086511ebbd5eac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Barbara Nawratowicz,"Barbara Nawratowicz, 19 November 1932",barbara nawratowicz 19 november 1932,0,0.5714285714285715,1,893,1.0487793339416385,False,4,0,0,1.175247750012204
+1793f8ec0bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Trier,Unknown,unknown,0,0.0,1,748,0.911481040995568,False,4,0,0,1.1351662501692772
+3641d5c60bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Coventry,Coventry,coventry,1,1.0,1,1330,0.7813260839320719,False,4,0,0,0.9871557920705527
+39fa366e0bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,11 November 1887,11 November 1887,11 november 1887,1,1.0,1,1000,0.8381095831282437,False,4,0,0,0.9911658749915659
+ef0db64a08f311ebbdaaac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,United States,united states,0,0.0,1,673,0.941046625142917,False,4,0,0,1.0747603750787675
+a7b3993a089011ebbd72ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Lost In The Suburbs,"Lost in the Suburbs, 29 March 1902",lost in suburbs 29 march 1902,0,0.6666666666666666,1,639,0.8436210830695927,False,4,0,0,0.9069013330154121
+a039577208b711ebbd88ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,No.,no,0,0.0,1,588,0.902572541963309,False,4,0,0,1.1298082079738379
+63d6efd308a911ebbd80ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Forelsket I København,"La Soif de l'or, 1993",la soif de lor 1993,0,0.0,1,561,0.8151923750992864,False,4,0,0,1.0722588340286165
+ceadeee60bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Chilean,Mexican,mexican,0,0.0,1,371,0.937065624864772,False,4,0,0,1.0338011251296848
+51d93b7e0bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,14 April 1930,"April 14, 1930",april 14 1930,0,1.0,1,1126,0.803739707916975,False,4,0,0,1.039219208061695
+421512620bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,German,German,german,1,1.0,1,1454,0.7978920419700444,False,4,0,0,1.015236458973959
+838692a808b611ebbd88ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,The Cruel Truth,"The Cruel Truth, 1951",cruel truth 1951,0,0.8,1,888,1.4268012079410255,False,4,0,0,1.6034180829301476
+18350dd2087e11ebbd6bac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Corazón De Criolla,"Corazón de criolla, 29 January 1943",corazón de criolla 29 january 1943,0,0.6666666666666666,1,1059,1.676548667019233,False,4,0,0,1.847441750112921
+4397f3460bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Apopka,"Apopka, Florida",apopka florida,0,0.6666666666666666,1,863,0.9655687920749187,False,4,0,0,1.0627489159815013
+e3477e760bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,California,Not specified.,not specified,0,0.0,1,786,0.828108208021149,False,4,0,0,0.9264551671221852
+ca4bbe1a08f811ebbdaaac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,"Sheba, Baby","Sheba, Baby, 1975",sheba baby 1975,0,0.8,1,1251,1.4094165831338614,False,4,0,0,1.528370166895911
+5f92f6f808f611ebbdaaac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Henry Oliver Walker,Henry Oliver Walker,henry oliver walker,1,1.0,1,473,0.9189333750400692,False,4,0,0,0.9724440830759704
+5bbff10e0bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,British,United Kingdom,united kingdom,0,0.0,1,1119,0.9364462080411613,False,4,0,0,1.0430825829971582
+68dd6b9a0bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Thinley Norbu,Thinley Norbu,thinley norbu,1,1.0,1,839,1.317154249874875,False,4,0,0,1.5053702909499407
+416ee34a0bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Gaza,Gaza,gaza,1,1.0,1,1654,0.8700620830059052,False,4,0,0,0.9654512500856072
+3ad797c60bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Philippines,Filipina,filipina,0,0.0,1,430,1.211829291889444,False,4,0,0,1.3426177909132093
+7f33795908a911ebbd80ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Shanghai Dreams,"Shanghai Dreams, 2005",shanghai dreams 2005,0,0.8,1,634,0.8741372500080615,False,4,0,0,0.9700944998767227
+528a55ee0bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Françoise Hardy,Françoise Hardy,françoise hardy,1,1.0,1,1190,0.7951348330825567,False,4,0,0,0.9004083331674337
+6e90d9d60bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Cusco,"Cusco, c. 1471/1472",cusco c 14711472,0,0.5,1,1370,1.015575374942273,False,4,0,0,1.1230502920225263
+08234350085111ebbd58ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,How To Succeed With Sex,"How to Succeed with Sex, 1922",how to succeed with sex 1922,0,0.9090909090909091,1,469,1.0900230000261217,False,4,0,0,1.273617333965376
+933d94640bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,21 February 1986,21 February 1986,21 february 1986,1,1.0,1,730,0.9390632919967175,False,4,0,0,1.0429271250031888
+2de78ab2092111ebbdaeac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Carolyn Of The Corners,"Carolyn of the Corners, 1919",carolyn of corners 1919,0,0.8571428571428571,1,542,1.1762551660649478,False,4,0,0,1.2832464999519289
+09f2f12c0bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Clifton,"Clifton, New Jersey",clifton new jersey,0,0.5,1,913,0.7370092500932515,False,4,0,0,0.8334117920603603
+bf67b3e7089e11ebbd78ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Hasanaga Sadigov,Hasanaga Sadigov,hasanaga sadigov,1,1.0,1,1115,0.7712232500780374,False,4,0,0,0.9049308330286294
+81502a9c08c211ebbd8cac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,No.,no,0,0.0,1,2237,0.9642038331367075,False,4,0,0,1.1297640409320593
+9cd4f8260bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Tehran,Tehran,tehran,1,1.0,1,1867,1.0603557080030441,False,4,0,0,1.2388955000787973
+20beaf000bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,"Eleanor Percy, Duchess of Buckingham",Margaret Pole,margaret pole,0,0.0,1,810,0.737499708076939,False,4,0,0,0.8203080839011818
+1762c76b08f211ebbdaaac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Junda Iman Gunda,"Junda Iman Gunda, 7 September 2007",junda iman gunda 7 september 2007,0,0.6666666666666666,1,724,1.4854107091668993,False,4,0,0,1.5827201250940561
+c0521bca087611ebbd67ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,Australia,australia,0,0.0,1,1443,0.799756791908294,False,4,0,0,1.02162054204382
+0290cd840baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Ralph de Monthermer,Ralph de Monthermer,ralph de monthermer,1,1.0,1,1623,0.9310767080169171,False,4,0,0,1.1154829999431968
+d43c730a086d11ebbd62ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Raja Nandini,"Raja Nandini, 1958",raja nandini 1958,0,0.8,1,453,1.047819250030443,False,4,0,0,1.1507664578966796
+8113911c086911ebbd5eac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,W. K. Mcneil,W. K. McNeil,w k mcneil,1,1.0,1,608,0.9294110420159996,False,4,0,0,1.150962834013626
+675bb53e0bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Stanford,Stanford Graduate School of Business,stanford graduate school of business,0,0.33333333333333337,1,612,0.8590414167847484,False,4,0,0,1.1265587920788676
+1f8a07d20bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Tug McGraw,Tug McGraw,tug mcgraw,1,1.0,1,927,0.8719746249262244,False,4,0,0,1.0665994579903781
+3bd5e3b00bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"June 21, 1865","June 21, 1865",june 21 1865,1,1.0,1,789,0.8717561659868807,False,4,0,0,1.0395375420339406
+654d03c80bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Hollywood,Not specified.,not specified,0,0.0,1,607,0.9348858329467475,False,4,0,0,1.016812999965623
+a07044500bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,California,"Winterset, Iowa",winterset iowa,0,0.0,1,837,0.9697595830075443,False,4,0,0,1.0706896248739213
+17cf260e097811ebbdb0ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,Yes,yes,1,1.0,1,945,0.7499143329914659,False,4,0,0,0.8593176249414682
+060505ae089211ebbd73ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,yes,Czech Republic,czech republic,0,0.0,1,951,1.0186597078572959,False,4,0,0,1.159051625058055
+1ef146ac087111ebbd63ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,yes,Yes.,yes,1,1.0,1,507,0.9328395000193268,False,4,0,0,0.99020129092969
+0a9f880a0bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Jean Harlow,Olive Borden,olive borden,0,0.0,1,713,0.9299156251363456,False,4,0,0,1.0102087501436472
+0eda53600bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,French,Canadian-born French,canadianborn french,0,0.6666666666666666,1,395,0.818387791980058,False,4,0,0,0.9388035831507295
+9766cddc0bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Studio City,"Studio City, Cal.",studio city cal,0,0.8,1,414,1.0569692079443485,False,4,0,0,1.2078468329273164
+9900c8200bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"Santa Barbara, California","Santa Barbara, California",santa barbara california,1,1.0,1,761,0.8867910830304027,False,4,0,0,0.9796850408893079
+8ba66b4c0bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,14 July 2008,24 June 1976,24 june 1976,0,0.0,1,1297,0.9300003338139504,False,4,0,0,1.016580665949732
+302aa8f9087811ebbd67ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Bhanwarey,"Bhanwarey, 24 March 2017",bhanwarey 24 march 2017,0,0.4,1,714,0.8417739579454064,False,4,0,0,0.9100225418806076
+c8d8cca208b511ebbd88ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,No.,no,0,0.0,1,273,0.7153681251220405,False,4,0,0,0.7679530419409275
+299505620baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,"Wolfgang, Count Palatine of Zweibrücken",Wolfgang,wolfgang,0,0.33333333333333337,1,2379,1.164939209120348,False,4,0,0,1.2577662500552833
+abc68a180bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,22 January 1794,six months before he was born,six months before he was born,0,0.0,1,1184,0.8938959590159357,False,4,0,0,0.9766467912122607
+fe1ac99c0bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Somerset,"Stoke St Gregory, Somerset",stoke st gregory somerset,0,0.4,1,645,0.8612960421014577,False,4,0,0,0.9587128749117255
+9b9e6cc40bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Miami Beach,Miami Beach,miami beach,1,1.0,1,805,0.9086066670715809,False,4,0,0,1.104283125139773
+6c2ea34c0bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,New York,"New York, New York",new york new york,0,0.6666666666666666,1,689,0.7837395409587771,False,4,0,0,0.880989708006382
+9f00dfe2089411ebbd75ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Dean Evans,Dean Evans,dean evans,1,1.0,1,692,0.9681296250782907,False,4,0,0,1.1163317919708788
+179f51c60bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,6 August 1272,3 May 1270,3 may 1270,0,0.0,1,1197,0.753430875018239,False,4,0,0,0.9274190000724047
+6c9b4c03086911ebbd5eac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,no,No.,no,1,1.0,1,1384,0.8563428751658648,False,4,0,0,0.9807402500882745
+c289098a0bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Valparaíso,"Valparaíso, Chile",valparaíso chile,0,0.6666666666666666,1,675,0.916441708104685,False,4,0,0,1.030777292093262
+e811fd74088511ebbd6dac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Claude Bramall Burgess,"Claude Bramall Burgess, 2 November 1998",claude bramall burgess 2 november 1998,0,0.6666666666666666,1,613,0.8898303341120481,False,4,0,0,0.979724541073665
+2c0ce6960bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Buckingham Palace,Windsor Castle,windsor castle,0,0.0,1,1251,0.9741071669850498,False,4,0,0,1.121948332991451
+dcbfa8e208c411ebbd8eac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Chithiram Pesuthadi 2,Chithiram Pesuthadi 2,chithiram pesuthadi 2,1,1.0,1,692,0.9722334169782698,False,4,0,0,1.0702001249883324
+c4dfdd5608aa11ebbd80ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,The Rental,The Rental,rental,1,1.0,1,1078,0.8723587919957936,False,4,0,0,0.9714565409813076
+2607ff70096211ebbdafac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Blood On Wolf Mountain,"Blood on Wolf Mountain, November 1936",blood on wolf mountain november 1936,0,0.8,1,589,0.9473459168802947,False,4,0,0,1.0421530408784747
+88d74da00bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Talence,Talence,talence,1,1.0,1,1915,0.7738318331539631,False,4,0,0,0.8803739168215543
+73def83e0bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Přerov,"Přerov, November 2019",přerov november 2019,0,0.5,1,794,0.8787983749061823,False,4,0,0,0.9990238749887794
+eb63d1060bae11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Germanicus,Tiberius,tiberius,0,0.0,1,917,0.7930061668157578,False,4,0,0,1.0140629168599844
+853ce3e308eb11ebbda7ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Arthur Kellam Tylee,Arthur Kellam Tylee,arthur kellam tylee,1,1.0,1,976,0.8070479999296367,False,4,0,0,0.9873615000396967
+6c42e8d40baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,James Grant Duff,James Grant Duff,james grant duff,1,1.0,1,1471,0.9030035000760108,False,4,0,0,1.007044583093375
+783b1724087611ebbd67ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Night And Dawn,Night and Dawn,night and dawn,1,1.0,1,420,0.9176225829869509,False,4,0,0,0.9934340000618249
+25b06fd408c311ebbd8dac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,The House By The Cemetery,"The House by the Cemetery, 1927",house by cemetery 1927,0,0.8571428571428571,1,996,1.0112267918884754,False,4,0,0,1.135215082904324
+c5e999c208b811ebbd88ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Week-End In Havana,"The Cantabrians, Paul Naschy, November 30, 2009",cantabrians paul naschy november 30 2009,0,0.0,1,706,1.1708479169756174,False,4,0,0,1.303946209140122
+05c81d7a0bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Danvers,"Danvers, Massachusetts, U.S.",danvers massachusetts us,0,0.5,1,585,0.9715231251902878,False,4,0,0,1.0738927081692964
+9bdf51ee0bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Salonica,"Thessaloniki, Greece",thessaloniki greece,0,0.0,1,789,0.919786375015974,False,4,0,0,1.0399361669551581
+883fd545095a11ebbdaeac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,When The Sea Rises,When The Sea Rises,when sea rises,1,1.0,1,1194,0.7996910840738565,False,4,0,0,0.9035999579355121
+01eaac71085c11ebbd5cac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,The Ghosts Of Berkeley Square,"The Ghosts of Berkeley Square, 1947",ghosts of berkeley square 1947,0,0.888888888888889,1,740,0.9394844591151923,False,4,0,0,1.0413750000298023
+44a138ee0bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Pyay,Outskirts of Prome (Pyay) in mid 1533.,outskirts of prome pyay in mid 1533,0,0.25,1,966,1.258969125105068,False,4,0,0,1.4430771670304239
+9fdb190608d411ebbd96ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Sven-Ole Thorsen,Sven-Ole Thorsen,svenole thorsen,1,1.0,1,736,0.9533204999752343,False,4,0,0,1.0720757078379393
+2a1d94ce08b511ebbd88ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,To See Or Not To See,To See or Not to See,to see or not to see,1,1.0,1,1006,0.8308102500159293,False,4,0,0,0.9372102089691907
+b8a95fa60bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,National Film School in Łódź,National Film School in Łódź,national film school in łódź,1,1.0,1,707,0.9241411671973765,False,4,0,0,1.071342624956742
+489189f4089411ebbd75ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,no,No.,no,1,1.0,1,258,1.2826674170792103,False,4,0,0,1.341461000032723
+c37b86260bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"Champaign, Illinois","Champaign, Illinois",champaign illinois,1,1.0,1,524,0.8632627921178937,False,4,0,0,1.0013724158052355
+8531b4a0089a11ebbd77ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Sujon Sokhi,Two Thousand Maniacs!,two thousand maniacs,0,0.0,1,1027,1.1558784579392523,False,4,0,0,1.2276521669700742
+2ba9b53c0bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"Houston, Texas","Houston, Texas",houston texas,1,1.0,1,797,0.9482873328961432,False,4,0,0,1.0527846671175212
+b4ff29c00bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Cahiers du cinéma,Not specified.,not specified,0,0.0,1,605,0.8976360419765115,False,4,0,0,0.9778119588736445
+abf4c578090811ebbdadac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Vetri Vizha,"Vetri Vizha, 1989",vetri vizha 1989,0,0.8,1,640,1.0081785421352834,False,4,0,0,1.1307977088727057
+6de887fc0bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Karnataka,India,india,0,0.0,1,690,1.2952397079207003,False,4,0,0,1.5214979168958962
+2ecf499e0bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Seljuq empire,Turkmen,turkmen,0,0.0,1,1070,0.8443800830282271,False,4,0,0,0.9360098328907043
+76b617e40bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Kingdom of Portugal,Portuguese,portuguese,0,0.0,1,856,0.8977664590347558,False,4,0,0,0.9927004161290824
+c30906a60bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Argentina,Mexico,mexico,0,0.0,1,329,0.7406318751163781,False,4,0,0,0.9029679999221116
+74b134420bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Valhalla Memorial Park Cemetery,Valhalla Memorial Park Cemetery,valhalla memorial park cemetery,1,1.0,1,810,0.8461919580586255,False,4,0,0,0.9270500410348177
+7e815a440bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Chris Pérez,Chris Pérez,chris pérez,1,1.0,1,1395,0.7284284168854356,False,4,0,0,0.8173077080864459
+9f42c2680baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Jimena Díaz,Cristina Rodríguez,cristina rodríguez,0,0.0,1,1661,1.005834124982357,False,4,0,0,1.2158044590614736
+277abef40bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,1359,Unknown,unknown,0,0.0,1,1079,0.8379758750088513,False,4,0,0,1.0583054579328746
+a17475e3095f11ebbdafac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,No.,no,0,0.0,1,901,0.9203528328798711,False,4,0,0,1.1283253750298172
+84cf37580bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,"Eberhard III, Duke of Württemberg",Eberhard III,eberhard iii,0,0.5714285714285715,1,1722,1.0917947920970619,False,4,0,0,1.2854396249167621
+9c3c466f087d11ebbd6bac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,A Woman'S Case,"A Woman's Case, 1969",womans case 1969,0,0.8,1,588,0.8427833749447018,False,4,0,0,0.9274640830699354
+b23e2363086211ebbd5dac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Lincoln In The White House,Shattered Idols,shattered idols,0,0.0,1,1249,0.794650707859546,False,4,0,0,0.907288416987285
+07932ed80bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Canada,Canada,canada,1,1.0,1,724,0.785923499846831,False,4,0,0,0.8940647919662297
+009d55460bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Dillenburg,"Buren, Gelderland",buren gelderland,0,0.0,1,951,0.9254781659692526,False,4,0,0,1.0457127499394119
+a7f91a000bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Hong Kong,Not specified.,not specified,0,0.0,1,697,0.7476291249040514,False,4,0,0,0.8705708750057966
+e2bfd3100bae11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Jacob Kettler,George William,george william,0,0.0,1,792,0.99135462497361,False,4,0,0,1.1136109998915344
+31ed51e00bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Belleville,"Belleville, Kansas",belleville kansas,0,0.6666666666666666,1,627,0.7778855839278549,False,4,0,0,0.9298618750181049
+86f198be0bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Alfonso IV of Aragon,Alfonso IV,alfonso iv,0,0.6666666666666666,1,690,1.3525353749282658,False,4,0,0,1.5538576669059694
+8a1b6bf4089b11ebbd78ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Swabhimana,"Swabhimana, 30 March 1951",swabhimana 30 march 1951,0,0.4,1,776,0.8549340839963406,False,4,0,0,0.9524182910099626
+b4399e48089511ebbd75ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,The Piper'S Price,"The Piper's Price, May 25, 1940",pipers price may 25 1940,0,0.5714285714285715,1,711,1.1455435000825673,False,4,0,0,1.2467905830126256
+2fa728f20bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Westminster,Cobham Hall,cobham hall,0,0.0,1,706,0.8976124578621238,False,4,0,0,0.9943690411746502
+d43fc51008da11ebbd9cac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Aleksey Tarakanov,"Aleksey Tarakanov, 26 March 1996",aleksey tarakanov 26 march 1996,0,0.5714285714285715,1,774,0.9097212499473244,False,4,0,0,0.9942358748521656
+d407f25408dd11ebbd9eac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Perng Shaw-Jiin,"Perng Shaw-jiin, 28 February 1957",perng shawjiin 28 february 1957,0,0.5714285714285715,1,769,0.939673958113417,False,4,0,0,1.057587750023231
+b72c73d3088611ebbd6dac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Rene Röthke,Rene Röthke,rene röthke,1,1.0,1,710,0.8563524589408189,False,4,0,0,0.9889640419278294
+e86cef4e0bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Munich,"Grünwald, Germany",grünwald germany,0,0.0,1,747,0.7766470417845994,False,4,0,0,0.9058764579240233
+61ec410708ea11ebbda7ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Stranger In Sacramento,"Stranger in Sacramento, 1965",stranger in sacramento 1965,0,0.8571428571428571,1,459,0.8478786670602858,False,4,0,0,0.9313562498427927
+4f8b05620bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Northern Kingdom of Israel,Israeli,israeli,0,0.0,1,837,0.7809056660626084,False,4,0,0,0.8709422501269728
+9893834c092711ebbdaeac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Kull The Conqueror,"Kull the Conqueror, 1997",kull conqueror 1997,0,0.8,1,925,0.815980999963358,False,4,0,0,0.9220318750012666
+7decb0240baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Đurađ Branković,Đurađ Branković,đurađ branković,1,1.0,1,1021,0.7679545839782804,False,4,0,0,0.8747180420905352
+abcaaa1e08cb11ebbd92ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Matula,"Matula, 1941",matula 1941,0,0.6666666666666666,1,1295,0.7847563750110567,False,4,0,0,0.8972085418645293
+df56ff28087511ebbd67ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,no,No.,no,1,1.0,1,334,0.897778624901548,False,4,0,0,0.9895182088948786
+7159cb420bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Chicago,Chicago,chicago,1,1.0,1,996,0.8285506670363247,False,4,0,0,0.9224209999665618
+322178260bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Cadolzburg,Cadolzburg,cadolzburg,1,1.0,1,680,0.7990320839453489,False,4,0,0,0.8861162499524653
+dc9823600baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Géza,Géza,géza,1,1.0,1,1445,1.15398837486282,False,4,0,0,1.2611836669966578
+0b975649088311ebbd6dac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,A Letter From Ulster,"A Letter From Ulster, 12 February 1895",letter from ulster 12 february 1895,0,0.6666666666666666,1,1139,0.877648042049259,False,4,0,0,0.9867844581604004
+6ebd19c00bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,France,French,french,0,0.0,1,2376,0.7621205421164632,False,4,0,0,0.858068750007078
+9042f8900bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Hardin County,"Bardstown, Kentucky",bardstown kentucky,0,0.0,1,979,0.7905371249653399,False,4,0,0,0.8934955419972539
+885ba7220bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Venice,Venice,venice,1,1.0,1,1277,0.7227862081490457,False,4,0,0,0.8284714159090072
+07fd4f9b088011ebbd6cac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Ingmar'S Inheritance,"Ingmar's Inheritance, 1925",ingmars inheritance 1925,0,0.8,1,617,0.877549875061959,False,4,0,0,0.9546778330113739
+d2781aee086611ebbd5eac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,no,No.,no,1,1.0,1,939,0.8679966249037534,False,4,0,0,1.0036447499878705
+1869092c0bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Rukn al-Dawla,'Adud al-Dawla,adud aldawla,0,0.5,1,2259,0.9488123331684619,False,4,0,0,1.0618757079355419
+46c7082a0bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"Aurora, Ohio","Aurora, Ohio",aurora ohio,1,1.0,1,576,0.868157499935478,False,4,0,0,0.9274090419057757
+ba6473160bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Yale,Yale University,yale university,0,0.6666666666666666,1,609,0.8349240000825375,False,4,0,0,0.9231749998871237
+3d624700088311ebbd6dac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Lady From Lisbon,"Lady from Lisbon, 1894",lady from lisbon 1894,0,0.8571428571428571,1,714,0.8931157090701163,False,4,0,0,1.0638181657996029
+5eb334660bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Mexican,Mexico,mexico,0,0.0,1,581,0.843313124962151,False,4,0,0,0.9069145407993346
+3004bc240bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,French,Belgium,belgium,0,0.0,1,571,0.8783833340276033,False,4,0,0,1.0017159169074148
+f7e2a6340bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Liverpool,"Liverpool, United Kingdom",liverpool united kingdom,0,0.5,1,577,0.7988696249667555,False,4,0,0,0.958791040815413
+039006b80bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Captain David Alexander Grant,Charles William Grant,charles william grant,0,0.28571428571428575,1,825,0.7714231670834124,False,4,0,0,0.8651079169940203
+43d525ba0baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Francis I of the Two Sicilies,Queen Isabella II,queen isabella ii,0,0.0,1,1361,0.8933138749562204,False,4,0,0,0.9991196251939982
+385457c20bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,14 February 1755,"Charles Louis, Hereditary Prince of Baden; 14 February 1755",charles louis hereditary prince of baden 14 february 1755,0,0.5,1,733,1.0007461661007255,False,4,0,0,1.142038166988641
+ce9c3713087e11ebbd6bac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,The Famous Mrs. Fair,"The Famous Mrs. Fair, 1957",famous mrs fair 1957,0,0.8571428571428571,1,1230,1.0231198749970645,False,4,0,0,1.1302948340307921
+9132b8d80bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Catherine Robbe-Grillet,Catherine Robbe-Grillet,catherine robbegrillet,1,1.0,1,576,0.8681580419652164,False,4,0,0,0.9471776250284165
+7f46db180bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"Tripp County, South Dakota","Tripp County, South Dakota",tripp county south dakota,1,1.0,1,590,0.8798763328231871,False,4,0,0,0.9746252920012921
+0c55bf3e0bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Carolingian Empire,Frankish,frankish,0,0.0,1,2425,0.7964382080826908,False,4,0,0,0.9029104579240084
+5ca68dee08b811ebbd88ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Juan José López-Ibor Aliño,Juan José López-Ibor Aliño,juan josé lópezibor aliño,1,1.0,1,854,0.8996986248530447,False,4,0,0,0.9679008750244975
+9a93aae20bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,England,English,english,0,0.0,1,1818,0.7362597908359021,False,4,0,0,0.8256577919237316
+4aee95dc0bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,New York,"New York, New York",new york new york,0,0.6666666666666666,1,578,0.7872054579202086,False,4,0,0,0.9915782080497593
+5a9ca2660bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,America,United States,united states,0,0.0,1,759,0.751961583038792,False,4,0,0,0.9258647500537336
+143e7bfe0bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"St. Stephen, New Brunswick","St. Stephen, New Brunswick",st stephen new brunswick,1,1.0,1,884,1.0284390000160784,False,4,0,0,1.1370468330569565
+583b8ccc0bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,30 July 1857,30 July 1857,30 july 1857,1,1.0,1,1659,0.9747025829274207,False,4,0,0,1.1332402089610696
+61e5f936086d11ebbd62ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Thunder In The Night,"Thunder in the Night, May 7, 1890",thunder in night may 7 1890,0,0.6666666666666666,1,473,1.0344069581478834,False,4,0,0,1.127173458924517
+bdc1a262089c11ebbd78ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,No.,no,0,0.0,1,1223,0.8291190001182258,False,4,0,0,0.9514534999616444
+9575367b091111ebbdadac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,Italy,italy,0,0.0,1,551,1.0375671668443829,False,4,0,0,1.105778125114739
+22d0830d087911ebbd67ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Laughing Heirs,"Laughing Heirs, 26 March 1957",laughing heirs 26 march 1957,0,0.5714285714285715,1,674,1.048569415928796,False,4,0,0,1.2011471660807729
+7d94852a08cb11ebbd92ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Mr. Reeder In Room 13,"Mr. Reeder in Room 13, 1964",mr reeder in room 13 1964,0,0.9090909090909091,1,764,0.9869531670119613,False,4,0,0,1.1515857500489801
+a4244c3d093811ebbdaeac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Wrangler'S Roost,"Wrangler's Roost, June 4, 1941",wranglers roost june 4 1941,0,0.5714285714285715,1,459,1.2501008750405163,False,4,0,0,1.3813072920311242
+b77d6f620bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Germany,Romania,romania,0,0.0,1,766,0.9132116660475731,False,4,0,0,1.045013332972303
+7abdcf720bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"Memphis, Tennessee","Memphis, Tennessee",memphis tennessee,1,1.0,1,648,0.8727042910177261,False,4,0,0,1.0004013341385871
+039ffd260bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Sophie Fillières,Sophie Fillières,sophie fillières,1,1.0,1,538,1.065056374995038,False,4,0,0,1.116333750076592
+f1caf470088411ebbd6dac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,My Family'S Beautiful!,My Family's Beautiful!,my familys beautiful,1,1.0,1,692,0.8648127499036491,False,4,0,0,0.9461778330150992
+ffc9a84108da11ebbd9cac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Panam Paduthum Padu,"Panam Paduthum Padu, 21 October 2002",panam paduthum padu 21 october 2002,0,0.6666666666666666,1,724,0.9940654579550028,False,4,0,0,1.0607301250565797
+294c0f8408b611ebbd88ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,The Heiress At Coffee Dan'S,"The Heiress at Coffee Dan's, 1933",heiress at coffee dans 1933,0,0.888888888888889,1,540,1.5422194581478834,False,4,0,0,1.6491011660546064
+90d48f160bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Mandira Bedi,Mandira Bedi,mandira bedi,1,1.0,1,473,0.8907127499114722,False,4,0,0,0.9683208339847624
+d17b3e17085511ebbd59ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Brodie Van Wagenen,"Brodie Van Wagenen, March 9, 1974",brodie van wagenen march 9 1974,0,0.6666666666666666,1,1091,0.9509630831889808,False,4,0,0,1.1031440841034055
+8c2d83600bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Nashville,"Nashville, Tennessee",nashville tennessee,0,0.6666666666666666,1,1373,0.7886347090825438,False,4,0,0,0.8987781668547541
+d05e67b408c411ebbd8eac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,The King'S Stamp,"The King's Stamp, 1908",kings stamp 1908,0,0.8,1,463,0.878889209125191,False,4,0,0,0.9376079589128494
+ad9a2b6e085111ebbd58ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Betrayal From The East,"Betrayal From The East, October 3, 1903",betrayal from east october 3 1903,0,0.6666666666666666,1,780,0.9207442500628531,False,4,0,0,1.013310374924913
+f095f7e408d911ebbd9cac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,"Oh, Mr Porter!","Oh, Mr Porter! - 13 July 1947",oh mr porter 13 july 1947,0,0.6666666666666666,1,1415,0.9009640410076827,False,4,0,0,1.0294289579614997
+c5e4c82a0bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,East Germany,Germany,germany,0,0.6666666666666666,1,957,0.7943660409655422,False,4,0,0,0.8886200829874724
+3bee1660089911ebbd77ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,"Ta Chvíle, Ten Okamžik","Michele Lupo, 4 December 1932",michele lupo 4 december 1932,0,0.0,1,362,1.040185916936025,False,4,0,0,1.1026136248838156
+1ad2a7c20bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"Missoula, Montana",Laurel Near,laurel near,0,0.0,1,1760,1.057827333919704,False,4,0,0,1.1802683749701828
+20396bdc0bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,11 March 1870,11 March 1870,11 march 1870,1,1.0,1,1362,0.839470042148605,False,4,0,0,0.9559534161817282
+e2c1f3520bae11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Joan Goushill,Not mentioned.,not mentioned,0,0.0,1,780,0.8356987498700619,False,4,0,0,1.0091723341029137
+a64e32e20bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,New York,"New York City, 1952",new york city 1952,0,0.6666666666666666,1,1747,0.8770969579927623,False,4,0,0,0.9767620840575546
+284eb220091611ebbdaeac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,La La La Love Thang,La La La Love Thang,la la la love thang,1,1.0,1,1241,0.8320751250721514,False,4,0,0,0.9578037499450147
+61e66a28086911ebbd5eac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,no,No.,no,1,1.0,1,412,0.9657627081032842,False,4,0,0,1.119267291855067
+480ca2c0084e11ebbd56ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Brackin Karauria-Henry,Brackin Karauria-Henry,brackin karauriahenry,1,1.0,1,925,0.7895724999252707,False,4,0,0,0.9160077499691397
+2b9528860bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Sardinia,Castel Genovese,castel genovese,0,0.0,1,2399,0.8261098340153694,False,4,0,0,1.0000751249026507
+dc5e6f8a0bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Cimetière Notre-Dame-de-Belmont,Cimetière Notre-Dame-de-Belmont,cimetière notredamedebelmont,1,1.0,1,1618,1.0435016250703484,False,4,0,0,1.158702875021845
+945447800bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,19 January 1628,19 January 1628,19 january 1628,1,1.0,1,1635,0.9119972090702504,False,4,0,0,1.05618887511082
+9afde7fe0bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Case,Case School of Applied Science,case school of applied science,0,0.33333333333333337,1,832,1.0032815001904964,False,4,0,0,1.0761031659785658
+3458c05c0bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,United Arab Emirates,United Arab Emirates,united arab emirates,1,1.0,1,885,0.9389876250643283,False,4,0,0,1.0183868750464171
+53df937208ae11ebbd83ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,The Abyss,"The Abyss, 1954",abyss 1954,0,0.6666666666666666,1,892,1.0334012089297175,False,4,0,0,1.1143625830300152
+aabc42040baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Isaac Komnenos,Andronikos I Komnenos,andronikos i komnenos,0,0.4,1,1212,0.9459808750543743,False,4,0,0,1.0403869170695543
+48ee55a4086b11ebbd5fac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Alice Of Wonderland In Paris,"Alice of Wonderland in Paris, 1924",alice of wonderland in paris 1924,0,0.9090909090909091,1,513,0.9429162500891834,False,4,0,0,1.0024564999621361
+27051c6a0baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Olybrius,Palladius,palladius,0,0.0,1,1009,0.8064482919871807,False,4,0,0,0.9268087090458721
+c467dc5e08f311ebbdaaac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Felix Cicaterri,Felix Cicaterri,felix cicaterri,1,1.0,1,1355,0.9479897499550134,False,4,0,0,1.1071860000956804
+e715b66708be11ebbd8aac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,Yes,yes,1,1.0,1,568,0.7706995839253068,False,4,0,0,0.8628577499184757
+18ef81360bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Irish,Not specified.,not specified,0,0.0,1,921,0.8744767089374363,False,4,0,0,0.9908639169298112
+cff95a4108b011ebbd85ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Melody Of Murder,"Melody of Murder, 1944",melody of murder 1944,0,0.8571428571428571,1,683,1.0797982499934733,False,4,0,0,1.167653250042349
+1b365e5e0bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"Weston-super-Mare, Somerset","Weston-super-Mare, Somerset",westonsupermare somerset,1,1.0,1,583,0.8476840001530945,False,4,0,0,0.9403451250400394
+b0dd21c00bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,École polytechnique fédérale de Lausanne,École Polytechnique Fédérale de Lausanne,école polytechnique fédérale de lausanne,1,1.0,1,785,0.9184519171249121,False,4,0,0,1.0012844998855144
+12ec263c0bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,3 March 1778,"Princess Magdalena Henrietta of Nassau-Weilburg, 1691",princess magdalena henrietta of nassauweilburg 1691,0,0.0,1,1244,0.966196957975626,False,4,0,0,1.131827750010416
+65f3cbfd096711ebbdafac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,No.,no,0,0.0,1,279,1.0297371251508594,False,4,0,0,1.1625047498382628
+dd41d993086b11ebbd60ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Sette Giorni All'Altro Mondo,"L'Arbre, Le Maire Et La Médiathèque, 2010",larbre le maire et la médiathèque 2010,0,0.0,1,1197,1.021009166026488,False,4,0,0,1.1778967080172151
+8cbad32c08d711ebbd9aac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,yes,No.,no,0,0.0,1,1092,0.8669757500756532,False,4,0,0,0.982212333008647
+366208cb089511ebbd75ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Vendredi Soir,"Vendredi Soir, 2002",vendredi soir 2002,0,0.8,1,1360,0.9924984588287771,False,4,0,0,1.1529450409580022
+0fb43d6a0bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Volker Schlöndorff,Volker Schlöndorff,volker schlöndorff,1,1.0,1,847,1.9994850419461727,False,4,0,0,2.1620721251238137
+c624d5280bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Gwynllwg,Gwynllwg,gwynllwg,1,1.0,1,549,0.841717042028904,False,4,0,0,0.9721555421128869
+49ec1ade0bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Argentina,Argentina,argentina,1,1.0,1,569,0.835604083025828,False,4,0,0,0.9678459160495549
+fa5c2aa80bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Vidya Vikas Institute of Engineering & Technology (VVIET),"Vidya Vikas Institute of Engineering & Technology (VVIET), Mysuru",vidya vikas institute of engineering technology vviet mysuru,0,0.9333333333333333,1,687,0.9192661661654711,False,4,0,0,1.0425769158173352
+60f247280bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Kovilpatti,Kovilpatti,kovilpatti,1,1.0,1,626,0.9259269579779357,False,4,0,0,1.0132824580650777
+00f948500bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,El Cajon,"El Cajon, California",el cajon california,0,0.8,1,629,0.9050612088758498,False,4,0,0,0.9891075410414487
+0083038e0bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Munich,"Schloss Nymphenburg, Munich",schloss nymphenburg munich,0,0.5,1,927,0.9893528751563281,False,4,0,0,1.1229201247915626
+9cf73a920bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Boston,"East Boston, Massachusetts",east boston massachusetts,0,0.5,1,1107,0.9580817909445614,False,4,0,0,1.0514763339888304
+d0d400bc0bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"November 10, 1938","November 10, 1938",november 10 1938,1,1.0,1,795,0.875311000039801,False,4,0,0,0.9958280420396477
+82043b7c0bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Spanish,Aragon,aragon,0,0.0,1,951,1.1069523748010397,False,4,0,0,1.2681282910052687
+8ee8432c0bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,10 July 1099,After 1099,after 1099,0,0.4,1,866,1.134416207903996,False,4,0,0,1.2171146250329912
+6439bf4508be11ebbd8aac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,"Mystery, Alaska","Mystery, Alaska, 1999",mystery alaska 1999,0,0.8,1,685,1.0169479581527412,False,4,0,0,1.0809331249911338
+0dc3d0280bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Khamag Mongol,Mongolia,mongolia,0,0.0,1,1215,0.816975292051211,False,4,0,0,0.9028549587819725
+6246a517084c11ebbd56ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,The True Story Of Eskimo Nell,"Flame of Stamboul, September 8, 1986",flame of stamboul september 8 1986,0,0.1818181818181818,1,755,1.103987499838695,False,4,0,0,1.2902275410015136
+71bf184e0bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Moscow,Saint Petersburg,saint petersburg,0,0.0,1,1972,1.21785212517716,False,4,0,0,1.3153712500352412
+a87474d20bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,New Brunswick,"Bathurst, New Brunswick",bathurst new brunswick,0,0.8,1,568,0.9554867499973625,False,4,0,0,1.0432957499288023
+ff7fc86c0bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Siam,Thai,thai,0,0.0,1,1450,0.8314680000767112,False,4,0,0,0.9449459169991314
+1815632c0bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,New Zealand,New Zealand,new zealand,1,1.0,1,477,0.9507292499765754,False,4,0,0,1.163455666974187
+a3939d3b08a111ebbd79ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Strawberry Shortcake: Rockaberry Roll,"Strawberry Shortcake: Rockaberry Roll, August 12, 2008",strawberry shortcake rockaberry roll august 12 2008,0,0.7272727272727273,1,723,1.2826635839883238,False,4,0,0,1.3660100421402603
+d4bac26008fd11ebbdadac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Switchmas,Switchmas,switchmas,1,1.0,1,572,1.0231707920320332,False,4,0,0,1.0913975001312792
+065b409008d311ebbd96ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Lady Stay Dead,Lady Stay Dead,lady stay dead,1,1.0,1,429,0.9237025419715792,False,4,0,0,1.013088749954477
+befd140a088511ebbd6dac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Ana And The Wolves,"The Burning Moon, 1969",burning moon 1969,0,0.0,1,955,0.9017146248370409,False,4,0,0,1.0225664579775184
+5df2d970087a11ebbd67ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Stop The Wedding,Stop the Wedding,stop wedding,1,1.0,1,895,0.9517115000635386,False,4,0,0,1.1274733329191804
+e2e113160bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Emmys,Primetime Emmy Award,primetime emmy award,0,0.0,1,982,0.8684280419256538,False,4,0,0,0.9914652919396758
+89760bc40bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Princess Joséphine Charlotte of Belgium,Princess Joséphine-Charlotte of Belgium,princess joséphinecharlotte of belgium,0,0.6666666666666665,1,1043,1.388721083989367,False,4,0,0,1.5129634998738766
+a08505d20bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Aldo Parisot,Aldo Parisot,aldo parisot,1,1.0,1,613,0.7396616670303047,False,4,0,0,0.8368520829826593
+afbfedfc08c411ebbd8eac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Gordon Gibson Sr.,"Gunnar Kulldorff, 25 June 2015",gunnar kulldorff 25 june 2015,0,0.0,1,1019,0.9125276659615338,False,4,0,0,1.0618465838488191
+048fa24c089711ebbd76ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Darby'S Rangers,"Darby's Rangers, William Wellman, February 29, 1896",darbys rangers william wellman february 29 1896,0,0.4444444444444445,1,932,1.656474458053708,False,4,0,0,1.770779250189662
+c581990a0bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Denmark,Denmark,denmark,1,1.0,1,1092,0.7758523330558091,False,4,0,0,0.8889349580276757
+7a465cb4095111ebbdaeac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,no,No.,no,1,1.0,1,1210,1.0340732499025762,False,4,0,0,1.1348384581506252
+47f733600bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,3 August 1995,3 August 1995,3 august 1995,1,1.0,1,793,0.8522504579741508,False,4,0,0,0.95644516707398
+6f0a43a80bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,19 November 2011,"November 19, 2011",november 19 2011,0,1.0,1,1445,0.9662709999829531,False,4,0,0,1.0649418339598924
+1dbdfcea0bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Kraków,Kraków,kraków,1,1.0,1,654,0.811141749843955,False,4,0,0,0.9102854169905186
+cf6530d708f311ebbdaaac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Yoon Jong-Hoon,Yoon Jong-hoon,yoon jonghoon,1,1.0,1,415,1.0455787079408765,False,4,0,0,1.12764299986884
+0eb54158087b11ebbd67ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,A Summer'S Tale,"A Summer's Tale, 1920",summers tale 1920,0,0.8,1,782,0.9458876249846071,False,4,0,0,1.1018563751131296
+e35b10de08cd11ebbd93ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Karakolda Ayna Var,"Karakolda Ayna Var, 2009",karakolda ayna var 2009,0,0.8571428571428571,1,688,0.9863159998785704,False,4,0,0,1.118310249876231
+3dafdc26089f11ebbd78ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,P.K.P. (Pilsudski Bought Petliura),"Nalla Idathu Sammandham, 1958",nalla idathu sammandham 1958,0,0.0,1,1119,0.8314103749580681,False,4,0,0,0.9947149578947574
+706064e7087b11ebbd68ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Bruno Foucher,"Bruno Foucher, 3 October 1960",bruno foucher 3 october 1960,0,0.5714285714285715,1,494,1.084482666105032,False,4,0,0,1.2036824158858508
+7a3da0d0084b11ebbd56ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Cannibal Tours,"Cannibal Tours, 2013",cannibal tours 2013,0,0.8,1,1257,0.862216625129804,False,4,0,0,0.9743439999874681
+80774c5508f911ebbdaaac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Illustreret Nyhedsblad,"Illustreret Nyhedsblad, 1851",illustreret nyhedsblad 1851,0,0.8,1,1659,0.8477993330452591,False,4,0,0,0.965595250017941
+24c40fd9099c11ebbdb0ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,Canada,canada,0,0.0,1,907,0.8185412921011448,False,4,0,0,0.9813052909448743
+efa871c8085611ebbd59ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,No.,no,0,0.0,1,990,0.7659639581106603,False,4,0,0,0.8949609170667827
+16b3e34d085711ebbd59ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Sikuru Hathe,"Sikuru Hathe, 2007",sikuru hathe 2007,0,0.8,1,673,1.0101915828417987,False,4,0,0,1.0799832078628242
+0f0ccb9e0bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"Toronto, Ontario","Toronto, Ontario",toronto ontario,1,1.0,1,398,0.9339040000922978,False,4,0,0,1.0050127499271184
+bb12fd1a0bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Alexis Roderick,Alexis Roderick,alexis roderick,1,1.0,1,2019,1.040469374973327,False,4,0,0,1.1230024581309408
+1c884ef208a211ebbd7aac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Ibrahim Al-Saqqar,"Ibrahim Al-Saqqar, January 20, 1984",ibrahim alsaqqar january 20 1984,0,0.5714285714285715,1,431,0.9110040829982609,False,4,0,0,0.9747800829354674
+00efceca0bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Manuel I of Trebizond,Manuel I,manuel i,0,0.6666666666666666,1,652,0.8588027500081807,False,4,0,0,0.9999223339837044
+58b2f61c08cb11ebbd92ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,The Twilight Saga: Breaking Dawn – Part 1,"The Twilight Saga: Breaking Dawn – Part 1, November 18, 2011",twilight saga breaking dawn – part 1 november 18 2011,0,0.8235294117647058,1,2338,1.0044663748703897,False,4,0,0,1.106658749980852
+27cf588e085011ebbd56ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Kothapalli Jayashankar,"Kothapalli Jayashankar, 6 August 1934",kothapalli jayashankar 6 august 1934,0,0.5714285714285715,1,2401,1.1376303751021624,False,4,0,0,1.3156408751383424
+53e18b8c0bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,William Henry Fellowes,William Henry Fellowes,william henry fellowes,1,1.0,1,1336,0.9124543331563473,False,4,0,0,1.000612375093624
+2a78f9e9084b11ebbd56ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,No.,no,0,0.0,1,525,0.8913654999341816,False,4,0,0,0.9823728750925511
+631c2ffb08de11ebbd9eac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,The Little Shop Of Horrors,"The Little Shop of Horrors, 1960",little shop of horrors 1960,0,0.888888888888889,1,1323,2.7952351660933346,False,4,0,0,2.878058041911572
+874046160bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,American,N/A,na,0,0.0,1,519,0.6687831250019372,False,4,0,0,0.8176001668907702
+7b33f605088411ebbd6dac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Taipei Story,"Taipei Story, June 29, 2007",taipei story june 29 2007,0,0.5714285714285715,1,937,1.2416943330317736,False,4,0,0,1.3333409579936415
+0bbded440bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Pakistan,India,india,0,0.0,1,774,0.8886076249182224,False,4,0,0,0.9818987499456853
+855bfaea0bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Florence,Florence,florence,1,1.0,1,936,0.8330962499603629,False,4,0,0,1.0019662908744067
+80cea3ec0baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,"Dietrich VI, Count of Cleves",Dietrich VI,dietrich vi,0,0.5714285714285715,1,1230,1.0105389170348644,False,4,0,0,1.1744110421277583
+0468fbec0bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Vincente Minnelli,Vincente Minnelli,vincente minnelli,1,1.0,1,1519,0.9814182501286268,False,4,0,0,1.1116871249396354
+5e9d435708f711ebbdaaac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,no,No.,no,1,1.0,1,2772,0.906974415993318,False,4,0,0,1.044345417059958
+f26ca8aa087611ebbd67ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Gustav Philipp Mörl,"Gustav Philipp Mörl, May 7, 1750",gustav philipp mörl may 7 1750,0,0.6666666666666666,1,1737,1.1927813328802586,False,4,0,0,1.3783064591698349
+8aea31a8087011ebbd63ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Hell Up In Harlem,"Hell Up in Harlem, July 15, 1936",hell up in harlem july 15 1936,0,0.7272727272727273,1,1185,0.7799110831692815,False,4,0,0,0.8779283748008311
+5a0c9c7408c011ebbd8aac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Jean Guillaume Audinet-Serville,"Jean Guillaume Audinet-Serville, 11 November 1775",jean guillaume audinetserville 11 november 1775,0,0.6666666666666666,1,1122,0.8113824999891222,False,4,0,0,0.954270042013377
+2ce41efe0bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,17 September 1979,17 September 1979,17 september 1979,1,1.0,1,932,0.8262606249190867,False,4,0,0,0.9013309581205249
+081c7c960bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Naples,"Naples, Florida",naples florida,0,0.6666666666666666,1,1366,0.8752740828786045,False,4,0,0,1.141852332977578
+f90a5d6a0bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Institut des hautes études cinématographiques,IDHEC,idhec,0,0.0,1,710,0.7937517920508981,False,4,0,0,0.9656048330944031
+acd70b040bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,America,America,america,1,1.0,1,1290,0.8590679590124637,False,4,0,0,1.114570708014071
+8223ad8e097811ebbdb0ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,The Beginning Or The End,"Hold Back the Night, 1956",hold back night 1956,0,0.0,1,603,1.0520624169148505,False,4,0,0,1.2018857500515878
+c7c0fbdc0bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Milla,Milla Jovovich,milla jovovich,0,0.6666666666666666,1,943,0.931390916928649,False,4,0,0,1.0630186249036342
+15601bc708c711ebbd91ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Emmy Of Stork'S Nest,"Emmy of Stork's Nest, 1915",emmy of storks nest 1915,0,0.888888888888889,1,548,1.0985766248777509,False,4,0,0,1.2017874999437481
+5896e7a80bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,America,Vietnam,vietnam,0,0.0,1,527,1.9942558750044554,False,4,0,0,2.218222624855116
+e81fc7b0087111ebbd64ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,"Christopher Monck, 2Nd Duke Of Albemarle","Christopher Monck, 6 October 1688",christopher monck 6 october 1688,0,0.3636363636363636,1,1170,0.8038902091793716,False,4,0,0,0.8931476250290871
+5deff9420bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,25 July 1182,25 July 1182,25 july 1182,1,1.0,1,1542,0.859270874876529,False,4,0,0,1.028027666034177
+c7a9e30308ae11ebbd83ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Day Of The Idiots,"Day of the Idiots, 2010",day of idiots 2010,0,0.8571428571428571,1,635,0.8735069171525538,False,4,0,0,0.9671181249432266
+96db3af80bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Karin Molander,Karin Molander,karin molander,1,1.0,1,809,0.8960382498335093,False,4,0,0,1.0639074170030653
+e036fe320bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,New York,New York City,new york city,0,0.8,1,1211,0.8261548748705536,False,4,0,0,0.9234683329705149
+ed415b0208b511ebbd88ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,The Battle Of Algiers,"Il Disertore, 15 September 2014",il disertore 15 september 2014,0,0.0,1,1304,1.2488607498817146,False,4,0,0,1.3750149169936776
+13f3480e0bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"April 30, 1971",1971,1971,0,0.5,1,1074,0.9908330410253257,False,4,0,0,1.1623668749816716
+b7afade20bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Sweden,Sweden,sweden,1,1.0,1,1294,0.8735460829921067,False,4,0,0,1.0481268330477178
+9a1b06b60bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Florida Atlantic,Suman Ghosh,suman ghosh,0,0.0,1,511,0.7179120418149978,False,4,0,0,0.8778030830435455
+b34f43d1087b11ebbd69ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,"Elle Boit Pas, Elle Fume Pas, Elle Drague Pas, Mais... Elle Cause !","The Very Eye of Night, 1961",very eye of night 1961,0,0.0,1,1072,0.8047558339312673,False,4,0,0,0.9207770419307053
+71530df00bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Fearless Nadia,Fearless Nadia,fearless nadia,1,1.0,1,853,0.7497987919487059,False,4,0,0,0.901564166881144
+91e7e3780baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Kim Jong-il,Kim Jong-il,kim jongil,1,1.0,1,1617,0.8704643750097603,False,4,0,0,0.9838429589290172
+6ede801c08da11ebbd9cac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Blue Blood And Red,"Blue Blood and Red, Raoul Walsh, 1887",blue blood and red raoul walsh 1887,0,0.7272727272727273,1,913,0.9638102080207318,False,4,0,0,1.0775079589802772
+44031d3c086f11ebbd62ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,no,No.,no,1,1.0,1,620,1.0226863329298794,False,4,0,0,1.1137887919321656
+7f91e578086e11ebbd62ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Simone Fontecchio,"Simone Fontecchio, December 9, 1995",simone fontecchio december 9 1995,0,0.5714285714285715,1,835,1.0746251249220222,False,4,0,0,1.1874609589576721
+ee212a820bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Richmond,"Richmond, Virginia",richmond virginia,0,0.6666666666666666,1,1132,0.913784584030509,False,4,0,0,1.0346326669678092
+75a4468108ca11ebbd92ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Marion Gray,Marion Gray,marion gray,1,1.0,1,992,1.2948433328419924,False,4,0,0,1.4115175001788884
+1816ca87095011ebbdaeac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,A Maori Maid'S Love,"A Maori Maid's Love, 1916",maori maids love 1916,0,0.8571428571428571,1,586,0.8559728749096394,False,4,0,0,1.0631884159520268
+89022ba60bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,L.A.,Kurt Voss,kurt voss,0,0.0,1,759,0.7913170838728547,False,4,0,0,0.9845765421632677
+1a5823a1088e11ebbd70ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Target Zero,"Target Zero, Harmon Jones (June 3, 1911)",target zero harmon jones june 3 1911,0,0.4444444444444445,1,668,0.946856124792248,False,4,0,0,1.1379937909077853
+93bdd2060bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,23 February 1869,1869,1869,0,0.5,1,1745,0.9513841250445694,False,4,0,0,1.0833262500818819
+31eeaa6608cf11ebbd94ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Einer Spinnt Immer,"Einer Spinnt Immer, 2007",einer spinnt immer 2007,0,0.8571428571428571,1,1583,1.6858226670883596,False,4,0,0,1.8603221669327468
+9af5e9640bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Magdalen College,C. S. Lewis,c s lewis,0,0.0,1,1015,0.8295777919702232,False,4,0,0,0.9938472090288997
+67c784f708d811ebbd9bac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Precocious Youth,"Precocious Youth, 1966",precocious youth 1966,0,0.8,1,838,0.8368682079017162,False,4,0,0,0.9514170829206705
+a7c95d2b088511ebbd6dac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,The Hungover Games,"The Hungover Games, 2014",hungover games 2014,0,0.8,1,899,0.864177874987945,False,4,0,0,0.9806969589553773
+6a765fc60bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Aga Khan III,Prince Aly Khan,prince aly khan,0,0.3333333333333333,1,1400,0.8530278748366982,False,4,0,0,1.0396477088797837
+d3dd2d04085f11ebbd5dac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Barbarosa,"Barbarosa, 1939",barbarosa 1939,0,0.6666666666666666,1,704,0.9022365831770003,False,4,0,0,1.1012613750062883
+077b294e0bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Tehran,"Tehran, Iran",tehran iran,0,0.6666666666666666,1,1126,0.742698916932568,False,4,0,0,0.9696487500332296
+bf847e1a086511ebbd5eac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Tyreek Burwell,"Tyreek Burwell, March 11, 1992",tyreek burwell march 11 1992,0,0.5714285714285715,1,724,1.4044445829931647,False,4,0,0,1.506266624899581
+8f950536085a11ebbd5cac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Cornelis Gijsbert Gerrit Jan Van Steenis,"Cornelis Gijsbert Gerrit Jan van Steenis, 31 October 1901",cornelis gijsbert gerrit jan van steenis 31 october 1901,0,0.8,1,1145,0.9416403330396861,False,4,0,0,1.0311953749042004
+0167e737086111ebbd5dac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Dennis E. Nolan,Dennis E. Nolan,dennis e nolan,1,1.0,1,589,0.9126425830181688,False,4,0,0,1.010372000047937
+87ceaacc0bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Nanjing,Beiping,beiping,0,0.0,1,1227,0.8409205840434879,False,4,0,0,0.9919745840597898
+43dd26de086211ebbd5dac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Pulijanmam,"Pulijanmam, 19 May 2006",pulijanmam 19 may 2006,0,0.4,1,401,0.9232654578518122,False,4,0,0,1.0579020420555025
+7032bda20baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,"Armand de Bourbon, Prince of Conti",Armand de Bourbon,armand de bourbon,0,0.6666666666666666,1,756,0.9561244158539921,False,4,0,0,1.1206363751553
+9078bc380baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Bona of Savoy,Bianca Maria Sforza,bianca maria sforza,0,0.0,1,913,0.7519574170000851,False,4,0,0,0.960297416895628
+fb4d4eee088e11ebbd70ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,De Damescoupeur,"De Damescoupeur, 1919",de damescoupeur 1919,0,0.8,1,988,0.9886501249857247,False,4,0,0,1.1021070829592645
+acdf3b1e08d411ebbd96ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,no,No.,no,1,1.0,1,1055,0.9974586670286953,False,4,0,0,1.1522330839652568
+897bcb4a0bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Jan I the Scholastic,Jan I the Scholastic,jan i scholastic,1,1.0,1,956,0.8362436660099775,False,4,0,0,0.9451339170336723
+8d0836540bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Brasileiro,Brazilian,brazilian,0,0.0,1,879,0.9564627080690116,False,4,0,0,1.1028394580353051
+5b44ffb00bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Paris,Meaux,meaux,0,0.0,1,571,0.6972816248890013,False,4,0,0,0.7745691668242216
+bab5dcee0bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"Memphis, Tennessee",Mississippi River,mississippi river,0,0.0,1,1234,0.930961208185181,False,4,0,0,1.0634079170413315
+7298659108cd11ebbd93ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Waddell Smith,Waddell Smith,waddell smith,1,1.0,1,443,1.310988417128101,False,4,0,0,1.4065292500890791
+cecbb3d008de11ebbd9fac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Atieli Pakalani,Atieli Pakalani,atieli pakalani,1,1.0,1,589,0.7746045419480652,False,4,0,0,0.884178375126794
+171c55960bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,London,"Islington, 1837",islington 1837,0,0.0,1,1919,1.267286041053012,False,4,0,0,1.4298581248149276
+498df518088711ebbd6dac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,John Tuzo Wilson,John Tuzo Wilson,john tuzo wilson,1,1.0,1,761,0.8724238751456141,False,4,0,0,0.965140082873404
+5e81cf5a0bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,London,Barbados,barbados,0,0.0,1,2259,0.9422653331421316,False,4,0,0,1.0318584169726819
+5b58df3008e211ebbda3ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Archimède Le Clochard,"Archimède le clochard, 5 May 1911",archimède le clochard 5 may 1911,0,0.6666666666666666,1,726,0.9869549160357565,False,4,0,0,1.0544287499506027
+2bb5d08c089f11ebbd78ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,The King Of The Wild Horses,"The Great Warrior Skanderbeg, 1985",great warrior skanderbeg 1985,0,0.0,1,838,0.8763467911630869,False,4,0,0,1.0203639580868185
+eeb017fa0bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Edinburgh,Kinross-shire,kinrossshire,0,0.0,1,1022,0.9893626249395311,False,4,0,0,1.0821002919692546
+b6fdf7820bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Montpellier,Aragon,aragon,0,0.0,1,829,0.966900915838778,False,4,0,0,1.1702391251455992
+2f7507ba0bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,"Theobald II, Count of Bar",Theobald II of Bar,theobald ii of bar,0,0.888888888888889,1,1377,0.964410874992609,False,4,0,0,1.0559125419240445
+f36de03b086111ebbd5dac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Bekir Yılmaz,Bekir Yılmaz,bekir yılmaz,1,1.0,1,533,1.0053288750350475,False,4,0,0,1.1076802909374237
+ad79f83e097311ebbdb0ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,El Amor Y El Espanto,"El Amor Y El Espanto, 2001",el amor y el espanto 2001,0,0.9090909090909091,1,691,1.0098559171892703,False,4,0,0,1.1116117909550667
+76b1ab3e088a11ebbd6fac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,yes,No.,no,0,0.0,1,792,0.9316256248857826,False,4,0,0,1.0296645001508296
+e2ec9eea0bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Kishinev,Kishinev,kishinev,1,1.0,1,605,0.7604787501040846,False,4,0,0,0.8616468328982592
+2d6abcda0bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Duchess Marie Gabrielle in Bavaria,Duchess Marie Gabrielle in Bavaria,duchess marie gabrielle in bavaria,1,1.0,1,1093,1.140513125108555,False,4,0,0,1.2486254591494799
+88f0fcd2085011ebbd57ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Waiter!,Men Are Such Fools (1938),men are such fools 1938,0,0.0,1,513,0.8092269171029329,False,4,0,0,0.968583958921954
+d03663e108e211ebbda4ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,No.,no,0,0.0,1,730,0.8690837079193443,False,4,0,0,0.9664201668929309
+3adf4e5a091511ebbdadac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Kann Sivanthaal Mann Sivakkum,"Kann Sivanthaal Mann Sivakkum, 1983",kann sivanthaal mann sivakkum 1983,0,0.888888888888889,1,880,1.0520482079591602,False,4,0,0,1.2201444159727544
+29b6ef140bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Hong Kong,Hong Kong,hong kong,1,1.0,1,680,0.82059874990955,False,4,0,0,0.950780666898936
+9076d3180bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,University of Southern California,"Beverly Hills, California",beverly hills california,0,0.28571428571428575,1,330,0.9601336671039462,False,4,0,0,1.035479084122926
+6ee6201a0bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Northampton,Westminster,westminster,0,0.0,1,1863,0.8799757091328502,False,4,0,0,0.9890978331677616
+d0cadba7088f11ebbd72ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Stephen De Staebler,"Stephen De Staebler, May 13, 2011",stephen de staebler may 13 2011,0,0.6666666666666666,1,746,0.9529041671194136,False,4,0,0,1.0382735419552773
+ae30933a088b11ebbd6fac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,yes,No.,no,0,0.0,1,589,0.733222084119916,False,4,0,0,0.810825333930552
+c69a06ea089a11ebbd77ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Les Amants Du Pont Saint-Jean,"Les Amants du pont Saint-Jean, 4 July 1969",les amants du pont saintjean 4 july 1969,0,0.7692307692307693,1,1059,0.932764417026192,False,4,0,0,1.0213546250015497
+d817c7a408ea11ebbda7ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,Germany,germany,0,0.0,1,909,0.9633700419217348,False,4,0,0,1.0436444578226656
+b0985e760bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"Park Ridge, Illinois","Park Ridge, Illinois",park ridge illinois,1,1.0,1,799,0.7739713750779629,False,4,0,0,0.9447467077989131
+2e8b26eb08f911ebbdaaac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Carlos Orellana,"Carlos Orellana, 1907",carlos orellana 1907,0,0.8,1,544,0.889180124970153,False,4,0,0,0.9752515000291169
+579389860bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Béziers,"Béziers, Hérault",béziers hérault,0,0.6666666666666666,1,392,0.747497915988788,False,4,0,0,0.8167055409867316
+d3afbe600bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Myanmar Motion Picture Academy Awards,Myanmar Motion Picture Academy Awards,myanmar motion picture academy awards,1,1.0,1,763,0.9938685409724712,False,4,0,0,1.0943385418504477
+3aa6289708c511ebbd8eac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Eyes Of Youth,"Eyes of Youth, August 10, 1974",eyes of youth august 10 1974,0,0.6666666666666666,1,846,1.2636079580988735,False,4,0,0,1.3641015409957618
+14d55cb908cf11ebbd94ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Wangechi,Wangechi,wangechi,1,1.0,1,806,0.8374192081391811,False,4,0,0,0.9257852921728045
+78b10fb00bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,VGIK,Russian cinema,russian cinema,0,0.0,1,741,0.789247749838978,False,4,0,0,0.9017325842287391
+977736f40bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Annika Backes,Annika Backes,annika backes,1,1.0,1,1410,0.8243725830689073,False,4,0,0,0.9139073749538511
+8172dc9008bd11ebbd8aac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,The Spaniard'S Curse,"The Spaniard's Curse, 1958",spaniards curse 1958,0,0.8,1,563,0.9068182080518454,False,4,0,0,0.9850710839964449
+8ed9d4420bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Hever,Hever Castle,hever castle,0,0.6666666666666666,1,1308,0.8362748750951141,False,4,0,0,0.9448865419253707
+a8d938b80bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Württemberg Mausoleum,Württemberg Mausoleum,württemberg mausoleum,1,1.0,1,964,0.983629124937579,False,4,0,0,1.1475060828961432
+4bc9fb2808ba11ebbd88ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,"Ilsa, The Tigress Of Siberia","Ilsa, The Tigress Of Siberia, 1977",ilsa tigress of siberia 1977,0,0.888888888888889,1,806,0.8208789171185344,False,4,0,0,0.9014058748725802
+8a733da60bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Design Academy,Design Academy Eindhoven,design academy eindhoven,0,0.8,1,923,1.0345184169709682,False,4,0,0,1.1691946249920875
+599dd07c0baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Louise of Mecklenburg-Strelitz,Louise of Mecklenburg-Strelitz,louise of mecklenburgstrelitz,1,1.0,1,720,0.8573059579357505,False,4,0,0,0.961637208936736
+596c76bc08a311ebbd7bac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Before Tomorrow,Los Enchiladas!,los enchiladas,0,0.0,1,939,0.925388541072607,False,4,0,0,1.1234607500955462
+308416280bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,"Rotrou III, Count of Perche",Rotrou IV,rotrou iv,0,0.28571428571428575,1,1975,0.9421844999305904,False,4,0,0,1.0877686250023544
+4813c0960baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Ambalal Sarabhai,Vikram Sarabhai,vikram sarabhai,0,0.5,1,584,1.2177185420878232,False,4,0,0,1.5241088340990245
+d3dc1cbc097211ebbdb0ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,No.,no,0,0.0,1,661,0.872116417158395,False,4,0,0,0.9286191249266267
+66b49bda0bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Colorado,"Del Norte, Colorado",del norte colorado,0,0.5,1,629,0.9207203339319676,False,4,0,0,1.0060251669492573
+012077f40bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,26 May 1945,31 October 1899,31 october 1899,0,0.0,1,1673,0.9662772910669446,False,4,0,0,1.058982458896935
+a9cc5f240bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Catherine Robbe-Grillet,Catherine Robbe-Grillet,catherine robbegrillet,1,1.0,1,604,0.9529915829189122,False,4,0,0,1.0471863748971373
+8129997c0bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Ramon Berenguer IV,Sancho I of Portugal,sancho i of portugal,0,0.0,1,883,1.0263472080696374,False,4,0,0,1.1293188750278205
+3b744aa00bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Helsingfors,Helsingfors,helsingfors,1,1.0,1,902,0.8072492911014706,False,4,0,0,0.9351379578001797
+5b7e5e9c097011ebbdb0ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Cuckoo On A Choo Choo,"Cuckoo on a Choo Choo, 1952",cuckoo on choo choo 1952,0,0.888888888888889,1,1077,0.8744259579107165,False,4,0,0,1.0350242089480162
+dd2474c80baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,"Marie, Duchess of Auvergne",Agnes of Burgundy,agnes of burgundy,0,0.28571428571428575,1,893,0.9231858749408275,False,4,0,0,1.0825197079684585
+55c6ec5e0bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Istakhr,"Istakhr, Pars",istakhr pars,0,0.6666666666666666,1,1646,0.921397291123867,False,4,0,0,1.1823186669498682
+2909f2240bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,1978,1931,1931,0,0.0,1,901,1.3866016671527177,False,4,0,0,1.5997134998906404
+70f721c308e811ebbda6ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Piotr Wala,Piotr Wala,piotr wala,1,1.0,1,1908,0.9204307501204312,False,4,0,0,1.0256025840062648
+535dc3c308a611ebbd7fac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Don Quijote Cabalga De Nuevo,"A Strange Adventure, 1915",strange adventure 1915,0,0.0,1,607,0.8054319159127772,False,4,0,0,0.8904187500011176
+ad9a0d700bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"Luanda, Angola","Luanda, Angola",luanda angola,1,1.0,1,592,0.888697458198294,False,4,0,0,0.9527349579147995
+81b79e9c08aa11ebbd80ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Where'S My Wandering Boy Tonight?,Where's My Wandering Boy Tonight? (1922),wheres my wandering boy tonight 1922,0,0.9090909090909091,1,1116,1.027439041994512,False,4,0,0,1.1318903749343008
+3a0b1fa80bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Greater Cincinnati Airport,Greater Cincinnati Airport,greater cincinnati airport,1,1.0,1,753,0.9842437498737127,False,4,0,0,1.067741041071713
+838081ac0bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Harold Spender,Stephen Spender,stephen spender,0,0.5,1,866,0.8506409998517483,False,4,0,0,0.9623732080217451
+9cdf18780baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Kangxi,Not mentioned.,not mentioned,0,0.0,1,1045,0.8577353749424219,False,4,0,0,0.9956326249521226
+ff8987ca0bae11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,"Francis I, Holy Roman Emperor",Francis Stephen of Lorraine,francis stephen of lorraine,0,0.22222222222222224,1,1221,0.7169310839381069,False,4,0,0,0.8895630838815123
+ad99dad00bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,San Cristóbal Province,Dominican Republic,dominican republic,0,0.0,1,637,0.8016301251482219,False,4,0,0,0.942986625013873
+8509b64d084c11ebbd56ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Romanzo Criminale,"Sweet Body of Bianca, 19 August 1953",sweet body of bianca 19 august 1953,0,0.0,1,656,1.0548800830729306,False,4,0,0,1.1470371668692678
+914b17aa0bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Elías Querejeta,Elías Querejeta,elías querejeta,1,1.0,1,472,0.9229419170878828,False,4,0,0,1.0206269999034703
+9b7d83a2087611ebbd67ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,Yes.,yes,1,1.0,1,1127,1.969764750218019,False,4,0,0,2.042732666945085
+42a1596708e911ebbda7ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Barbara Fairchild,Andrea Di Vito,andrea di vito,0,0.0,1,652,1.2737477498594671,False,4,0,0,1.3770231250673532
+b8a8f33a08a311ebbd7cac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,Germany,germany,0,0.0,1,926,1.372873457847163,False,4,0,0,1.4710945840924978
+2f91212408cf11ebbd94ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,A Private'S Affair,"A Private's Affair, 1959",privates affair 1959,0,0.8,1,598,0.7818134999834001,False,4,0,0,0.8942122501321137
+a405efb708d811ebbd9cac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,The Sergeant Was A Lady,Lost Command,lost command,0,0.0,1,888,0.8772214578930289,False,4,0,0,0.9783370420336723
+1a89b60308f911ebbdaaac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Xray Magazine,"XRay Magazine, December 22, 2000",xray magazine december 22 2000,0,0.5714285714285715,1,634,0.7615478339139372,False,4,0,0,0.8580502080731094
+fb9d9ba40bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,6 February 1983,6 February 1983,6 february 1983,1,1.0,1,869,1.6500388339627534,False,4,0,0,1.7523222910240293
+2debaf32094f11ebbdaeac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,The Girl Who Came Late,"The Girl Who Came Late, 1991",girl who came late 1991,0,0.888888888888889,1,956,0.9047067919746041,False,4,0,0,0.992483832873404
+1dbd09b308a111ebbd78ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Steve Tesich,"Steve Tesich, July 1, 1996",steve tesich july 1 1996,0,0.5714285714285715,1,727,1.0131670001428574,False,4,0,0,1.1174186249263585
+0868539a0bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,ancient Rome,Rome,rome,0,0.6666666666666666,1,1648,0.7807433749549091,False,4,0,0,0.8875421669799834
+a5763409086c11ebbd61ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Félix Erviti Barcelona,"Félix Erviti Barcelona, 29 July 1910",félix erviti barcelona 29 july 1910,0,0.6666666666666666,1,492,0.7955396249890327,False,4,0,0,0.8708985829725862
+6d504b8e0bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Kamal Sadanah,Kamal Sadanah,kamal sadanah,1,1.0,1,691,0.8407529999967664,False,4,0,0,0.9814863330684602
+92ae3b520bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,British,"Stewart Raffill, British",stewart raffill british,0,0.5,1,502,0.8657231670804322,False,4,0,0,0.9339824169874191
+4040925c0bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Camden,"Camden, New Jersey",camden new jersey,0,0.5,1,547,1.1578221251256764,False,4,0,0,1.3119225420523435
+9ac712600bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Louisiana,"New Orleans, Louisiana",new orleans louisiana,0,0.5,1,1676,0.9213116250466555,False,4,0,0,1.0313684169668704
+fbd86f2a0bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Pesaro,"Pesaro, 3 April 1473",pesaro 3 april 1473,0,0.4,1,1147,0.7657574589829892,False,4,0,0,0.8824856251012534
+8bd06acc0bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Normandy,France,france,0,0.0,1,1427,0.7944617080502212,False,4,0,0,0.899187000002712
+e6bdda040bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"Memphis, Tennessee","Memphis, Tennessee",memphis tennessee,1,1.0,1,527,0.8226949579548091,False,4,0,0,0.9215716251637787
+255fa5eb08af11ebbd83ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,The Inbetweeners 2,The Inbetweeners 2,inbetweeners 2,1,1.0,1,1056,0.8923552499618381,False,4,0,0,1.0056014158762991
+b98882f80bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Poitiers,Poitiers,poitiers,1,1.0,1,719,0.748392874840647,False,4,0,0,0.836895041167736
+71c2ec3c086711ebbd5eac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,yes,No.,no,0,0.0,1,602,0.9587121659424156,False,4,0,0,1.0489743328653276
+43bcac040bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,British,English,english,0,0.0,1,1087,0.9442580409813672,False,4,0,0,1.0406732498668134
+8e64d2c208b411ebbd88ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Forest Of Love,The Nude Bomb,nude bomb,0,0.0,1,956,0.7903152499347925,False,4,0,0,0.9115271661430597
+019bed300bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Galați,Galați,galați,1,1.0,1,1547,1.036798416171223,False,4,0,0,1.1336644170805812
+db710e6a0bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"October 7, 1792",When Thomson Mason was young.,when thomson mason was young,0,0.0,1,1431,0.9103844580240548,False,4,0,0,1.01407437492162
+20681ae8085711ebbd59ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Interrupted Melody,"Old Acquaintance, July 16, 1906",old acquaintance july 16 1906,0,0.0,1,936,0.9467195421457291,False,4,0,0,1.0407342079561204
+084c53d20bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Florence,Florence,florence,1,1.0,1,445,0.7282191668637097,False,4,0,0,0.8097684590611607
+60eae5f20bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Stuttgart,Stuttgart,stuttgart,1,1.0,1,1261,0.8065059171058238,False,4,0,0,0.9930755828972906
+d58ede7c086e11ebbd62ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,The Parson And The Outlaw,"The Parson and the Outlaw, May 28, 1903",parson and outlaw may 28 1903,0,0.6666666666666666,1,604,1.2572473329491913,False,4,0,0,1.3450912919361144
+7ef61266089511ebbd75ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Bartleby En Coulisses,"Bartleby en coulisses, 2009",bartleby en coulisses 2009,0,0.8571428571428571,1,784,1.0897284168750048,False,4,0,0,1.2072694581001997
+dc24ad7c090411ebbdadac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Mad Families,Mad Families,mad families,1,1.0,1,1036,0.8472785828635097,False,4,0,0,1.052582124946639
+dc6488940bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Naples,"Naples, Florida",naples florida,0,0.6666666666666666,1,1625,0.8353881249204278,False,4,0,0,0.9458443748299032
+53d9a1080bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Padma Bhushan,"Padma Bhushan, 1969",padma bhushan 1969,0,0.8,1,1053,0.8815379589796066,False,4,0,0,0.9878825829364359
+254a1c4808c811ebbd91ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,New York Nights,"New York Nights, 1895",new york nights 1895,0,0.8571428571428571,1,689,1.1585857078898698,False,4,0,0,1.250164416152984
+eb3c02240bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,British,Welsh,welsh,0,0.0,1,663,0.7123140410985798,False,4,0,0,0.840429041069001
+e4d4d9d40bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,1 July 1994,1 July 1994,1 july 1994,1,1.0,1,934,0.798864790936932,False,4,0,0,0.9520527499262244
+2e5a18f60bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,British,Scotland,scotland,0,0.0,1,1254,0.8381758751347661,False,4,0,0,0.9415323748253286
+296820f00bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Richmond,"Richmond, Virginia",richmond virginia,0,0.6666666666666666,1,658,1.2407757500186563,False,4,0,0,1.3415459590032697
+4f0a7e3c08b011ebbd84ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,yes,No.,no,0,0.0,1,1457,1.1000903339590877,False,4,0,0,1.2665357501246035
+29b5eaf60bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Börte,Börte,börte,1,1.0,1,996,0.870241749798879,False,4,0,0,1.0164052499458194
+53ff36f60baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,"Robert I, Count of Dreux",Robert II,robert ii,0,0.28571428571428575,1,1079,0.9443924580700696,False,4,0,0,1.1237108330242336
+8c76a4920bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,405,405,405,1,1.0,1,977,0.8087321671191603,False,4,0,0,0.9252529579680413
+60b012800baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,John II of Loon,John II of Loon,john ii of loon,1,1.0,1,1203,0.9993810830637813,False,4,0,0,1.1401931669097394
+72cdfc5e0bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"Las Palmas, Chaco","Las Palmas, Chaco Province",las palmas chaco province,0,0.8571428571428571,1,903,0.9107809171546251,False,4,0,0,1.0202871670480818
+f65727520bae11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Margaretha van Mechelen,"Isabella, Countess of Hornes",isabella countess of hornes,0,0.0,1,979,0.8801957920659333,False,4,0,0,1.0212632920593023
+a2a266e20bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Canadian,American,american,0,0.0,1,1677,0.8465097090229392,False,4,0,0,0.9973712908104062
+77ddd5fe0bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Frederick V,"Charles I Louis, Elector Palatine",charles i louis elector palatine,0,0.0,1,677,0.8716522909235209,False,4,0,0,1.0161018341314048
+499b7bba08c711ebbd91ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,"Kuei-Mei, A Woman",Hi Diddle Diddle,hi diddle diddle,0,0.0,1,829,1.2408590419217944,False,4,0,0,1.347997625125572
+0c51c67d08d511ebbd98ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,no,No.,no,1,1.0,1,583,1.1986313750967383,False,4,0,0,1.2811243338510394
+2ec80f4c0bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Gesalec,Childebert I,childebert i,0,0.0,1,1492,1.0246242079883814,False,4,0,0,1.1311531669925898
+600eac52085c11ebbd5cac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Ambush Trail,"Ambush Trail, 31 March 1889",ambush trail 31 march 1889,0,0.5714285714285715,1,433,1.0309245409443974,False,4,0,0,1.1022420420777053
+86806877099411ebbdb0ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,No.,no,0,0.0,1,663,0.7430034999269992,False,4,0,0,0.8140657499898225
+3117328a085611ebbd59ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,His Guardian Auto,"One Brief Summer, 1928",one brief summer 1928,0,0.0,1,603,0.9431808751542121,False,4,0,0,1.0427954588085413
+c7f7a0de0baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Christine of Hesse,Christine of Hesse,christine of hesse,1,1.0,1,646,0.8401189579162747,False,4,0,0,0.9654413328971714
+5d2b68b60bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Iran,Iranian-Kurdish,iraniankurdish,0,0.0,1,1418,0.85432970803231,False,4,0,0,1.0197697910480201
+e181508a0bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Sweden,London,london,0,0.0,1,1013,1.0871402090415359,False,4,0,0,1.199682290898636
+9033d4f00bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,18 July 1793,25 November 1879,25 november 1879,0,0.0,1,1001,1.2453872500918806,False,4,0,0,1.3515832910779864
+bf9d9ad008a611ebbd7fac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,no,No.,no,1,1.0,1,916,0.7883134169969708,False,4,0,0,0.8912463749293238
+8879d5b60bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Grand Duke Paul Alexandrovich of Russia,Grand Duke Paul Alexandrovich of Russia,grand duke paul alexandrovich of russia,1,1.0,1,1068,1.0255787500645965,False,4,0,0,1.118059542030096
+00199e40098211ebbdb0ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,No.,no,0,0.0,1,514,0.9899200419895351,False,4,0,0,1.0681967081036419
+9632b9480bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Harvard Medical School,Harvard University,harvard university,0,0.4,1,787,0.7107959999702871,False,4,0,0,0.7872285421472043
+c91ee6480bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Herodium,Jerusalem,jerusalem,0,0.0,1,1304,1.010863499948755,False,4,0,0,1.1347205420024693
+d8dd8102084e11ebbd56ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,I'M From The City,I'm From the City,im from city,1,1.0,1,498,1.0041816669981927,False,4,0,0,1.072297832928598
+e89c551c0bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"October 31, 1335","October 31, 1335",october 31 1335,1,1.0,1,780,0.9071595000568777,False,4,0,0,1.0157440840266645
+e23b081e08b711ebbd88ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,No.,no,0,0.0,1,962,0.7172563329804689,False,4,0,0,0.8055248749442399
+1604c03a0bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Chenies,Exeter,exeter,0,0.0,1,866,0.8729850000236183,False,4,0,0,0.9887502088677138
+746d168d08cc11ebbd93ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,yes,No.,no,0,0.0,1,1049,0.8252070830203593,False,4,0,0,0.9942667079158127
+ba3933c8085c11ebbd5cac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,no,No.,no,1,1.0,1,641,0.8243875419721007,False,4,0,0,0.9303909579757601
+7a71a91e087f11ebbd6cac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Murder By Proxy,"The Wilby Conspiracy, Ralph Nelson (August 12, 1916)",wilby conspiracy ralph nelson august 12 1916,0,0.0,1,953,0.9349383749067783,False,4,0,0,1.062005375046283
+636a86b808d511ebbd98ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Who'S Minding The Mint?,Who's Minding the Mint? - 1967,whos minding mint 1967,0,0.8571428571428571,1,1086,0.8472727918997407,False,4,0,0,0.9472089998889714
+10b8d7940baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Emma,Emma of Normandy,emma of normandy,0,0.5,1,1150,0.8915550829842687,False,4,0,0,0.9928545409347862
+05f3da6d088e11ebbd70ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Aasha Sundari,"Aasha Sundari, 9 February 1914",aasha sundari 9 february 1914,0,0.5714285714285715,1,687,0.8813330410048366,False,4,0,0,0.973154041916132
+cba75d3408ce11ebbd94ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,no,No.,no,1,1.0,1,376,0.8778905828949064,False,4,0,0,0.9575426250230521
+213f84960bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Reykjavík,Reykjavík,reykjavík,1,1.0,1,1441,0.829058333998546,False,4,0,0,0.9384877078700811
+ef0e486b08aa11ebbd80ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,no,No.,no,1,1.0,1,845,0.8022577499505132,False,4,0,0,0.968795333057642
+6ed3795a0bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,America,American,american,0,0.0,1,843,0.8596691668499261,False,4,0,0,0.9657192500308156
+356ac558088e11ebbd70ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Edward And Caroline,"Jacques Becker, 15 September 1906",jacques becker 15 september 1906,0,0.0,1,1303,0.854483291041106,False,4,0,0,0.9645729588810354
+146b7443086611ebbd5eac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Edward Dearle,Michael Doeberl,michael doeberl,0,0.0,1,489,0.8360845830757171,False,4,0,0,0.9231079579330981
+6e2336660bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"Beverly Hills, California","Beverly Hills, California",beverly hills california,1,1.0,1,1031,0.7837675830814987,False,4,0,0,0.8799456669948995
+69a429bb097911ebbdb0ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Strike A Pose,"Strike a Pose, 2016",strike pose 2016,0,0.8,1,644,0.8806505410466343,False,4,0,0,1.000353957992047
+35f120f00bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Szprotawa,14 March 1397,14 march 1397,0,0.0,1,1375,0.9429554580710828,False,4,0,0,1.0557597500737756
+40b044fb088511ebbd6dac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,Yes.,yes,1,1.0,1,957,0.9116377080790699,False,4,0,0,0.9890124590601772
+6ed89c43094d11ebbdaeac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Your Body Above Me,Your Body Above Me,your body above me,1,1.0,1,696,1.2725568749010563,False,4,0,0,1.3726128749549389
+102f3d3c08de11ebbd9eac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Babilonia,"Samundi, 18 September 1992",samundi 18 september 1992,0,0.0,1,603,0.9730744580738246,False,4,0,0,1.0580534159671515
+84fab73c0bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Palmilla,Chile,chile,0,0.0,1,728,0.7842689999379218,False,4,0,0,0.8891363330185413
+5ab4cf680bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Daisy Haggard,Daisy Haggard,daisy haggard,1,1.0,1,1267,0.9813074159901589,False,4,0,0,1.1194182918407023
+9219ff74093511ebbdaeac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Contragolpe,"Contragolpe, 1979",contragolpe 1979,0,0.6666666666666666,1,349,0.997750167036429,False,4,0,0,1.0652945840265602
+d94d1d720bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,San Antonio Spurs,NBA,nba,0,0.0,1,1032,0.8211369591299444,False,4,0,0,0.9218368330039084
+3d43db660bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,26 February 1924,26 February 1924,26 february 1924,1,1.0,1,675,0.8403728329576552,False,4,0,0,0.9152710000053048
+3a13d0620baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Bonne of Berry,Bonne of Berry,bonne of berry,1,1.0,1,1412,0.8888442919123918,False,4,0,0,1.0492308749817312
+34766d70088c11ebbd6fac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,The Nymph,"The Nymph, 14 August 1928",nymph 14 august 1928,0,0.4,1,746,0.780710541876033,False,4,0,0,0.9021155000664294
+5a8cbfba0bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Henriette of Nassau-Weilburg,Not specified.,not specified,0,0.0,1,805,0.9409457501024008,False,4,0,0,1.1345280001405627
+7aa50b6a08a711ebbd7fac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,The Mexican Spitfire'S Baby,"Chhalia, 1937",chhalia 1937,0,0.0,1,866,1.4768872079439461,False,4,0,0,1.680918833008036
+249f9f060bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Polish,Poland,poland,0,0.0,1,674,0.8946151249110699,False,4,0,0,0.9764786250889301
+2858ddc609b211ebbdb0ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,R U The Girl,"R U The Girl, 27 March 2008",r u girl 27 march 2008,0,0.6666666666666666,1,1201,0.938847583020106,False,4,0,0,1.0504925409331918
+a78b5c2c0bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Swiss,American-Swiss,americanswiss,0,0.0,1,1744,0.8124852089677006,False,4,0,0,0.9205612079240382
+e2e9c500089b11ebbd78ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Trail Of The Silver Spurs,"Trail of the Silver Spurs, 1904",trail of silver spurs 1904,0,0.888888888888889,1,447,1.0253540000412613,False,4,0,0,1.105044542113319
+2000538808bb11ebbd88ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Lost Kisses,"Lost Kisses, 1945",lost kisses 1945,0,0.8,1,1198,0.9315498748328537,False,4,0,0,1.0379344581160694
+9ab51a100bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Battle of Flodden,Not mentioned,not mentioned,0,0.0,1,516,1.1562957090791315,False,4,0,0,1.2518315420020372
+9584cc16095311ebbdaeac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,Yes.,yes,1,1.0,1,868,0.9119334588758647,False,4,0,0,1.0048689579125494
+dfef2901086711ebbd5eac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Helen Clifton,"Helen Clifton, 4 May 1948",helen clifton 4 may 1948,0,0.5714285714285715,1,582,0.9333220841363072,False,4,0,0,1.070348208071664
+050e95bc0bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,York,"York, Ontario",york ontario,0,0.6666666666666666,1,630,1.5623377079609782,False,4,0,0,1.6582808340899646
+e8df7a2e095c11ebbdaeac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,No.,no,0,0.0,1,855,0.7957578341010958,False,4,0,0,0.9544224590063095
+00df5d8c0bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,24 October 1703,1703,1703,0,0.5,1,1200,0.7562227500602603,False,4,0,0,0.8704305840656161
+aba20b320bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,stroke,"Charles VIII, accidental head injury.",charles viii accidental head injury,0,0.0,1,1405,0.9455025421921164,False,4,0,0,1.0268676658160985
+4aa035e00bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,28 March 1844,Prince Philipp of Saxe-Coburg and Gotha,prince philipp of saxecoburg and gotha,0,0.0,1,972,1.073949791956693,False,4,0,0,1.15761816711165
+76c389b2095911ebbdaeac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Mobsters,"Mobsters, 1991",mobsters 1991,0,0.6666666666666666,1,899,1.0925845408346504,False,4,0,0,1.2621973329223692
+c1a930a2089011ebbd72ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Sin'S Pay Day,"Sin's Pay Day, 1888",sins pay day 1888,0,0.8571428571428571,1,1047,1.1056907079182565,False,4,0,0,1.204048875020817
+40960ba40bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Chillán,"Chillán, Chile",chillán chile,0,0.6666666666666666,1,618,1.2384995410684496,False,4,0,0,1.3190001249313354
+a16f91c00bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"March 23, 1969","March 23, 1969",march 23 1969,1,1.0,1,659,1.342345834011212,False,4,0,0,1.4411377920769155
+4c53b8f80bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Berlin,"Dahlem cemetery, Berlin",dahlem cemetery berlin,0,0.5,1,901,0.7971573749091476,False,4,0,0,0.9569659580010921
+05e2b4d60bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Viennese,Austria,austria,0,0.0,1,599,0.7051812920253724,False,4,0,0,0.8103086249902844
+0198a00a0bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Afghanistan,Indian,indian,0,0.0,1,596,1.088420582935214,False,4,0,0,1.1934943329542875
+17b15a100bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Santiago,Chile,chile,0,0.0,1,975,0.9922057499643415,False,4,0,0,1.1852470410522074
+780ed424097211ebbdb0ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,No.,no,0,0.0,1,642,0.8313917501363903,False,4,0,0,0.9129537499975413
+d0998b640bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Amman,Amman,amman,1,1.0,1,880,0.878577833995223,False,4,0,0,1.1140436248388141
+a9a945b5086811ebbd5eac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,Canada,canada,0,0.0,1,903,0.9443078748881817,False,4,0,0,1.1368870839942247
+a45d8fe20bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,22 May 1787,22 May 1787,22 may 1787,1,1.0,1,949,0.8742110000457615,False,4,0,0,1.068291458999738
+ff49c1fe0bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Łódź,Poland,poland,0,0.0,1,798,0.768386417068541,False,4,0,0,1.034899540944025
+2751a4720bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Baltimore City,"Baltimore, Maryland",baltimore maryland,0,0.5,1,1586,0.776686207856983,False,4,0,0,0.8818270419724286
+ee36f88c0bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,France,Lorraine,lorraine,0,0.0,1,1845,0.8778414581902325,False,4,0,0,0.9544690831098706
+549b26680bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,British,Australia,australia,0,0.0,1,1442,0.8914462910033762,False,4,0,0,0.9968279169406742
+43af97b20bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Moscow,Lieven,lieven,0,0.0,1,1005,0.7250445410609245,False,4,0,0,0.8269487919751555
+0b3b00db091111ebbdadac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,The Immortal Garrison,Bad Times at the El Royale,bad times at el royale,0,0.0,1,958,0.9489885421935469,False,4,0,0,1.042807708028704
+c51f3a7109a211ebbdb0ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,It'S Here,Dinosaur (Kesha Song) - 2010,dinosaur kesha song 2010,0,0.0,1,428,1.0792680410668254,False,4,0,0,1.1642023329623044
+d26308ff088c11ebbd70ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Queen Sonja Of Norway,Queen Sonja of Norway,queen sonja of norway,1,1.0,1,1582,0.9025340829975903,False,4,0,0,1.0692774578928947
+a9443bd6089211ebbd73ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,France,france,0,0.0,1,1339,0.8826234999578446,False,4,0,0,1.0529738750774413
+60402bf80bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,538,538,538,1,1.0,1,1400,0.8028508750721812,False,4,0,0,0.9144409580621868
+058f0bd308ac11ebbd82ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Bettler Gmbh,"Bettler GmbH, 1919",bettler gmbh 1919,0,0.8,1,666,0.8121631250251085,False,4,0,0,0.893537166994065
+5caebdca0bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,"Jacob Pleydell-Bouverie, 2nd Earl of Radnor","William Pleydell-Bouverie, 3rd Earl of Radnor",william pleydellbouverie 3rd earl of radnor,0,0.6666666666666666,1,2203,0.8905577079858631,False,4,0,0,0.9989610840566456
+14b5893e08bf11ebbd8aac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Brooks Orpik,Brooks Orpik,brooks orpik,1,1.0,1,780,1.0065993750467896,False,4,0,0,1.0673312088474631
+27efedf20bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,James Butler,"Piers Butler, 8th Earl of Ormond",piers butler 8th earl of ormond,0,0.25,1,1269,1.1171547919511795,False,4,0,0,1.199782791081816
+4eda169608b711ebbd88ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,No Es Bueno Que El Hombre Esté Solo,No es Bueno Que El Hombre Esté Solo,no es bueno que el hombre esté solo,1,1.0,1,373,1.168717041844502,False,4,0,0,1.2370981248095632
+436b7b0d088411ebbd6dac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Especially On Sunday,"Especially on Sunday, 1991",especially on sunday 1991,0,0.8571428571428571,1,498,0.8980195419862866,False,4,0,0,0.9880836249794811
+a2bfcf28091911ebbdaeac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,The Trygon Factor,"The Trygon Factor, 1966",trygon factor 1966,0,0.8,1,1196,0.8952107499353588,False,4,0,0,1.0009041249286383
+b4c67eb40bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Ozzy,Ozzy Osbourne,ozzy osbourne,0,0.6666666666666666,1,743,1.13988466700539,False,4,0,0,1.2282065828330815
+8a632bf308f411ebbdaaac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Vincent Wants To Sea,"Vincent Wants to Sea, 2010",vincent wants to sea 2010,0,0.888888888888889,1,592,0.9442365830764174,False,4,0,0,1.0864820841234177
+7ebeb03c08e511ebbda4ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Allen George Newman,"Allen George Newman III, August 28, 1875",allen george newman iii august 28 1875,0,0.6,1,556,0.8400615828577429,False,4,0,0,0.9629430000204593
+cc301672088a11ebbd6fac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,yes,Yes.,yes,1,1.0,1,688,0.8713044580072165,False,4,0,0,1.0418916249182075
+c969c20c087711ebbd67ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Hangman'S Noose,"Hangman's Noose, 1940",hangmans noose 1940,0,0.8,1,617,0.9003934171050787,False,4,0,0,1.0514780420344323
+2d69078008d311ebbd96ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Kabut Sutra Ungu,South of Algiers,south of algiers,0,0.0,1,1416,0.7824043750297278,False,4,0,0,0.8898112080059946
+539fd3bc0bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Tisch,Tisch School of the Arts,tisch school of arts,0,0.4,1,597,0.7912094998173416,False,4,0,0,0.9389962919522077
+f29b248a0bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,17 December 1750,17 December 1750,17 december 1750,1,1.0,1,1347,0.9549445000011474,False,4,0,0,1.0632084580138326
+657337d208b611ebbd88ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Balwan Singh,"Tadas Babelis, 25 February 1997",tadas babelis 25 february 1997,0,0.0,1,565,0.9377161250449717,False,4,0,0,1.0717201249208301
+2eaa7d9c0bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Constantius Chlorus,Julius Constantius,julius constantius,0,0.5,1,488,0.998500999994576,False,4,0,0,1.1405190830118954
+0e6d9f8c0bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,king Xiang of Zhou,King Xiang of Zhou,king xiang of zhou,1,1.0,1,1473,0.7769647079985589,False,4,0,0,0.9715489170048386
+696ef1dc0bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Siam,Rattanakosin,rattanakosin,0,0.0,1,1389,0.8720243331044912,False,4,0,0,1.0368286250159144
+6b68236008b311ebbd86ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Bronisław Dembowski,"Bronisław Dembowski, 2 October 1927",bronisław dembowski 2 october 1927,0,0.5714285714285715,1,650,1.2644960419274867,False,4,0,0,1.3920828751288354
+556b31e80baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Sawai Man Singh II,Man Singh II,man singh ii,0,0.8571428571428571,1,1371,1.2957815409172326,False,4,0,0,1.4953167911153287
+c7f59ac20bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,India,Indian,indian,0,0.0,1,1005,0.7740366249345243,False,4,0,0,0.8772501659113914
+6e3e70200bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,China,Hong Kong,hong kong,0,0.0,1,1039,0.857589874882251,False,4,0,0,0.9387235830072314
+2522155e0bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,São Paulo,São Paulo,são paulo,1,1.0,1,687,0.9780995000619441,False,4,0,0,1.036042292136699
+4b0a0026095c11ebbdaeac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Le Donk & Scor-Zay-Zee,"Le Donk & Scor-Zay-Zee, 2009",le donk scorzayzee 2009,0,0.8571428571428571,1,807,0.8993986661080271,False,4,0,0,0.9752645830158144
+5dda440a08d411ebbd96ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,The Crime Of Dr. Forbes,"The Crime of Dr. Forbes, George E. Marshall, December 29, 1891",crime of dr forbes george e marshall december 29 1891,0,0.5714285714285715,1,1438,1.0124260841403157,False,4,0,0,1.184523332864046
+5d33913e0bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Babylonian,Babylon,babylon,0,0.0,1,1605,0.8049127499107271,False,4,0,0,0.9170198331121355
+f7c153ce092e11ebbdaeac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Celine: Through The Eyes Of The World,"Celine: Through The Eyes Of The World, 16 February 2010",celine through eyes of world 16 february 2010,0,0.7692307692307693,1,804,1.2167949581053108,False,4,0,0,1.3168149578850716
+6d7a7390088311ebbd6dac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Pobočník Jeho Výsosti,"Pobočník Jeho Výsosti, 1933",pobočník jeho výsosti 1933,0,0.8571428571428571,1,525,0.893678791122511,False,4,0,0,1.1294477090705186
+64075230086811ebbd5eac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,The Tiger Makes Out,"The Tiger Makes Out, 1967",tiger makes out 1967,0,0.8571428571428571,1,2032,0.9617060420569032,False,4,0,0,1.2225679580587894
+e4b754ce085011ebbd58ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Contragolpe,"Tiger in the Smoke, 5 October 2010",tiger in smoke 5 october 2010,0,0.0,1,590,0.9906202498823404,False,4,0,0,1.235389209119603
+9d2dde74087e11ebbd6bac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Arriba El Telón O El Patio De La Morocha,"Arriba el telón o el patio de la morocha, 1951",arriba el telón o el patio de la morocha 1951,0,0.9473684210526316,1,939,1.0048264579381794,False,4,0,0,1.261083124903962
+362daa480bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,2015,May 2015,may 2015,0,0.6666666666666666,1,487,0.9231157500762492,False,4,0,0,1.0296007909346372
+ad7e616a09c611ebbdb0ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,No.,no,0,0.0,1,780,0.9727293748874217,False,4,0,0,1.1002378750126809
+c2d71c980bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"Alpine, Texas","Alpine, Texas",alpine texas,1,1.0,1,609,1.1175923750270158,False,4,0,0,1.204333416884765
+956991a008ef11ebbda8ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,no,No.,no,1,1.0,1,827,0.7428440421354026,False,4,0,0,0.8590005841106176
+8738be5c0bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"November 3, 1975","November 3, 1975",november 3 1975,1,1.0,1,1331,1.3440827089361846,False,4,0,0,1.485107625136152
+78f3ba520bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,India,India,india,1,1.0,1,755,1.0140063329599798,False,4,0,0,1.1369745831470937
+d596bd680bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Hollywood,"Hollywood, California",hollywood california,0,0.6666666666666666,1,829,0.8252165829762816,False,4,0,0,0.9507028751540929
+3b42eab00bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Boston,Hamilton MacFadden,hamilton macfadden,0,0.0,1,799,0.8959926669485867,False,4,0,0,1.0106043331325054
+2c316f4608bb11ebbd88ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,Italy,italy,0,0.0,1,731,0.8344267080537975,False,4,0,0,0.9627059169579297
+a488d6e2089211ebbd73ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Majhli Didi,"Majhli Didi, 27 August 2006",majhli didi 27 august 2006,0,0.5714285714285715,1,925,0.8624528329819441,False,4,0,0,0.9694465838838369
+3a0f751c086211ebbd5dac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Outcasts Of The Trail,"Outcasts of the Trail, 1949",outcasts of trail 1949,0,0.8571428571428571,1,838,1.0371344999875873,False,4,0,0,1.1333928750827909
+b0ac0fc8087b11ebbd68ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,The Blue Collar Worker And The Hairdresser In A Whirl Of Sex And Politics,"Henry Goes Arizona, 1939",henry goes arizona 1939,0,0.0,1,824,0.8363580410368741,False,4,0,0,2.5666398748289794
+2bc9a05c0bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,India,India,india,1,1.0,1,1056,0.8635948330629617,False,4,0,0,1.1006957499776036
+14d3a67008a711ebbd7fac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,The Hero Of My Dreams,"The Hero of My Dreams, 1905",hero of my dreams 1905,0,0.888888888888889,1,506,0.9729615829419345,False,4,0,0,1.0912963328883052
+86947bc20bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Saint Petersburg Conservatory,Saint Petersburg Conservatory,saint petersburg conservatory,1,1.0,1,1257,0.7945826251525432,False,4,0,0,0.8777608750388026
+b3bc301e08b011ebbd85ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,A Touch Of Zen,"I Once Had A Comrade, 1926",i once had comrade 1926,0,0.0,1,741,0.9792085839435458,False,4,0,0,1.1922380418982357
+2cdc97dc0bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Wilhelmshaven,"Wilhelmshaven, Germany",wilhelmshaven germany,0,0.6666666666666666,1,856,0.8818078748881817,False,4,0,0,0.9920706250704825
+192b160e093311ebbdaeac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Ploy,"Hollow Point, December 16, 2016",hollow point december 16 2016,0,0.0,1,547,0.8177767919842154,False,4,0,0,1.006771583808586
+234eebd00bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,America,United States,united states,0,0.0,1,992,0.7628754579927772,False,4,0,0,0.9320034580305219
+7a0ca4bf08cb11ebbd92ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Endukante... Premanta!,Endukante ... Premanta!,endukante premanta,1,1.0,1,589,0.7777407909743488,False,4,0,0,0.8814733331091702
+0819ed1e086211ebbd5dac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,"Yes, America",yes america,0,0.6666666666666666,1,548,0.9339405000209808,False,4,0,0,1.024223709013313
+92c34bba0bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,England,Welsh,welsh,0,0.0,1,569,0.9312210830394179,False,4,0,0,1.0324804170522839
+2a13a676090111ebbdadac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,It'S Our Life!,It's Our Life! - 2005,its our life 2005,0,0.8571428571428571,1,551,0.794704542029649,False,4,0,0,0.8717940831556916
+171c6a460bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,British,England,england,0,0.0,1,955,0.7242341670207679,False,4,0,0,0.791033917106688
+529e60d20bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,German,Germany,germany,0,0.0,1,1253,0.9776469159405679,False,4,0,0,1.1859005000442266
+38345f800bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"Sarasota, Florida","Sarasota, Florida",sarasota florida,1,1.0,1,761,1.259373625041917,False,4,0,0,1.4710326669737697
+7655486e086f11ebbd62ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Haiducii Lui Șaptecai,"Haiducii lui Șaptecai, 1971",haiducii lui șaptecai 1971,0,0.8571428571428571,1,745,1.3121022500563413,False,4,0,0,1.4236620829906315
+7b52cb9e0bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"Naha, Okinawa","Naha, Okinawa, Japan",naha okinawa japan,0,0.8,1,1272,0.9567795409820974,False,4,0,0,1.1066905411425978
+2a6d02fe0bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Giovanni Matteo Mario,Giulia Grisi,giulia grisi,0,0.0,1,849,0.9299574580509216,False,4,0,0,1.06976024992764
+a9d68b0c0bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Flora,Flora,flora,1,1.0,1,742,0.9044819578994066,False,4,0,0,1.1159233748912811
+a10cf3c6090811ebbdadac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Girls In The Sun,"Girls in the Sun, 1968",girls in sun 1968,0,0.8571428571428571,1,288,0.9108792920596898,False,4,0,0,1.0720621668733656
+ce5ad97e0bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Bentley College,Bentley College,bentley college,1,1.0,1,1603,0.9418658330105245,False,4,0,0,1.1279029580764472
+225601a60bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Örgryte,Örgryte,örgryte,1,1.0,1,1262,1.0483382078818977,False,4,0,0,1.2078596658539027
+3549a13c0bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Liverpool,Liverpool,liverpool,1,1.0,1,1281,0.7802576669491827,False,4,0,0,0.8880680829752237
+5b04767e0bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,4 January 1790,4 January 1790,4 january 1790,1,1.0,1,1819,0.8325973749160767,False,4,0,0,1.0520650839898735
+495e71a20bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Duke Henry of Mecklenburg-Schwerin,Prince Henry of Mecklenburg-Schwerin,prince henry of mecklenburgschwerin,0,0.75,1,1123,0.9581461669877172,False,4,0,0,1.1720811249688268
+3d0bde86094a11ebbdaeac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,The Heart Of Wetona,"The Heart of Wetona, 1919",heart of wetona 1919,0,0.8571428571428571,1,490,1.0222637080587447,False,4,0,0,1.2658672500401735
+262f10c9095111ebbdaeac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Duel In The Jungle,"Duel in the Jungle, 1954",duel in jungle 1954,0,0.8571428571428571,1,465,0.7775324159301817,False,4,0,0,0.8766872079577297
+73a066fc085c11ebbd5cac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,no,No.,no,1,1.0,1,644,0.8553657501470298,False,4,0,0,1.0963396248407662
+15a7ed4a0bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Gochsheim,Gochsheim,gochsheim,1,1.0,1,1408,0.9265849168878049,False,4,0,0,1.1230873330496252
+28164e580baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Yi Jiang,Not mentioned.,not mentioned,0,0.0,1,1220,0.8501142500899732,False,4,0,0,0.9985653751064092
+30be5d9e0bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,César Award for Best Director,César Award nominations for Best Director and Best Picture,césar award nominations for best director and best picture,0,0.7142857142857143,1,1232,0.8719756670761853,False,4,0,0,1.077031415887177
+6308389e099f11ebbdb0ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Welcome To St. Tropez,Welcome to St. Tropez,welcome to st tropez,1,1.0,1,627,1.0228996251244098,False,4,0,0,1.0989724590908736
+3451827a088d11ebbd70ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,I Wonder Who'S Killing Her Now?,I Wonder Who's Killing Her Now?,i wonder whos killing her now,1,1.0,1,1433,1.001164291985333,False,4,0,0,1.1427518751006573
+3b25b6fe087711ebbd67ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,A Hero On Horseback,"A Hero on Horseback, October 27, 1942",hero on horseback october 27 1942,0,0.6666666666666666,1,820,0.9105329168960452,False,4,0,0,0.9899475839920342
+c0fa7d3d08d111ebbd95ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Cyclone Fury,The Pay-Off,payoff,0,0.0,1,869,0.8830056670121849,False,4,0,0,0.9733254997991025
+6e88d85e0bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Beverly Hilton,Beverly Hilton,beverly hilton,1,1.0,1,2658,0.7783942499663681,False,4,0,0,0.8989936660509557
+2dee8d7a0bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Munich,"Schloss Nymphenburg, Munich",schloss nymphenburg munich,0,0.5,1,844,0.9603982090484351,False,4,0,0,1.0301989999134094
+1f3ea3b00bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,"Louis III, Count of Chiny",Louis III,louis iii,0,0.5714285714285715,1,2341,1.368755750125274,False,4,0,0,1.4660475829150528
+f55724d60bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Los Angeles,Los Angeles,los angeles,1,1.0,1,846,0.8149719999637455,False,4,0,0,0.9050542919430882
+21f924140baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,"Honoré IV, Prince of Monaco",Honoré IV,honoré iv,0,0.5714285714285715,1,976,0.9176615418400615,False,4,0,0,1.0236415001563728
+0304b53c085d11ebbd5cac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Amaram,Who Goes Next?,who goes next,0,0.0,1,817,1.9329113750718534,False,4,0,0,2.0266158748418093
+eb3fa6d00bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Persian,Iran,iran,0,0.0,1,1216,0.846170499920845,False,4,0,0,0.9401092499028891
+e129443508af11ebbd83ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,No.,no,0,0.0,1,420,0.8303608749993145,False,4,0,0,0.9089821667876095
+99f4bab408f011ebbda8ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,H. Hawkline,"H. Hawkline, 15 March 1985",h hawkline 15 march 1985,0,0.5714285714285715,1,312,0.9624600000679493,False,4,0,0,1.0375429159030318
+c6ed0ee60bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,12 December 1820,12 December 1820,12 december 1820,1,1.0,1,1530,0.9211517500225455,False,4,0,0,1.0287594578694552
+58e236320baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Fernando García de Hita,Fernando Gutiérrez de Castro,fernando gutiérrez de castro,0,0.5,1,1991,0.9163052500225604,False,4,0,0,1.0433068748097867
+e81aa3fa08e611ebbda5ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,John Dugard,"John Dugard, 23 August 1936",john dugard 23 august 1936,0,0.5714285714285715,1,791,0.9069832919631153,False,4,0,0,1.0138526249211282
+d146745a089211ebbd74ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Dynamite Smith,A Son of Satan,son of satan,0,0.0,1,930,0.7805350420530885,False,4,0,0,0.8826041668653488
+6355d0d1095011ebbdaeac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,no,No.,no,1,1.0,1,721,0.7914092089049518,False,4,0,0,0.8899224998895079
+68a236c608cb11ebbd92ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,The Revenge Of Spartacus,"The Revenge of Spartacus, 1989",revenge of spartacus 1989,0,0.8571428571428571,1,812,0.8418806658592075,False,4,0,0,0.9657784157898277
+f88912f008da11ebbd9cac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Kamakalawa,"Kamakalawa, 2013",kamakalawa 2013,0,0.6666666666666666,1,1074,1.0334535839501768,False,4,0,0,1.1483704580459744
+598bbba0093411ebbdaeac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Hannah Takes The Stairs,"Hannah Takes the Stairs, 2007",hannah takes stairs 2007,0,0.8571428571428571,1,448,1.0251886670012027,False,4,0,0,1.090861292090267
+01d02f0a0bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Jerusalem,"February 20, 1995",february 20 1995,0,0.0,1,1260,0.80885437480174,False,4,0,0,1.0386946669314057
+f2b3102b08de11ebbd9fac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,A Mother'S Devotion,"Painted Boats, 1999",painted boats 1999,0,0.0,1,1011,0.9577586250379682,False,4,0,0,1.0603787081781775
+0ade3c6a0baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Henry Vernon,"George Venables-Vernon, 1st Baron Vernon",george venablesvernon 1st baron vernon,0,0.28571428571428575,1,1220,0.9116721248719841,False,4,0,0,1.0760704171843827
+ac8bc9ca0bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Tremont,"Tremont, Mississippi",tremont mississippi,0,0.6666666666666666,1,813,0.8168462910689414,False,4,0,0,0.9406677500810474
+c1f50af208b711ebbd88ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Nataliya Rusnachenko,"Nataliya Rusnachenko, 13 May 1969",nataliya rusnachenko 13 may 1969,0,0.5714285714285715,1,511,0.8604111250024289,False,4,0,0,0.9440690421033651
+9d555c360bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,American,German-American,germanamerican,0,0.0,1,487,0.8693519169464707,False,4,0,0,1.0074237082153559
+a9d65dc40bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Imperial College,"Imperial College, University of London",imperial college university of london,0,0.5714285714285715,1,607,0.8864984170068055,False,4,0,0,1.0096540418453515
+9cb47bba0bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,American,Hong Kong,hong kong,0,0.0,1,509,0.7612916671205312,False,4,0,0,0.8249352080747485
+87a707740bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Canadian,Canada,canada,0,0.0,1,652,0.7213564999401569,False,4,0,0,0.7949768751859665
+aaaf85840bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Karnataka,H. S. Phani Ramachandra,h s phani ramachandra,0,0.0,1,914,0.8713289168663323,False,4,0,0,0.9697450420353562
+8d383ce808b611ebbd88ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Nights On The Nile,"Nights on the Nile, 1905",nights on nile 1905,0,0.8571428571428571,1,560,1.0711143328808248,False,4,0,0,1.1980094579048455
+340f4fa80bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"San Juan, Puerto Rico",Mexico City,mexico city,0,0.0,1,1040,0.827577207935974,False,4,0,0,0.9808977080974728
+dbed14e00bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Chryss Goulandris,Chryss Goulandris,chryss goulandris,1,1.0,1,675,0.9227492078207433,False,4,0,0,1.0835772091522813
+41b35ada0bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,John I,"John I, Duke of Brabant",john i duke of brabant,0,0.5714285714285715,1,709,1.0219748748932034,False,4,0,0,1.2257700830232352
+42c7cfac08ac11ebbd82ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,I Bury The Living,"I Bury the Living, 1958",i bury living 1958,0,0.8571428571428571,1,465,1.008018916938454,False,4,0,0,1.176267874892801
+03b122740bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Brussels,Belgium,belgium,0,0.0,1,900,0.8798620000015944,False,4,0,0,0.9726026249118149
+fc26ee1c08d211ebbd96ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Priyaragalu,"Priyaragalu, July 1, 1950",priyaragalu july 1 1950,0,0.4,1,679,1.1305668749846518,False,4,0,0,1.3526586249936372
+8da9b95c0bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Mahaut de Châtillon,Mahaut de Châtillon,mahaut de châtillon,1,1.0,1,1416,1.0149456250946969,False,4,0,0,1.157057167030871
+495260a00bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Ateneo,Philippine Academy of the Spanish Language,philippine academy of spanish language,0,0.0,1,1360,0.818620250094682,False,4,0,0,0.9761460421141237
+480b4ea408ba11ebbd88ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Bad Day At Black Rock,"Bad Day at Black Rock, August 18, 1992",bad day at black rock august 18 1992,0,0.7692307692307693,1,1126,1.62664574990049,False,4,0,0,1.736923708114773
+f1e802100bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Lakshadweep,Lakshadweep islands,lakshadweep islands,0,0.6666666666666666,1,776,0.9530074161011726,False,4,0,0,1.057141541969031
+d84280200bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Stockholm,Stockholm,stockholm,1,1.0,1,2231,0.840789666865021,False,4,0,0,0.9718423329759389
+6c238bfd08d911ebbd9cac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,Yes,yes,1,1.0,1,855,0.8214716247748584,False,4,0,0,0.9295156670268625
+c5b6894808bc11ebbd89ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Pappa E Ciccia,"Pappa e ciccia, 1950",pappa e ciccia 1950,0,0.8571428571428571,1,626,0.9918247079476714,False,4,0,0,1.0786129999905825
+15d1f2ea0bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Babita,Babita Shivdasani,babita shivdasani,0,0.6666666666666666,1,1229,0.8701815831009299,False,4,0,0,0.9613405419513583
+c2e783960bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Leipzig,Germany,germany,0,0.0,1,988,0.826670833164826,False,4,0,0,1.0107551249675453
+dae163780bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Philippi,"Battle of Philippi, 3 October 42 BC",battle of philippi 3 october 42 bc,0,0.25,1,1415,0.9839193329680711,False,4,0,0,1.1141686658374965
+024761e80bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Archibald James Hamilton,John Hamilton,john hamilton,0,0.4,1,1369,1.0633770830463618,False,4,0,0,1.178145624930039
+06d0699e0bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Elizabeth of Nevers,Elisabeth Countess of Nevers,elisabeth countess of nevers,0,0.5714285714285715,1,1132,0.8302693751174957,False,4,0,0,0.9486617080401629
+1f288ed00bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"American Airlines Group, Inc.",Doug Parker,doug parker,0,0.0,1,645,0.7062317079398781,False,4,0,0,0.8104567090049386
+a2b00a900bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Zürich,Zürich,zürich,1,1.0,1,1487,0.7783517078496516,False,4,0,0,0.8909256251063198
+6d10994a0bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Ottoman Empire,Ottoman Empire,ottoman empire,1,1.0,1,1288,0.8218312910757959,False,4,0,0,0.9554544589482248
+563d58c20bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Hungarian,Austria,austria,0,0.0,1,474,0.8417983748950064,False,4,0,0,0.970976916141808
+f718f7080bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,17 July 2004,17 July 2004,17 july 2004,1,1.0,1,569,0.9498487079981714,False,4,0,0,1.0542122081387788
+9cba304f088a11ebbd6fac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Bhoodana,"Bhoodana, 1962",bhoodana 1962,0,0.6666666666666666,1,1126,0.8151893748436123,False,4,0,0,0.9788782910909504
+0cd6312e0bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,London,"Hampstead, London",hampstead london,0,0.6666666666666666,1,531,1.072642584098503,False,4,0,0,1.1622967079747468
+acb0fe5608a311ebbd7bac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Thanks For The Buggy Ride,"The Dead Wedding Guest, 1967",dead wedding guest 1967,0,0.0,1,930,0.8452768339775503,False,4,0,0,1.0113100840244442
+fc631640089711ebbd77ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Pepe Hern,Pepe Hern,pepe hern,1,1.0,1,751,0.7391279158182442,False,4,0,0,0.8319443329237401
+3685f31a0bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Academy of Fine Arts Vienna,Academy of Fine Arts Vienna,academy of fine arts vienna,1,1.0,1,1899,0.8966951670590788,False,4,0,0,1.024546833941713
+4c405d3608c411ebbd8eac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,"Yes, American",yes american,0,0.6666666666666666,1,1320,0.9477109999861568,False,4,0,0,1.0848137089051306
+8558e3bc0bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"May 10, 1899","May 10, 1899",may 10 1899,1,1.0,1,1167,0.9077006250154227,False,4,0,0,1.007973917061463
+ed1d6ac40bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,British,American,american,0,0.0,1,764,0.8108864580281079,False,4,0,0,0.9698640841525048
+3cad56f20bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,20 May 1701,20 May 1701,20 may 1701,1,1.0,1,919,0.8751028750557452,False,4,0,0,0.9315554169006646
+7f6e237109c411ebbdb0ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,No.,no,0,0.0,1,1155,0.9761216251645237,False,4,0,0,1.0837401661556214
+14bdff820bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"October 20, 1952","October 20, 1952",october 20 1952,1,1.0,1,735,0.9008654579520226,False,4,0,0,1.0314357089810073
+3525282c0bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Gujarati,Not specified.,not specified,0,0.0,1,812,0.7692117081023753,False,4,0,0,0.933075999841094
+4e1b7c87088011ebbd6cac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,A Small Down Payment On Bliss,"A Small Down Payment on Bliss, 1929",small down payment on bliss 1929,0,0.9090909090909091,1,1234,0.9045877500902861,False,4,0,0,1.0099064589012414
+2ca10c360bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"Memphis, Tennessee","Los Angeles, California",los angeles california,0,0.0,1,657,0.9591447080019861,False,4,0,0,1.0485790418460965
+5eff3f9a0bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Nanjing,Beiping,beiping,0,0.0,1,970,0.8159067498054355,False,4,0,0,1.0297316249925643
+1709ef960bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Constantinople,"Istanbul, 3 July 1918",istanbul 3 july 1918,0,0.0,1,1241,1.1122666250448674,False,4,0,0,1.2703567498829216
+18ebaf020bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Cuban,Jamaican,jamaican,0,0.0,1,1105,1.0332720000296831,False,4,0,0,1.1082672500051558
+78899a480bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,G. V. Prakash Kumar,G. V. Prakash Kumar,g v prakash kumar,1,1.0,1,552,0.9447562920395285,False,4,0,0,1.0245491659734398
+0878d86308e511ebbda4ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Swaroopam,A Ship Comes In,ship comes in,0,0.0,1,660,0.8882561670616269,False,4,0,0,1.011501707835123
+c73c503a0bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Antioch,Cyprus,cyprus,0,0.0,1,1079,0.9779339591041207,False,4,0,0,1.0772005419712514
+e28c02bf08e411ebbda4ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Fritz Jungblut,Fritz Jungblut,fritz jungblut,1,1.0,1,675,0.9549602079205215,False,4,0,0,1.0511633330024779
+04e1b6760bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Thessaloniki,Thessaloniki,thessaloniki,1,1.0,1,1028,0.8545758749824017,False,4,0,0,0.954444166040048
+391186b00bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,China,Hong Kong,hong kong,0,0.0,1,925,0.9492210408207029,False,4,0,0,1.07874345802702
+e9ef97b708e911ebbda7ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Robert Heetmøller,Robert Heetmøller,robert heetmøller,1,1.0,1,808,0.92667091707699,False,4,0,0,1.0198124579619616
+998af60a088b11ebbd6fac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,The Crime Doctor'S Courage,"The Crime Doctor's Courage, July 14, 1908",crime doctors courage july 14 1908,0,0.6666666666666666,1,632,0.9835814170073718,False,4,0,0,1.1356527910102159
+dc93b4e60bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Rochester,"Rochester, New Hampshire",rochester new hampshire,0,0.5,1,1347,0.8389114590827376,False,4,0,0,0.9390891671646386
+62c96c7c0bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Plymouth,"Plymouth, Vermont",plymouth vermont,0,0.6666666666666666,1,1871,0.8491767910309136,False,4,0,0,1.0867330839391798
+44afb3b2089c11ebbd78ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Laughing At Trouble,"Laughing at Trouble, February 3, 1964",laughing at trouble february 3 1964,0,0.6666666666666666,1,507,0.9232553329784423,False,4,0,0,1.0179525830317289
+3d328861086711ebbd5eac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,A Lass O' The Looms,"A Lass o' the Looms, 1949",lass o looms 1949,0,0.8571428571428571,1,701,0.9195004578214139,False,4,0,0,1.1404385000932962
+ce8a27e40bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Bernadette O'Farrell,Bernadette O'Farrell,bernadette ofarrell,1,1.0,1,819,0.7417592499405146,False,4,0,0,0.8427266660146415
+f039852a0bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Vienna,Vienna,vienna,1,1.0,1,899,0.9256088749971241,False,4,0,0,1.0505593749694526
+45fd078c0bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Pyay,Pagan,pagan,0,0.0,1,1677,0.7807471670676023,False,4,0,0,0.9674489591270685
+484180960bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Paris,France,france,0,0.0,1,1117,0.9318330420646816,False,4,0,0,1.1361902500502765
+800faa1409ba11ebbdb0ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,Bolivia,bolivia,0,0.0,1,1074,0.9175097499974072,False,4,0,0,1.1068241251632571
+496c117d097d11ebbdb0ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,A Soldier'S Oath,"A Soldier's Oath, 1915",soldiers oath 1915,0,0.8,1,1012,0.9046863329131156,False,4,0,0,1.0986287908162922
+3c72c8f40bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Murom,"Konstantin Dobrynich, 1022",konstantin dobrynich 1022,0,0.0,1,1520,1.0519559998065233,False,4,0,0,1.2850687089376152
+9b9e38300bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,John Leventhal,John Leventhal,john leventhal,1,1.0,1,1265,0.8917898330837488,False,4,0,0,1.0720404998864979
+7286181008ad11ebbd83ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,In A Better World,"In a Better World, 1960",in better world 1960,0,0.8571428571428571,1,540,0.7973669581115246,False,4,0,0,0.9105738750658929
+be899b3c0bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Australian,Scottish-born,scottishborn,0,0.0,1,813,0.8473924999125302,False,4,0,0,0.9689356251619756
+a017f1cc08c611ebbd90ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Panic On The Air,"Devil and the Deep, April 19, 1977",devil and deep april 19 1977,0,0.0,1,1337,0.893062791088596,False,4,0,0,1.0532954998780042
+2603291a08c111ebbd8bac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Mr. Stitch,Mr. Stitch,mr stitch,1,1.0,1,952,0.9857867499813437,False,4,0,0,1.1457588749472052
+bbff89ec0bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Francis William Thring,Not provided.,not provided,0,0.0,1,414,0.8122827908955514,False,4,0,0,0.9970900409389287
+405446a80bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Pride of Performance,President's Pride of Performance,presidents pride of performance,0,0.8571428571428571,1,1032,1.1584913751576096,False,4,0,0,1.352624415885657
+864c3a9c08d411ebbd96ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Adolph Braeckeveldt,Adolph Braeckeveldt,adolph braeckeveldt,1,1.0,1,1382,0.9698074590414762,False,4,0,0,1.158992415992543
+305e54500bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"Benton Harbor, Michigan","Benton Harbor, Michigan",benton harbor michigan,1,1.0,1,1066,0.9805435419548303,False,4,0,0,1.2715036668814719
+43d16a100baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,John the Fearless,"Charles I, Duke of Bourbon",charles i duke of bourbon,0,0.0,1,973,0.813061041990295,False,4,0,0,0.8868177500553429
+84af31320bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Byurakan,The context does not provide information about Rouben V. Ambartzumian's father's death.,context does not provide information about rouben v ambartzumians fathers death,0,0.0,1,1602,1.0660055000334978,False,4,0,0,1.2216940829530358
+c76afeea0bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Boston,United States,united states,0,0.0,1,646,0.7135712911840528,False,4,0,0,0.8346800000872463
+8130dbcf085e11ebbd5cac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Life Is A Long Quiet River,Life Is a Long Quiet River,life is long quiet river,1,1.0,1,848,0.8499250409658998,False,4,0,0,0.9597790830302984
+73028b7c0bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,26 January 2011,26 January 2011,26 january 2011,1,1.0,1,868,0.9369208749849349,False,4,0,0,1.047878208104521
+49eb87280bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Westerland,"Westerland, 1949",westerland 1949,0,0.6666666666666666,1,783,0.8531306250952184,False,4,0,0,1.0217238750774413
+7b1fd9700bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,University of Wisconsin,University of Wisconsin-Madison,university of wisconsinmadison,0,0.6666666666666666,1,611,0.8735400000587106,False,4,0,0,1.005430875113234
+6bd195600bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Singapore,Indian,indian,0,0.0,1,726,0.8438141248188913,False,4,0,0,0.9661852919962257
+d8115658089a11ebbd78ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Attila Marcel,"Attila Marcel, 2013",attila marcel 2013,0,0.8,1,876,0.9466577090788633,False,4,0,0,1.1449288330040872
+8114aef808c811ebbd91ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Creo En Dios,"Creo en Dios, 1958",creo en dios 1958,0,0.8571428571428571,1,1284,0.8340722501743585,False,4,0,0,1.0862391670234501
+74cb7e400bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Stettin,"Pomerania, 1523",pomerania 1523,0,0.0,1,1359,1.15013137483038,False,4,0,0,1.3988309998530895
+dffcad440bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Hollywood,New York City,new york city,0,0.0,1,1418,0.976075875107199,False,4,0,0,1.1523922921624035
+4dd86fb80bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Santo Domingo,Santo Domingo,santo domingo,1,1.0,1,508,0.8600776249077171,False,4,0,0,0.9515100000426173
+8a85285308c611ebbd90ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,The Story Of Film: An Odyssey,"The Story Of Film: An Odyssey, 1965",story of film odyssey 1965,0,0.888888888888889,1,1246,0.9308108750265092,False,4,0,0,1.0264944159425795
+77ebef920bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Ramla,Nevers,nevers,0,0.0,1,1340,1.036754708038643,False,4,0,0,1.1297700409777462
+6605282808b811ebbd88ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,no,No.,no,1,1.0,1,600,0.9801602088846266,False,4,0,0,1.0542990409303457
+198dc91e0bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Gura Humorului,Gura Humorului,gura humorului,1,1.0,1,728,0.9532688749022782,False,4,0,0,1.0418476671911776
+5be3ae32084f11ebbd56ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Begrijpt U Nu Waarom Ik Huil?,Begrijpt U Nu Waarom Ik Huil? - 2016,begrijpt u nu waarom ik huil 2016,0,0.923076923076923,1,1349,0.9129117499105632,False,4,0,0,0.9979822500608861
+f3d798c4084b11ebbd56ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Paula Deubel,Paula Deubel,paula deubel,1,1.0,1,815,1.1125246661249548,False,4,0,0,1.230696416925639
+618527ff089911ebbd77ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,The Constant Woman,The Constant Woman,constant woman,1,1.0,1,644,0.888933208072558,False,4,0,0,1.061918499879539
+446355820bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Jean Paul Getty,Sir John Paul Getty,sir john paul getty,0,0.5714285714285715,1,684,0.8477952498942614,False,4,0,0,1.0334509168751538
+31b35063089611ebbd76ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Marián Andrej Pacák,"Marián Andrej Pacák, 24 April 1973",marián andrej pacák 24 april 1973,0,0.6666666666666666,1,807,1.2041236250661314,False,4,0,0,1.380977125139907
+8932b106088d11ebbd70ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,My Lady'S Latchkey,"My Lady's Latchkey, January 22, 1940",my ladys latchkey january 22 1940,0,0.6666666666666666,1,989,1.0790278750937432,False,4,0,0,1.1984069999307394
+4e446149086f11ebbd62ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Sword In The Desert,"Sword in the Desert, 1908",sword in desert 1908,0,0.8571428571428571,1,1078,0.909623083891347,False,4,0,0,1.0358257088810205
+cd41c2a80bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Constantinople,Istanbul,istanbul,0,0.0,1,1238,0.8283035419881344,False,4,0,0,0.9944817919749767
+923054040bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Tarabya of Ava,Min Hla Myat,min hla myat,0,0.0,1,653,0.8635085411369801,False,4,0,0,0.9876490421593189
+20e8ac0c08c111ebbd8bac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Adventures Of A Taxi Driver,"Adventures of a Taxi Driver, November 26, 1933",adventures of taxi driver november 26 1933,0,0.7272727272727273,1,1531,1.0701228340622038,False,4,0,0,1.2448621660005301
+00a68bf208cc11ebbd93ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,yes,No.,no,0,0.0,1,610,0.8524057080503553,False,4,0,0,0.9296367091592401
+e9c2a7fa0bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,28 July 1516,28 July 1516,28 july 1516,1,1.0,1,1274,1.087810792028904,False,4,0,0,1.2108335001394153
+15eac9e60bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Italian,Italy,italy,0,0.0,1,1040,0.9346982080023736,False,4,0,0,1.1617202919442207
+e69a4b4408d611ebbd99ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Sign Of The Anchor,Sign of the Anchor,sign of anchor,1,1.0,1,547,0.9067454158794135,False,4,0,0,1.1807900830172002
+4d8f2e6a0bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Sir Thomas Hervey,"Sir Thomas Felton, 4th Baronet",sir thomas felton 4th baronet,0,0.5,1,1216,0.8180804590228945,False,4,0,0,1.0554873750079423
+534cb7600bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"University of California, Los Angeles","University of California, Los Angeles",university of california los angeles,1,1.0,1,716,0.8260746670421213,False,4,0,0,1.0896560829132795
+56b66a2c0bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,18 October 1691,18 October 1691,18 october 1691,1,1.0,1,930,0.7504863750655204,False,4,0,0,0.9545726249925792
+b411910a0bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Bowdoin College,Dartmouth College,dartmouth college,0,0.5,1,1207,0.8256895418744534,False,4,0,0,0.9662829169537872
+2319739c0bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,1264,before 1264,before 1264,0,0.6666666666666666,1,695,0.8915580420289189,False,4,0,0,1.031270582927391
+d0046f940bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Santiago del Estero,Santiago del Estero,santiago del estero,1,1.0,1,521,0.7958299999590963,False,4,0,0,0.8783752918243408
+4b11717008bd11ebbd8aac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Fear Over The City,"Fear Over the City, 2002",fear over city 2002,0,0.8571428571428571,1,726,1.0143757499754429,False,4,0,0,1.1227003340609372
+d0995a680bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Hong Kong,"Beaulieu-sur-Loire, 8 January 1979",beaulieusurloire 8 january 1979,0,0.0,1,1137,0.9987802908290178,False,4,0,0,1.1322042499668896
+a6d5d65608f711ebbdaaac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,Austria,austria,0,0.0,1,920,0.7964562920387834,False,4,0,0,0.8945716670714319
+e2daf4e80bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Brussels,Brussels,brussels,1,1.0,1,731,0.9743232920300215,False,4,0,0,1.0493216668255627
+a4ad3bca0bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Bangalore,Not specified.,not specified,0,0.0,1,682,0.7204549999441952,False,4,0,0,0.8598148331511766
+4ed06c6e08a211ebbd7aac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,The Hawks And The Sparrows,"The Hawks And The Sparrows, 5 March 1922",hawks and sparrows 5 march 1922,0,0.6666666666666666,1,1519,1.0157910000998527,False,4,0,0,1.2089202080387622
+30feb4ae0bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Film and Television Institute of Tamil Nadu,"Film and Television Institute of Tamil Nadu, Chennai",film and television institute of tamil nadu chennai,0,0.9333333333333333,1,912,0.7932802920695394,False,4,0,0,0.9377262920606881
+90fa07ec087c11ebbd6aac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,yes,No.,no,0,0.0,1,519,0.6885974591132253,False,4,0,0,0.8278271669987589
+dfdff31c0bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,12 June 1848,1 February 1879,1 february 1879,0,0.0,1,1276,0.9313912920188159,False,4,0,0,1.020156707847491
+7abe5a5408cd11ebbd93ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Singing In The Dark,"Singing in the Dark, 1902",singing in dark 1902,0,0.8571428571428571,1,674,0.9399015000090003,False,4,0,0,1.0575122078880668
+a87bbb8e089211ebbd73ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,To Paris With Love,To Paris With Love,to paris with love,1,1.0,1,482,1.1268337077926844,False,4,0,0,1.3285327081102878
+cfa85b2c085611ebbd59ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Monte Carlo Or Bust!,Monte Carlo or Bust!,monte carlo or bust,1,1.0,1,1248,0.8072336248587817,False,4,0,0,0.9476809999905527
+f038a852085511ebbd59ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,The Tarantula,"The Tarantula, 1916",tarantula 1916,0,0.6666666666666666,1,754,0.8745945000555366,False,4,0,0,1.106462666997686
+415e3b580bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Grammy Award,Grammy Award for Best Male Pop Vocal Performance,grammy award for best male pop vocal performance,0,0.4,1,1917,0.9910707080271095,False,4,0,0,1.1896037920378149
+9daaf64208d911ebbd9cac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,A Peasant On A Bicycle,"A Peasant on a Bicycle, 1933",peasant on bicycle 1933,0,0.8571428571428571,1,950,0.8898319159634411,False,4,0,0,1.0049990410916507
+3e087a340bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Muscat,Zanzibar,zanzibar,0,0.0,1,803,0.7014052500016987,False,4,0,0,0.9342909581027925
+860a5f980bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,yellow fever,yellow fever,yellow fever,1,1.0,1,1624,0.9266068330034614,False,4,0,0,1.0660824589431286
+5bd4d98a0bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Reykjavík,Reykjavík,reykjavík,1,1.0,1,1325,0.9435008750297129,False,4,0,0,1.1041243330109864
+626c9fc7088011ebbd6cac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Six Of A Kind,"Six of a Kind, October 3, 1898",six of kind october 3 1898,0,0.6666666666666666,1,1355,0.9848394999280572,False,4,0,0,1.1662346660159528
+77fc0df80bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,"John de Vere, 16th Earl of Oxford","Edward de Vere, 17th Earl of Oxford",edward de vere 17th earl of oxford,0,0.7142857142857143,1,1987,0.8537019579671323,False,4,0,0,0.9759907079860568
+085a12820bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,22 November 1610,22 November 1610,22 november 1610,1,1.0,1,1144,0.8531796659808606,False,4,0,0,0.9544607908464968
+525c7f920bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Academy Award for Best Adapted Screenplay,No award mentioned.,no award mentioned,0,0.2222222222222222,1,732,0.9773676251061261,False,4,0,0,1.0789089580066502
+7f6a735a0bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,overdose,heroin overdose,heroin overdose,0,0.6666666666666666,1,1051,1.222560791997239,False,4,0,0,1.49431512481533
+c4b2a1660bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Thrace,261,261,0,0.0,1,1486,0.8839932500850409,False,4,0,0,0.9822607911191881
+122324e8089111ebbd72ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Parachute Nurse,"Parachute Nurse, Charles Barton, 1902",parachute nurse charles barton 1902,0,0.5714285714285715,1,508,0.9030501670204103,False,4,0,0,0.9607919589616358
+23c80429088411ebbd6dac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,yes,No.,no,0,0.0,1,465,0.8231135830283165,False,4,0,0,0.9209684999659657
+52a91e8c086411ebbd5eac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,"Hugo, The Woman Chaser","Hugo, The Woman Chaser, 1988",hugo woman chaser 1988,0,0.8571428571428571,1,1155,1.1427733330056071,False,4,0,0,1.3041763750370592
+1e599f820baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Nyaung-u Sawrahan,Saw Rahan II,saw rahan ii,0,0.0,1,620,0.8758745829109102,False,4,0,0,0.9560187081806362
+53e04f7e0bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,"John IV, Count of Soissons",Hugh,hugh,0,0.0,1,1372,0.7877059590537101,False,4,0,0,0.8494604169391096
+259e9c10087711ebbd67ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,no,No.,no,1,1.0,1,1513,0.8230251248460263,False,4,0,0,0.9302617087960243
+ab7c8844087011ebbd63ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,yes,France,france,0,0.0,1,793,0.7807262500282377,False,4,0,0,0.869541292078793
+1c113ece0baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Louis X of France,Agnes of Périgord,agnes of périgord,0,0.28571428571428575,1,1460,0.7841026659589261,False,4,0,0,0.9329877078998834
+429238be087b11ebbd68ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Glass Trap,"Glass Trap, 2005",glass trap 2005,0,0.8,1,770,0.8630626660306007,False,4,0,0,0.9634561249986291
+c2fe721a0baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Margaret Tudor,Margaret Tudor,margaret tudor,1,1.0,1,1465,0.773419207893312,False,4,0,0,0.9403819581493735
+a8934f0c0bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Söğüt,c. 1280,c 1280,0,0.0,1,1457,0.8182116248644888,False,4,0,0,0.9335738748777658
+1013849a0bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,starvation,Starvation in AD 33.,starvation in ad 33,0,0.4,1,2077,0.9857216249220073,False,4,0,0,1.2592153751756996
+9562e2ea0bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,"William de Beaumont, 3rd Earl of Warwick","William de Beaumont, 3rd Earl of Warwick",william de beaumont 3rd earl of warwick,1,1.0,1,1904,0.7624496659263968,False,4,0,0,0.8487502499483526
+e95ab10c087711ebbd67ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,The Czar Of Broadway,"The Czar of Broadway, June 30, 1931",czar of broadway june 30 1931,0,0.6666666666666666,1,899,1.0412712080869824,False,4,0,0,1.2004011669196188
+a6fb9ed0095311ebbdaeac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Thendral Veesum,"Thendral Veesum, 1962",thendral veesum 1962,0,0.8,1,725,0.9341962500475347,False,4,0,0,1.0444261250086129
+7176f93c08c411ebbd8eac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Quackser Fortune Has A Cousin In The Bronx,"Quackser Fortune Has a Cousin in the Bronx, 1970",quackser fortune has cousin in bronx 1970,0,0.923076923076923,1,933,0.88739054184407,False,4,0,0,1.0466347499750555
+0518d9a00bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Russia,Russian,russian,0,0.0,1,556,0.8653999171219766,False,4,0,0,0.9416100841481239
+97c2c0c708ec11ebbda7ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Tomás Martínez,"Nicolae Păiș, September 16, 1952",nicolae păiș september 16 1952,0,0.0,1,1417,1.1432484579272568,False,4,0,0,1.3087097499519587
+cc6187a60bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Butterworth,Malaysia,malaysia,0,0.0,1,701,0.8475392500404269,False,4,0,0,0.9274915000423789
+f77d2fe00baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Clotilde of Saxe-Coburg and Gotha,Archduke Joseph Karl of Austria,archduke joseph karl of austria,0,0.20000000000000004,1,854,0.8390327082015574,False,4,0,0,0.9220694170799106
+538e2a10084e11ebbd56ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Slums Of Berlin,"Slums of Berlin, 1974",slums of berlin 1974,0,0.8571428571428571,1,687,1.3802464590407908,False,4,0,0,1.454604750033468
+3ce8faa40bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"College Park, Georgia","College Park, Georgia",college park georgia,1,1.0,1,990,0.954533124808222,False,4,0,0,1.0533620829228312
+56b2c4dc08a111ebbd79ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Make Me An Offer,"Make Me an Offer, 7 June 2017",make me offer 7 june 2017,0,0.6666666666666666,1,861,1.2796945839654654,False,4,0,0,1.3819718330632895
+c285e2f00bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Pennsylvania,Pennsylvania,pennsylvania,1,1.0,1,756,0.8762550000101328,False,4,0,0,0.9628321249037981
+ef25b93d089b11ebbd78ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Rose Of The Yukon,"Rose of the Yukon, December 6, 1905",rose of yukon december 6 1905,0,0.6666666666666666,1,791,0.9059444169979542,False,4,0,0,0.9856592500582337
+55fc5bc80bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,London,Not specified.,not specified,0,0.0,1,812,0.7394129589665681,False,4,0,0,0.8368466671090573
+f3b47f7908a611ebbd7fac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Balzekas Museum Of Lithuanian Culture,"Balzekas Museum of Lithuanian Culture, 1966",balzekas museum of lithuanian culture 1966,0,0.9090909090909091,1,2059,1.0353077910840511,False,4,0,0,1.2042672079987824
+18d4a1f8085611ebbd59ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,no,No.,no,1,1.0,1,715,0.8721052089240402,False,4,0,0,0.959290208062157
+b045a6bd085711ebbd5aac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,No.,no,0,0.0,1,1276,0.8409600420854986,False,4,0,0,0.949694582959637
+c5ad7c7e0bda11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Australian,Australian,australian,1,1.0,1,646,0.7131429589353502,False,4,0,0,0.7964284168556333
+1806efe409b911ebbdb0ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,yes,Yes.,yes,1,1.0,1,612,0.9040300839114934,False,4,0,0,0.9951395408716053
+602729aa0bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"Bakersfield, California","Bakersfield, California",bakersfield california,1,1.0,1,581,0.8946404170710593,False,4,0,0,0.9710839579347521
+ac354ea00baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Louise of Mecklenburg-Güstrow,Sophie Magdalene of Brandenburg-Kulmbach,sophie magdalene of brandenburgkulmbach,0,0.28571428571428575,1,706,0.9496201251167804,False,4,0,0,1.0355443330481648
+9103880b085211ebbd58ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Erling Jensen,"Aniela Pawlikowska, 1980",aniela pawlikowska 1980,0,0.0,1,549,0.9531742080580443,False,4,0,0,1.0360558340325952
+d9c989f20bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Scottish,Scotland,scotland,0,0.0,1,816,0.7259345839265734,False,4,0,0,0.8221088340505958
+3b9497120bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Pakistan,Pakistan,pakistan,1,1.0,1,991,0.7445440001320094,False,4,0,0,0.8593564580660313
+5cc3fdaf08c711ebbd91ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Three Lederhosen In St. Tropez,"Three Lederhosen in St. Tropez, 1980",three lederhosen in st tropez 1980,0,0.9090909090909091,1,574,0.7444370409939438,False,4,0,0,0.814928499981761
+1e9ace3508f911ebbdaaac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,De As,"De AS, December 1972",de as december 1972,0,0.6666666666666666,1,600,0.8796275418717414,False,4,0,0,0.9805514588952065
+5cb7d5260bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,"Albuquerque, New Mexico","Albuquerque, New Mexico",albuquerque new mexico,1,1.0,1,904,0.8290914159733802,False,4,0,0,0.9853397088591009
+d37730bc08aa11ebbd80ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Phoebe Chapple,Phoebe Chapple,phoebe chapple,1,1.0,1,614,0.8711908750701696,False,4,0,0,0.9734247920569032
+140fbeda08c611ebbd90ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Two For Tonight,"Light Over Russia, 1985",light over russia 1985,0,0.0,1,543,0.7619775000493973,False,4,0,0,0.9402919169515371
+ce1c42b20baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Kjell Kaspersen,Lasse Berghagen,lasse berghagen,0,0.0,1,958,0.9180225420277566,False,4,0,0,1.077033291105181
+6399a1260bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Harvard,Not specified.,not specified,0,0.0,1,953,1.0008014999330044,False,4,0,0,1.1398527091369033
+07723b420bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Vienna,Vienna,vienna,1,1.0,1,1306,0.8408840841148049,False,4,0,0,0.9855288751423359
+a4f646340bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Swiss,Swiss,swiss,1,1.0,1,978,0.7098583329934627,False,4,0,0,0.9130185001995414
+85ccc6360bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,New York,New York City,new york city,0,0.8,1,1076,0.9169347500428557,False,4,0,0,1.0733162921387702
+ed236e980bae11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,"William Bruce, 8th Earl of Kincardine","Charles Bruce, 5th Earl of Elgin",charles bruce 5th earl of elgin,0,0.5,1,919,0.8743036249652505,False,4,0,0,1.0275654580909759
+903eac2e0bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,London,"Tooting, London, England",tooting london england,0,0.5,1,653,0.7721567500848323,False,4,0,0,0.8994867911096662
+f414cc960bdc11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Forest Lawn Memorial Park,Glendale's Forest Lawn Memorial Park Cemetery,glendales forest lawn memorial park cemetery,0,0.8,1,932,1.0905036248732358,False,4,0,0,1.1832116248551756
+b70c94f60bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,1 October 1895,1 October 1895,1 october 1895,1,1.0,1,918,0.8545894999988377,False,4,0,0,0.9567814997863024
+9c78f60708d511ebbd98ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Mignon Mclaughlin,Mignon McLaughlin,mignon mclaughlin,1,1.0,1,564,0.8779470841400325,False,4,0,0,0.9631651658564806
+6184a78608b011ebbd84ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,The Woman In Doctor'S Garb,"The Woman in Doctor's Garb, 1920",woman in doctors garb 1920,0,0.888888888888889,1,1388,1.2069602080155164,False,4,0,0,1.3031218750402331
+e88629000bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,6 September 1868,6 September 1868,6 september 1868,1,1.0,1,1301,0.9210487080272287,False,4,0,0,1.0474069169722497
+d3cbda480bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Pulinkunnoo,Pulinkunnoo,pulinkunnoo,1,1.0,1,920,1.14361520903185,False,4,0,0,1.2303600828163326
+e0805d20086811ebbd5eac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,A Hill In Korea,"A Hill in Korea, 1992",hill in korea 1992,0,0.8571428571428571,1,1450,0.8809004169888794,False,4,0,0,1.0720160421915352
+3209ff5e0baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,William IV of the United Kingdom,William IV,william iv,0,0.5714285714285715,1,687,0.8350226250477135,False,4,0,0,1.0211838751565665
+2f6b0a3a0bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Raymond of Poitiers,Bohemond III of Antioch,bohemond iii of antioch,0,0.28571428571428575,1,2231,2.0160477499011904,False,4,0,0,2.1946979160420597
+161e9e380bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Hollywood,"July 11, 1937",july 11 1937,0,0.0,1,1129,1.0724419578909874,False,4,0,0,1.2160915830172598
+f3988f4e0bd911eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,French,France,france,0,0.0,1,584,0.8211958750616759,False,4,0,0,0.9147341668140143
+0cc593140bde11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,KV35,Tomb of Amenhotep II,tomb of amenhotep ii,0,0.0,1,1159,0.9411886248271912,False,4,0,0,1.0270905829966068
+6a0a17b80baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Maria Louisa Kissam,Maria Louisa Kissam,maria louisa kissam,1,1.0,1,768,0.8831688750069588,False,4,0,0,0.9660600000061095
+a05fbe7e08c311ebbd8dac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Arizona Nights,"Hello Caesar!, 1888",hello caesar 1888,0,0.0,1,401,0.9671715840231627,False,4,0,0,1.0352399579714984
+bd8ac38e0bdb11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Víctor Bó,Víctor Bó,víctor bó,1,1.0,1,457,0.8093393340241164,False,4,0,0,0.887964041903615
+aab9387408d111ebbd95ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Secret Svensson,"Secret Svensson, 1966",secret svensson 1966,0,0.8,1,703,0.8215627500321716,False,4,0,0,0.9287598750088364
+8bc6a73a0bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,"Garsenda, Heiress of Bigorre",Ermesinda of Bigorre,ermesinda of bigorre,0,0.5714285714285715,1,966,0.8657422079704702,False,4,0,0,1.0529462499544024
+ddb04f2608c011ebbd8aac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,Gioventù Alla Sbarra,"Up in the World, 1910",up in world 1910,0,0.0,1,407,0.8116091669071466,False,4,0,0,0.8988649169914424
+4f4019fa0baf11ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,Frederika Louisa of Hesse-Darmstadt,Marie Anna of Hesse-Homburg,marie anna of hessehomburg,0,0.25,1,752,1.5587565831374377,False,4,0,0,1.6800835831090808
+4f35e79e08cd11ebbd93ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,comparison,Vasantha Raagam,"Vasantha Raagam, 1986",vasantha raagam 1986,0,0.8,1,664,0.872633249964565,False,4,0,0,0.9507572499569505
+b7f5f7200bdd11eba7f7acde48001122,Cnotrav_t4_k3,2wikimultihopqa,compositional,Austrian,Austria,austria,0,0.0,1,429,0.8310774159617722,False,4,0,0,0.9132511250209063
+f473ccb8084a11ebbd56ac1f6bf848b6,Cnotrav_t4_k3,2wikimultihopqa,bridge_comparison,"Love, Live And Laugh","Told in the Hills, 1961",told in hills 1961,0,0.0,1,765,1.4257890000008047,False,4,0,0,1.4903992500621825
+6a59f5a20bb011ebab90acde48001122,Cnotrav_t4_k3,2wikimultihopqa,inference,"Hussein bin Ali, Sharif of Mecca",Abdullah I,abdullah i,0,0.0,1,1280,0.9225445408374071,False,4,0,0,1.1225214588921517

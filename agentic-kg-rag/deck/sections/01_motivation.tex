@@ -1,0 +1,95 @@
+\section{Motivation}
+
+% ---------------------------------------------------------------- 2
+\begin{frame}{Single-shot retrieval misses the fact the question never names}
+  \begin{center}
+  \begin{tikzpicture}[every node/.append style={execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000}},
+      q/.style={draw=Accent, rounded corners, fill=Accent!6, align=center, font=\small, text width=33mm, minimum height=11mm},
+      f/.style={draw=Muted, rounded corners, align=center, font=\small, text width=46mm, minimum height=11mm},
+      arr/.style={-{Stealth[length=2mm]}, thick}]
+    \node[q] (q) {What is the place of birth of the composer of film \emph{Men With Brooms}?};
+    \node[f, right=12mm of q, yshift=7mm] (f1) {Men with Brooms's composer is \textbf{Paul Gross}.};
+    \node[f, right=12mm of q, yshift=-9mm, draw=Highlight] (f2) {\textbf{Paul Gross}'s place of birth is \textbf{Calgary}.};
+    \draw[arr, Accent] (q.east) -- node[above, font=\scriptsize, sloped] {hop 1} (f1.west);
+    \draw[arr, Highlight] (f1.south) -- node[right, font=\scriptsize] {hop 2} (f2.north);
+    \node[font=\scriptsize, Muted, right=2mm of f1, text width=27mm, align=left] {resembles the question};
+    \node[font=\scriptsize, Highlight, right=2mm of f2, text width=27mm, align=left] {about an entity the question never names};
+  \end{tikzpicture}
+  \end{center}
+  \vskip2mm
+  \begin{itemize}
+    \item Multi-hop questions need two or more facts combined
+    \item The second fact concerns the \alert{bridge entity} (here, Paul Gross)
+    \item A search with the question as query tends to miss it
+  \end{itemize}
+  \note{[Shreya] This is a compositional question from 2WikiMultiHopQA. The first fact looks like the question. The second fact is about Paul Gross, whom the question never names, so a single search tends to miss it. Two fixes exist: retrieve again, or walk a knowledge graph. Both cost something.}
+\end{frame}
+
+% ---------------------------------------------------------------- 3
+\begin{frame}{When does a knowledge graph help multi-hop QA?}
+  Three systems differ only in how they gather evidence before \alert{one call} to the same frozen model.
+  \vskip3mm
+  \begin{description}[RQ4]
+    \item[RQ1] Does a graph step beat iteration alone, at equal budget?
+    \item[RQ2] Why does an encoder-scored walk fail beyond hop one? Can it be repaired?
+    \item[RQ3] What does each system cost per question, and per graph?
+    \item[RQ4] Can a model-free rule decide when to stop?
+  \end{description}
+  \vskip2mm
+  {\small\color{Muted} Evaluated on 2WikiMultiHopQA and HotpotQA, on accuracy and cost.}
+  \note{[Shreya] The research questions as stated in Chapter 4. RQ1 depends on the graph setting and question type. RQ2 became the main contribution. RQ3 covers tokens, time, graph building and updating. RQ4 is about a stopping rule without a model call.}
+\end{frame}
+
+% ---------------------------------------------------------------- 4
+\begin{frame}{Building blocks: retrieval, graphs, four question types}
+  \begin{columns}[T]
+    \begin{column}{0.42\textwidth}
+      \begin{itemize}
+        \item \textbf{RAG}: a retriever picks passages, a frozen LLM answers
+        \item \textbf{Dense retrieval}: highest cosine $\cos(\mathbf{e}(q),\mathbf{e}(p))$
+        \item \textbf{Knowledge graph}: triples $(s,r,o)$ as labelled edges
+        \item \textbf{Walk}: move from the frontier $\mathcal{F}$ along one edge
+      \end{itemize}
+      \vskip1mm{\scriptsize\color{Muted}$\mathbf{e}(\cdot)$ sentence encoder, $q$ question, $p$ passage}
+    \end{column}
+    \begin{column}{0.56\textwidth}
+      \small
+      \begin{tabular}{@{}l>{\raggedright\arraybackslash}p{0.62\linewidth}@{}}
+        \toprule
+        Type & Example (2WikiMultiHopQA) \\
+        \midrule
+        Compositional & Where was the director of film X born? \\
+        Inference & A grandparent, from two parent facts \\
+        Comparison & Which film came out first, X or Y? \\
+        Bridge-comp. & Do the directors of X and Y share a nationality? \\
+        \bottomrule
+      \end{tabular}
+      \vskip1mm
+      {\scriptsize\color{Muted}Distractor setting: ten given passages per question.}
+    \end{column}
+  \end{columns}
+  \note{[Shreya] Background only where needed. Retrieval embeds passages and question and keeps the closest. A knowledge graph stores facts as edges, and a walk moves from the current entity along one edge. 2WikiMultiHopQA labels four question types; each question comes with ten passages.}
+\end{frame}
+
+% ---------------------------------------------------------------- 5
+\begin{frame}{Related work: path conditioning exists in trained retrievers}
+  \footnotesize
+  \begin{tabular}{@{}llll@{}}
+    \toprule
+    Method & Later step conditioned on & Trained & Note \\
+    \midrule
+    IRCoT \acite{trivedi2023ircot} & generated reasoning & no & a model call per step \\
+    ToG \acite{sun2024tog} & LLM-pruned beam & no & calls grow with beam, depth \\
+    MDR \acite{xiong2021mdr} & question + last passage & yes & dense retriever \\
+    SR \acite{zhang2022subgraph} & question + relations & yes & learned stop \\
+    \alert{This thesis} & question + verbalised path & no & fixed threshold, one call \\
+    \bottomrule
+  \end{tabular}
+  \vskip1mm{\scriptsize\color{Muted}SR: subgraph retriever; MDR: multi-hop dense retrieval.}
+  \vskip2mm
+  \begin{itemize}
+    \item Gap: why a training-free walker fails at its later steps
+    \item Gap: separating what the graph adds from what it contains
+  \end{itemize}
+  \note{[Shreya] The subgraph retriever of Zhang et al. uses the same mechanism, conditioning each step on the path and stopping at a threshold, but trained, on relation names, with a learned threshold. What the thesis adds is narrower: the measured threshold failure of a training-free walker, the training-free repair, and an evaluation that separates the repair from the graph's contents. No work reporting that threshold interaction was found, which is a statement about the search, not proof.}
+\end{frame}

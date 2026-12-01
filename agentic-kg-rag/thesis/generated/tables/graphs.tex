@@ -1,0 +1,16 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption[Knowledge graphs]{Knowledge graphs. Seed coverage is measured at the evaluation sample's seed entities (2WikiMultiHopQA: gold \texttt{entity\_ids}; HotpotQA: supporting-passage titles, a proxy). ``Choice'' counts present seeds with more than one outgoing edge. Mean out-degree is over nodes with at least one outgoing edge.}
+\label{tab:graphs}
+\begin{tabular}{lp{3.2cm}rrrrr}
+\toprule
+Dataset & Source of triples & Nodes & Edges & Out-deg. & Seeds present & Choice \\
+\midrule
+2Wiki & Validation + training splits & 165,826 & 171,536 & 1.11 & 2,069 / 2,349 (88\%) & 641 \\
+ & Validation split only & 16,549 & 14,100 & 1.07 & 1,440 / 2,349 (61\%) & 158 \\
+ & Training split only & 159,654 & 164,298 & 1.10 & 1,640 / 2,349 (70\%) & 476 \\
+HotpotQA & LLM extraction from the sample's passages & 83,101 & 114,576 & -- & 1,817 / 1,975 (92\%) & 1,735 \\
+\bottomrule
+\end{tabular}
+\end{table}

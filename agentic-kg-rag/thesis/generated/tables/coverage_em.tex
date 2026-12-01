@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption[Exact match split by how much of the question's gold chain the training-split graph contains]{Exact match split by how much of the question's gold chain the training-split graph contains. The split is observational: chain presence is not assigned at random and is strongly associated with question type.}
+\label{tab:coverage-em}
+\begin{tabular}{llrrrrrc}
+\toprule
+Set & Gold chain in graph & $n$ & A & B & C & PC-C & PC-C $-$ B \\
+\midrule
+Evaluation & Full chain present & 177 & 0.192 & 0.350 & 0.220 & 0.576 & $+$0.226 [0.130, 0.322] \\
+ & Partly present & 261 & 0.180 & 0.280 & 0.169 & 0.176 & $-$0.103 [$-$0.165, $-$0.042] \\
+ & No gold triple present & 562 & 0.276 & 0.238 & 0.390 & 0.375 & $+$0.137 [0.093, 0.181] \\
+\midrule
+Held-out & Full chain present & 194 & 0.175 & 0.314 & 0.242 & 0.567 & $+$0.253 [0.175, 0.330] \\
+ & Partly present & 255 & 0.216 & 0.314 & 0.200 & 0.196 & $-$0.118 [$-$0.188, $-$0.051] \\
+ & No gold triple present & 551 & 0.292 & 0.272 & 0.377 & 0.374 & $+$0.102 [0.058, 0.145] \\
+\bottomrule
+\end{tabular}
+\end{table}

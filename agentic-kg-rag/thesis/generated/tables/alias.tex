@@ -1,0 +1,39 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption[Alias-aware exact match on 2WikiMultiHopQA]{Alias-aware exact match on 2WikiMultiHopQA. Evaluation sample, unmasked graph. A prediction is also counted correct if it matches an alias or demonym of the gold answer's Wikidata entity; answers that are dates, numbers or yes/no have no aliases.}
+\label{tab:alias}
+\begin{tabular}{lrrrrrr}
+\toprule
+Run & EM & Alias EM & Compositional & Inference & Comparison & Bridge-comp. \\
+\midrule
+System A & 0.236 & 0.259 & 0.238 & 0.224 & 0.307 & 0.269 \\
+System B & 0.269 & 0.319 & 0.425 & 0.252 & 0.280 & 0.174 \\
+System C & 0.349 & 0.389 & 0.347 & 0.421 & 0.427 & 0.420 \\
+C, question-named gold IDs & 0.351 & 0.390 & 0.352 & 0.421 & 0.400 & 0.443 \\
+C, learned linker & 0.332 & 0.370 & 0.321 & 0.346 & 0.382 & 0.470 \\
+ablation A\_k1 & 0.200 & 0.218 & 0.105 & 0.084 & 0.280 & 0.452 \\
+ablation A\_k2 & 0.222 & 0.243 & 0.171 & 0.234 & 0.311 & 0.324 \\
+ablation A\_k3 & 0.245 & 0.268 & 0.238 & 0.224 & 0.324 & 0.292 \\
+ablation A\_k5 & 0.252 & 0.283 & 0.327 & 0.206 & 0.302 & 0.210 \\
+ablation B\_t1\_k3 & 0.243 & 0.267 & 0.236 & 0.224 & 0.329 & 0.288 \\
+ablation B\_t2\_k1 & 0.264 & 0.301 & 0.314 & 0.252 & 0.280 & 0.320 \\
+ablation B\_t2\_k2 & 0.289 & 0.332 & 0.388 & 0.280 & 0.316 & 0.260 \\
+ablation B\_t2\_k3 & 0.276 & 0.325 & 0.425 & 0.262 & 0.298 & 0.178 \\
+ablation B\_t2\_k5 & 0.300 & 0.352 & 0.492 & 0.252 & 0.316 & 0.151 \\
+ablation B\_t3\_k3 & 0.285 & 0.338 & 0.468 & 0.280 & 0.298 & 0.142 \\
+ablation B\_t4\_k3 & 0.303 & 0.357 & 0.499 & 0.252 & 0.324 & 0.151 \\
+ablation C\_t1\_k3 & 0.269 & 0.301 & 0.156 & 0.093 & 0.520 & 0.475 \\
+ablation C\_t2\_k1 & 0.351 & 0.387 & 0.336 & 0.421 & 0.396 & 0.466 \\
+ablation C\_t2\_k2 & 0.352 & 0.391 & 0.339 & 0.439 & 0.422 & 0.443 \\
+ablation C\_t2\_k3 & 0.355 & 0.394 & 0.350 & 0.439 & 0.404 & 0.452 \\
+ablation C\_t2\_k5 & 0.357 & 0.396 & 0.361 & 0.439 & 0.404 & 0.438 \\
+ablation C\_t3\_k3 & 0.383 & 0.438 & 0.588 & 0.449 & 0.293 & 0.274 \\
+ablation C\_t4\_k3 & 0.404 & 0.465 & 0.648 & 0.523 & 0.342 & 0.187 \\
+ablation Cnotrav\_t1\_k3 & 0.241 & 0.264 & 0.234 & 0.224 & 0.311 & 0.297 \\
+ablation Cnotrav\_t2\_k3 & 0.271 & 0.321 & 0.425 & 0.262 & 0.289 & 0.169 \\
+ablation Cnotrav\_t3\_k3 & 0.286 & 0.339 & 0.470 & 0.280 & 0.307 & 0.132 \\
+ablation Cnotrav\_t4\_k3 & 0.298 & 0.351 & 0.488 & 0.262 & 0.329 & 0.137 \\
+\bottomrule
+\end{tabular}
+\end{table}

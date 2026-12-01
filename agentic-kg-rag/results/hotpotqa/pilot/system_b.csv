@@ -1,0 +1,51 @@
+qid,system,benchmark,question_type,gold_answer,predicted_answer,predicted_answer_normalized,em,f1,llm_calls,total_tokens,latency_seconds,truncated,hops_used,graph_hops,dead_ends,wall_seconds
+5ae143ed55429920d5234360,B,hotpotqa,bridge,1755,"Moscow State University, 1755",moscow state university 1755,0,0.4,1,532,3.347162042045966,False,2,0,0,3.5865140000823885
+5abc19705542993a06baf86e,B,hotpotqa,bridge,Dutch,"Halina Reijn, Dutch",halina reijn dutch,0,0.5,1,651,0.8649875000119209,False,2,0,0,1.0281920421402901
+5ac3e0f7554299194317388b,B,hotpotqa,bridge,Kevin Spacey,None,none,0,0.0,1,706,0.9893046668730676,False,2,0,0,1.0967736670281738
+5ae518655542993aec5ec139,B,hotpotqa,bridge,40 members,40 members,40 members,1,1.0,1,656,0.7675475000869483,False,2,0,0,0.8438561249058694
+5ab985eb554299131ca42360,B,hotpotqa,comparison,Greyia,Calibanus,calibanus,0,0.0,1,865,1.1509043329861015,False,2,0,0,1.2223402918316424
+5a8753d95542994846c1cd63,B,hotpotqa,comparison,yes,No.,no,0,0.0,1,572,0.9681776249781251,False,2,0,0,1.0247612081002444
+5ab97d0a5542996be202051e,B,hotpotqa,bridge,John André,John André,john andré,1,1.0,1,845,0.8851692918688059,False,2,0,0,0.9915971669834107
+5adef1b35542993a75d263af,B,hotpotqa,bridge,Salma Hayek Pinault,Penélope Cruz and Salma Hayek,penélope cruz and salma hayek,0,0.5,1,595,0.8387665410991758,False,2,0,0,0.8983909580856562
+5a73b55855429978a71e9086,B,hotpotqa,bridge,Gatwick Airport,Gatwick Airport,gatwick airport,1,1.0,1,951,0.9535183750558645,False,2,0,0,1.0391623750329018
+5ae80919554299540e5a56f6,B,hotpotqa,bridge,The Changing Scottish Landscape,"""The Changing Scottish Landscape""",changing scottish landscape,1,1.0,1,525,1.2034330000169575,False,2,0,0,1.2653271248564124
+5ae361605542994393b9e69b,B,hotpotqa,bridge,"""Home of the Submarine Force""",Naval Submarine Base New London,naval submarine base new london,0,0.22222222222222224,1,743,2.6030785830225796,False,2,0,0,2.6835499580483884
+5ac3a76e554299741d48a2be,B,hotpotqa,bridge,U2,U2,u2,1,1.0,1,684,1.2488355829846114,False,2,0,0,1.324158500181511
+5a7557d75542992d0ec05f68,B,hotpotqa,bridge,Laurie Metcalf,Laurie Metcalf,laurie metcalf,1,1.0,1,915,1.403569292044267,False,2,0,0,1.483236416010186
+5a8d12ca5542994ba4e3dbe2,B,hotpotqa,bridge,"Nairobi, Kenya",Nairobi,nairobi,0,0.6666666666666666,1,871,0.8854569590184838,False,2,0,0,1.0619439580477774
+5ab7f6d35542993667794070,B,hotpotqa,bridge,Cyclic Defrost,Cyclic Defrost,cyclic defrost,1,1.0,1,905,1.3260006660129875,False,2,0,0,1.5368061249610037
+5ac3d9135542995c82c4ac4c,B,hotpotqa,bridge,729 at the 2010 census,729,729,0,0.4,1,1318,0.8232600828632712,False,2,0,0,0.889652457786724
+5ae129115542990adbacf722,B,hotpotqa,bridge,Francis McPeake,Francis McPeake,francis mcpeake,1,1.0,1,772,0.8731996670830995,False,2,0,0,0.9564198339357972
+5a86769c5542994775f60776,B,hotpotqa,bridge,Slaughterhouse-Five,Slaughterhouse-Five,slaughterhousefive,1,1.0,1,714,0.941711749881506,False,2,0,0,1.0180380831006914
+5ab31864554299233954ff06,B,hotpotqa,bridge,strings,Sarod,sarod,0,0.0,1,1011,1.467986708972603,False,2,0,0,1.666836207965389
+5a7b1023554299042af8f6c2,B,hotpotqa,comparison,Ride a Wild Pony,"The Many Adventures of Winnie the Pooh, March 11, 1977",many adventures of winnie pooh march 11 1977,0,0.0,1,899,1.0925187920220196,False,2,0,0,1.1603099580388516
+5ac19f405542991316484b5b,B,hotpotqa,comparison,dogs,dog breeds,dog breeds,0,0.0,1,708,0.8987760830204934,False,2,0,0,0.9510064581409097
+5ae382ee5542992e3233c430,B,hotpotqa,bridge,Modern thinkers associated with classical realism are Carl von Clausewitz,Classical Realism,classical realism,0,0.33333333333333337,1,1129,0.8620460829697549,False,2,0,0,0.9387505000922829
+5adcdf455542994ed6169c11,B,hotpotqa,bridge,Royal Air Force,Royal Air Force,royal air force,1,1.0,1,630,0.8684607499744743,False,2,0,0,1.0493236251641065
+5ac35a7e554299741d48a257,B,hotpotqa,bridge,Norwegian language,Norwegian,norwegian,0,0.6666666666666666,1,1379,2.583995833992958,False,2,0,0,2.668976374901831
+5ab2659e554299340b5254b2,B,hotpotqa,bridge,the Parthian Empire,Parthian Empire,parthian empire,1,1.0,1,645,0.9315365829970688,False,2,0,0,1.0014817919582129
+5adcbb815542994ed6169bde,B,hotpotqa,bridge,Stone Brewing,Stone Brewing,stone brewing,1,1.0,1,563,0.8329645418561995,False,2,0,0,0.9066024171188474
+5a74f8bd5542993748c8976a,B,hotpotqa,bridge,Tim Cluess,Tim Cluess,tim cluess,1,1.0,1,780,0.8728143328335136,False,2,0,0,0.9361642908770591
+5ade25ed5542997c77aded70,B,hotpotqa,bridge,the Cold War (1947–91),Cold War,cold war,0,0.8,1,895,0.7081615410279483,False,2,0,0,0.7774862500373274
+5a78ae8b5542990784727730,B,hotpotqa,bridge,about 115 miles (185 km),115 miles,115 miles,0,0.5714285714285715,1,732,0.8631183749530464,False,2,0,0,0.941776332911104
+5ae12a4b55429920d52342df,B,hotpotqa,bridge,Puli Alam,Puli Alam,puli alam,1,1.0,1,802,1.1161889580544084,False,2,0,0,1.176631750073284
+5ae22eae554299495565da30,B,hotpotqa,bridge,310,310,310,1,1.0,1,638,0.7747614590916783,False,2,0,0,0.8324302909895778
+5ab6aa4c55429953192ad359,B,hotpotqa,bridge,"""Kitty Hawk""",Kitty Hawk,kitty hawk,1,1.0,1,834,1.049394791945815,False,2,0,0,1.2492678340058774
+5adf3e835542993a75d26442,B,hotpotqa,bridge,Marvel,"Nick Fury, Agent of S.H.I.E.L.D.",nick fury agent of shield,0,0.0,1,718,0.9038324998691678,False,2,0,0,1.0394505001604557
+5a8ee3a755429917b4a5be02,B,hotpotqa,bridge,"Harry Lillis ""Bing"" Crosby Jr.",Bing Crosby,bing crosby,0,0.5714285714285715,1,458,1.8359126248396933,False,2,0,0,1.8964105839841068
+5ac0dcf25542996f0d89cc2c,B,hotpotqa,bridge,Jane Mayer,Jane Mayer,jane mayer,1,1.0,1,778,0.7994579998776317,False,2,0,0,0.8529735000338405
+5a7e618155429949594199b0,B,hotpotqa,bridge,Albany,Albany County,albany county,0,0.6666666666666666,1,1103,1.094453499885276,False,2,0,0,1.1659734998829663
+5ab916e155429919ba4e23a4,B,hotpotqa,bridge,Chiwetel Ejiofor,Chiwetel Ejiofor,chiwetel ejiofor,1,1.0,1,612,0.8319764579646289,False,2,0,0,0.9146881659980863
+5a713b325542994082a3e6b5,B,hotpotqa,bridge,Agra,Agra,agra,1,1.0,1,694,0.8702970421873033,False,2,0,0,0.9364696668926626
+5a87c13f5542996e4f30890c,B,hotpotqa,bridge,Rome,Turin,turin,0,0.0,1,702,0.793836000142619,False,2,0,0,0.876874125096947
+5a8843cd5542994846c1ce75,B,hotpotqa,bridge,Buffalo,Mwabvi river,mwabvi river,0,0.0,1,681,0.7872835828457028,False,2,0,0,0.8629966250155121
+5ab90d8955429916710eb0f1,B,hotpotqa,bridge,Smoothie King Center,Smoothie King Center,smoothie king center,1,1.0,1,692,0.9565975838340819,False,2,0,0,1.0254456249531358
+5ae788fa55429952e35ea964,B,hotpotqa,bridge,extensive use of segues,Jam band sound,jam band sound,0,0.0,1,440,0.9312779169995338,False,2,0,0,1.001459291903302
+5ae1925a554299492dc91b48,B,hotpotqa,bridge,Charlotte Carnegie,James Kenneth Stephen,james kenneth stephen,0,0.0,1,502,1.9921399999875575,False,2,0,0,2.047869333997369
+5ae1443855429920d5234362,B,hotpotqa,bridge,World War II,World War II,world war ii,1,1.0,1,971,1.0054965419694781,False,2,0,0,1.1716977921314538
+5ac54c435542993e66e822d1,B,hotpotqa,bridge,Oklahoma State University,Oklahoma State,oklahoma state,0,0.8,1,1146,2.4179548751562834,False,2,0,0,2.514057874912396
+5a7a77425542995eb53be83e,B,hotpotqa,comparison,Brady Seals,Brady Seals,brady seals,1,1.0,1,699,0.758240332826972,False,2,0,0,0.8270328338257968
+5a7153d05542994082a3e7dc,B,hotpotqa,comparison,Nusretiye Mosque,Nusretiye Mosque,nusretiye mosque,1,1.0,1,669,0.8156519578769803,False,2,0,0,0.8890134580433369
+5ae361805542992e3233c3c9,B,hotpotqa,bridge,Georgetown University,Georgetown University,georgetown university,1,1.0,1,910,0.7717602918855846,False,2,0,0,0.8464767499826849
+5a72688c5542997f827839b2,B,hotpotqa,comparison,Turkey,Turkey,turkey,1,1.0,1,557,1.0669672498479486,False,2,0,0,1.122891457984224
+5a7ce0ce554299452d57ba92,B,hotpotqa,bridge,William McKinley,William McKinley,william mckinley,1,1.0,1,908,2.046786124818027,False,2,0,0,2.1127132079564035

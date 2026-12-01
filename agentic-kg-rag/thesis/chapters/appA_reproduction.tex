@@ -1,0 +1,41 @@
+\label{app:repro}
+This appendix lists how every result in this thesis can be reproduced. The code, the per-question results and the scripts that produce every table, figure and number are kept in the project repository. This document was built from commit \texttt{\BuildCommit}.
+
+\section{Environment}
+All experiments were run with Python 3.13.7 and the package versions pinned in the repository's \url{requirements.txt}. The spaCy model is installed separately with \texttt{python3 -m spacy download en\_core\_web\_sm} (version 3.8.0). Generation calls the OpenAI API, and the key is read from a \texttt{.env} file in the repository root. The language model reported by the API for every logged question was \texttt{gpt-4o-mini-2024-07-18}.
+
+\section{Data}
+The 2WikiMultiHopQA files are downloaded by \url{data/load_2wiki.py} into \url{data/raw/}, which is not version-controlled. The training split is needed only to build the knowledge graph. HotpotQA is loaded by \url{data/load_hotpotqa.py} from a mirror on the Hugging Face Hub, pinned to a fixed revision and checked against the file's SHA-256 hash.
+
+\section{Seeds}
+Both evaluation samples are drawn with \texttt{random.Random(42).sample} over the validation split. The held-out questions are drawn with seed 7 after removing the evaluation sample. Bootstrap resampling uses \texttt{numpy.random.default\_rng(42)}, and the 50 graph edges checked by hand were drawn with seed 42.
+
+\section{Commands}
+Each experiment writes one file of per-question results, checkpointed so that an interrupted run resumes where it stopped. Every run of more than 50 questions has a 50-question pilot mode that prints a cost estimate.
+\begin{center}
+\scriptsize
+\begin{tabular}{p{0.47\linewidth}p{0.43\linewidth}}
+\toprule
+Command & Produces \\
+\midrule
+\texttt{python3 -m eval.harness} & Main 2WikiMultiHopQA comparison (A, B, C) \\
+\texttt{python3 -m eval.ablations full} & The 22 budget, depth and traversal ablations \\
+\texttt{python3 -m data.kg\_hotpotqa full} & HotpotQA extraction (cached per passage) \\
+\texttt{python3 -m eval.linking} & Linker accuracy and the linker runs of System C \\
+\texttt{python3 -m eval.run\_hotpotqa full} & Main HotpotQA comparison \\
+\texttt{python3 -m eval.update\_cost} & Update against rebuild \\
+\texttt{python3 -m eval.adaptive full} & Adaptive stopping \\
+\texttt{python3 -m eval.improvements full} & Path conditioning, source passages and diagnostics \\
+\texttt{python3 -m eval.robustness full} & Masked graph, held-out set, repeat run \\
+\texttt{python3 -m eval.robustness theta-full} & Threshold sweep \\
+\texttt{python3 -m eval.robustness bvariant-full} & System B reformulation variant \\
+\texttt{python3 -m eval.robustness latency} & Sequential latency run \\
+\texttt{python3 -m eval.robustness train-graph-full} & Training-split graph (branch \texttt{train-graph-only}) \\
+\texttt{python3 -m scripts.regenerate\_all} & Result tables of the repository \\
+\texttt{make -C thesis} & Every number, table and figure of this thesis, then the PDF \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{From Results to Thesis}
+No number in this thesis is typed by hand. The script \url{scripts/thesis_data.py} reads every result file and writes one dictionary of values. \url{scripts/make_macros.py} turns it into LaTeX macros, through which every number in the text is inserted. \url{scripts/make_tables.py}, \url{scripts/make_figures.py}, \url{scripts/make_examples.py} and \url{scripts/make_prompts.py} build the tables, the figures, the traversal traces and the prompt listings from the same data. The offline second-hop and threshold analyses are reproduced by \url{review/repro/hop2_and_threshold.py}. A manifest of the hash and producing commit of every result file is kept in \url{review/results_manifest.csv}, and every later run writes a manifest with its exact commit next to its results.

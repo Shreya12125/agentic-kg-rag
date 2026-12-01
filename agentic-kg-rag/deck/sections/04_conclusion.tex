@@ -1,0 +1,275 @@
+\section{Conclusion}
+
+% ---------------------------------------------------------------- 19
+\begin{frame}{What is established, what is only consistent, what is open}
+  \small
+  \begin{columns}[T]
+    \begin{column}{0.32\textwidth}
+      \takeaway{Established}
+      \begin{itemize}
+        \item Path conditioning repairs hop two, held-out included
+        \item The lead over B shrinks without the evaluation chains
+        \item Model-free stopping ran to its cap: \Rp[0]{misc.adapt.2w.Cadapt.at_cap} (2Wiki), \Rp[0]{misc.adapt.hq.Cadapt.at_cap} (HotpotQA)
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.32\textwidth}
+      \takeaway{Consistent with, not isolated}
+      \begin{itemize}
+        \item Comparison lead: gold seeds, or B's weakness
+        \item Partial chains hurt: misleading partial context
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.32\textwidth}
+      \takeaway{Unexplained}
+      \begin{itemize}
+        \item The HotpotQA deficit
+        \item Why PC-C leads where no gold triple is present
+        \item PC-C's bridge-comparison drop at four steps
+      \end{itemize}
+    \end{column}
+  \end{columns}
+  \runnote{Causal language only where an experiment isolated the cause (Chapter 8). Stopping: Youden's $J$ = \Rd[2]{misc.adaptive_thr.2wikimultihopqa.j} on 2WikiMultiHopQA.}
+  \note{[Shruti] Three tiers. Established by experiment: the second-hop repair, including on held-out questions, and the dependence of the lead on the graph's contents; the adaptive stopping signal was too weak, so walks almost always ran to their cap and behaved like a fixed budget. Consistent with the data but not isolated: the source of the comparison-question lead. Unexplained: the HotpotQA deficit, the lead where no gold triple is present, and the bridge-comparison drop at four steps.}
+\end{frame}
+
+% ---------------------------------------------------------------- 20
+\begin{frame}{Limitations and threats to validity}
+  \begin{itemize}
+    \item System C starts from gold seeds; learned linker run only unmasked
+    \item $\theta$ and path conditioning designed on the evaluation sample
+    \item Offline diagnosis assumed a correct first hop; live walks not logged
+    \item Lexical EM/F1, one model, two datasets, distractor setting only
+    \item Extracted graph checked on \Ri{misc.verify.correct.n} edges by one annotator
+  \end{itemize}
+  \runnote{Most configurations were run once; differences under two points are not interpreted (Section 9.3).}
+  \note{[Shruti] The main threats: the pooled graph contains the evaluation chains, which the three settings address; System C receives gold seed identifiers, and the learned linker was combined only with the unmasked graph; the method was designed on the evaluation sample, so the held-out set is the real check, and the threshold was never chosen on held-out data. The remaining ones limit how far results generalise.}
+\end{frame}
+
+% ---------------------------------------------------------------- 21
+\begin{frame}{Conclusion: value depends on contents and the start}
+  \begin{columns}[T]
+    \begin{column}{0.52\textwidth}
+      \small
+      \takeaway{Contributions}
+      \begin{itemize}
+        \item Controlled A/B/C comparison, one call each
+        \item Training-free second-hop repair: \Rdci{cmp.2w.h.PCC-C.all.em} held-out
+        \item Protocol separating method from graph contents
+        \item Measured graph build and update cost
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.46\textwidth}
+      \small
+      \takeaway{Next}
+      \begin{itemize}
+        \item PC-C, learned linker, training-split graph
+        \item A and B given the gold seed names
+        \item $\theta$ chosen on held-out data; live-walk logs
+        \item MuSiQue, open collections (planned, not run)
+      \end{itemize}
+    \end{column}
+  \end{columns}
+  \vskip5mm
+  \begin{center}
+  \fcolorbox{Highlight}{Highlight!6}{\parbox{0.9\textwidth}{\centering\small On compositional questions the walk was level with iterative retrieval when the evaluation chains were absent from the graph, and its lead on comparison questions was not traced to the graph.}}
+  \end{center}
+  \note{[Shruti] The headline, at the strength of Section 10.1: the benefit of a cheap, encoder-scored graph walk depends on what the graph contains and on how the walk starts. Path conditioning makes the walk work beyond its first step, but it cannot supply edges the graph does not have. MuSiQue was in the zeroth-review plan; it ships no graph, and only one extracted graph was built and checked, so it is future work.}
+\end{frame}
+
+% ---------------------------------------------------------------- 22
+\begin{frame}{Team contributions: joint work under the advisor's guidance}
+  \small
+  \begin{itemize}
+    \item \textbf{Shruti Sivakumar}: led the design of the study and systems; agentic architecture (LangGraph, router, budget and stopping); entity linking; second-hop diagnosis and path conditioning; masking and threshold experiments; integration and the thesis
+    \item \textbf{Vida Nadheera S}: retrieval (encoder, FAISS, B's reformulation); graph traversal and edge scoring; 2WikiMultiHopQA and training-split graphs; HotpotQA extraction and merging; update vs.\ rebuild
+    \item \textbf{Shreya Sriram}: evaluation (EM/F1, harness, cost logging); statistics (bootstrap, McNemar--Holm, MDE); ablations and per-type analysis; held-out evaluation; run-to-run variation; latency, amortisation and adaptive stopping
+  \end{itemize}
+  \runnote{As in the thesis contribution statement.}
+  \note{[Shruti] Read from the contribution statement of the thesis.}
+\end{frame}
+
+% ---------------------------------------------------------------- 23
+\begin{frame}{Thank you}
+  \centering
+  \vskip6mm
+  {\Large\color{Accent}\textbf{Questions?}\par}
+  \vskip6mm
+  {\small Advisor: Dr.\ Ardra P.\ S.\ \textperiodcentered{} Department of Artificial Intelligence\par}
+  \vskip2mm
+  {\small\color{Muted}References and backup slides follow.\par}
+  \note{[Shruti] Thank the panel and the advisor; invite questions. Backup slides cover per-type and held-out results, the sweeps, linking, stopping, failure cases, settings, the prompt, reproduction and run-to-run noise.}
+\end{frame}
+
+% ================================================================ backup
+\appendix
+\backuptrue
+\section{Backup}
+
+\begin{frame}[allowframebreaks]{References}
+  \tiny
+  \nocite{lewis2020rag,yang2018hotpotqa,ho2020twowiki,trivedi2022musique,reimers2019sbert,johnson2019faiss,openai2024gpt4omini,efron1993bootstrap}
+  \bibliographystyle{plainnat}
+  \bibliography{../thesis/references}
+\end{frame}
+
+\begin{frame}{Backup: per-type differences in the three graph settings}
+  \centering\small
+  \begin{tabular}{@{}lccc@{}}
+    \toprule
+    Type & Training split & Masked & Unmasked \\
+    \midrule
+    Compositional & \Rdci{cmp.2w.s.PCCtrain-B.compositional.em} & \Rdci{cmp.2w.s.PCCmask-B.compositional.em} & \Rdci{cmp.2w.s.PCC-B.compositional.em} \\
+    Inference & \Rdci{cmp.2w.s.PCCtrain-B.inference.em} & \Rdci{cmp.2w.s.PCCmask-B.inference.em} & \Rdci{cmp.2w.s.PCC-B.inference.em} \\
+    Comparison & \Rdci{cmp.2w.s.PCCtrain-B.comparison.em} & \Rdci{cmp.2w.s.PCCmask-B.comparison.em} & \Rdci{cmp.2w.s.PCC-B.comparison.em} \\
+    Bridge-comp. & \Rdci{cmp.2w.s.PCCtrain-B.bridge_comparison.em} & \Rdci{cmp.2w.s.PCCmask-B.bridge_comparison.em} & \Rdci{cmp.2w.s.PCC-B.bridge_comparison.em} \\
+    \bottomrule
+  \end{tabular}
+  \runnote{PC-C $-$ B in EM, evaluation sample (Table 7.9). B is the original run; masked and training-split PC-C are later runs.}
+  \note{Backup for questions about where the lead comes from in each setting.}
+\end{frame}
+
+\begin{frame}{Backup: question types on both sets (training-split graph)}
+  \centering
+  \includegraphics[height=0.72\textheight]{../thesis/figures/types.pdf}
+  \runnote{Thesis Figure 7.2. A and B on the evaluation sample are the original runs; the held-out set is one code version.}
+  \note{Backup: the held-out panel shows the same pattern as the evaluation sample.}
+\end{frame}
+
+\begin{frame}{Backup: threshold sweep}
+  \centering\small
+  \begin{tabular}{@{}lrrcc@{}}
+    \toprule
+    $\theta$ & C EM & PC-C EM & PC-C $-$ C & PC-C $-$ B \\
+    \midrule
+    0.35 & \Rd{2w.s.C_th0.35.em} & \Rd{2w.s.PCC_th0.35.em} & \Rdci{cmp.2w.s.PCC_th0.35-C_th0.35.all.em} & \Rdci{cmp.2w.s.PCC_th0.35-B_t2.all.em} \\
+    0.40 & \Rd{2w.s.C_th0.40.em} & \Rd{2w.s.PCC_th0.40.em} & \Rdci{cmp.2w.s.PCC_th0.40-C_th0.40.all.em} & \Rdci{cmp.2w.s.PCC_th0.40-B_t2.all.em} \\
+    \textbf{0.45} & \Rd{2w.s.C_th0.45.em} & \Rd{2w.s.PCC_th0.45.em} & \Rdci{cmp.2w.s.PCC_th0.45-C_th0.45.all.em} & \Rdci{cmp.2w.s.PCC_th0.45-B_t2.all.em} \\
+    0.50 & \Rd{2w.s.C_th0.50.em} & \Rd{2w.s.PCC_th0.50.em} & \Rdci{cmp.2w.s.PCC_th0.50-C_th0.50.all.em} & \Rdci{cmp.2w.s.PCC_th0.50-B_t2.all.em} \\
+    0.55 & \Rd{2w.s.C_th0.55.em} & \Rd{2w.s.PCC_th0.55.em} & \Rdci{cmp.2w.s.PCC_th0.55-C_th0.55.all.em} & \Rdci{cmp.2w.s.PCC_th0.55-B_t2.all.em} \\
+    \bottomrule
+  \end{tabular}
+  \runnote{Unmasked graph, evaluation sample (Table 7.5). C and PC-C at 0.45 are the repeat runs; B is the October repeat run, not the original. The sweep was run afterwards and not used to choose $\theta$.}
+  \note{Backup: 0.45 is not an optimum for either system; path conditioning still helps at every value.}
+\end{frame}
+
+\begin{frame}{Backup: step-budget sweep}
+  \centering\small
+  \begin{tabular}{@{}lrrrr@{}}
+    \toprule
+    Budget $T$ & B EM & C EM & PC-C EM & C graph hops \\
+    \midrule
+    1 & \Rd{2w.s.B_t1.em} & \Rd{2w.s.C_t1.em} & -- & \Rd[2]{2w.s.C_t1.graph_hops} \\
+    2 & \Rd{2w.s.B_t2.em} & \Rd{2w.s.C_t2.em} & \Rd{2w.s.PCCrepeat.em} & \Rd[2]{2w.s.C_t2.graph_hops} \\
+    3 & \Rd{2w.s.B_t3.em} & \Rd{2w.s.C_t3.em} & \Rd{2w.s.PCCt3.em} & \Rd[2]{2w.s.C_t3.graph_hops} \\
+    4 & \Rd{2w.s.B_t4.em} & \Rd{2w.s.C_t4.em} & \Rd{2w.s.PCCt4.em} & \Rd[2]{2w.s.C_t4.graph_hops} \\
+    \bottomrule
+  \end{tabular}
+  \runnote{Unmasked graph, $k = 3$ (Table 7.6). B and C are the October ablation runs (repeat runs at $T = 2$); PC-C at $T = 2$ is the repeat run, at 3 and 4 separate runs.}
+  \note{Backup: PC-C leads B at every budget from two to four; its gain over plain C shrinks as the budget grows.}
+\end{frame}
+
+\begin{frame}{Backup: entity linking without gold identifiers}
+  \centering\small
+  \begin{tabular}{@{}lrr@{}}
+    \toprule
+    Seed entities & C EM & PC-C EM \\
+    \midrule
+    Gold IDs (default) & \Rd{2w.s.C_t2.em} & \Rd{2w.s.PCCrepeat.em} \\
+    Gold IDs named in the question & \Rd{2w.s.Cqgold.em} & \Rd{2w.s.PCCqgold.em} \\
+    Learned linker, no gold IDs & \Rd{2w.s.Clearned.em} & \Rd{2w.s.PCClearned.em} \\
+    \bottomrule
+  \end{tabular}
+  \raggedright
+  \begin{itemize}
+    \item Removing the bridge entity: \Rdci{cmp.2w.s.Cqgold-C_t2.all.em}, not significant
+    \item Learned linker: hit rate \Rp{misc.link.2wiki_sample_extended_vs_question-named_gold.hit_rate} (sample), \Rp{misc.link.2wiki_held-out_extended_vs_question-named_gold.hit_rate} (held-out)
+  \end{itemize}
+  \runnote{Unmasked graph only (Table 7.13). Gold-ID row: repeat runs of C and PC-C; other rows: single runs from the October code. Learned linker with the training-split graph was not run.}
+  \note{Backup: the gold seed shortcut was checked only with the unmasked graph.}
+\end{frame}
+
+\begin{frame}{Backup: adaptive stopping behaves like a fixed budget of four}
+  \begin{itemize}
+    \item Stop when the best new passage's cosine to $q$ falls below $\tau$
+    \item Youden's $J$: \Rd[2]{misc.adaptive_thr.2wikimultihopqa.j} (2Wiki), \Rd[2]{misc.adaptive_thr.hotpotqa.j} (HotpotQA)
+    \item Walks at the cap: \Rp[0]{misc.adapt.2w.Cadapt.at_cap} and \Rp[0]{misc.adapt.hq.Cadapt.at_cap} for adaptive C
+    \item Adaptive C equivalent to four-step C within $\pm 0.02$ EM on both datasets
+  \end{itemize}
+  \runnote{$\tau$: stopping threshold, calibrated on held-out questions. Compared with the October four-step ablation runs (Table 7.17).}
+  \note{Backup: the stopping signal separates useful from useless passages only weakly.}
+\end{frame}
+
+\begin{frame}{Backup: four failure cases}
+  \small
+  \begin{itemize}
+    \item (a) Graph holds the first edge, not the second: correct dead end, \enquote{not provided}
+    \item (b) First hop picks the spouse, not the mother: later steps follow the wrong person
+    \item (c) Needed fact is a date, never an edge: conditioning advances to a wrong entity
+    \item (d) HotpotQA: \Ri{examples.fail_d.n_candidates_hop1} candidates, top three within \Rd[3]{examples.fail_d.spread_top3}
+  \end{itemize}
+  \runnote{Chosen by fixed rules, not by outcome (Table 8.1). Illustrations, not frequency estimates.}
+  \note{Backup: the walk fails for different reasons that no single change can fix.}
+\end{frame}
+
+\begin{frame}{Backup: settings shared by every run}
+  \centering\small
+  \begin{tabular}{@{}ll@{}}
+    \toprule
+    Setting & Value \\
+    \midrule
+    Language model & gpt-4o-mini-2024-07-18, temperature 0 \\
+    Encoder & all-MiniLM-L6-v2, 384 dimensions \\
+    Retrieval & FAISS flat index per question; $k = 3$ \\
+    Budgets, threshold & $T_B = T_C = 2$; $\theta = 0.45$ \\
+    Samples, bootstrap & 1,000 (seed 42); held-out 1,000 (seed 7); 10,000 resamples \\
+    \bottomrule
+  \end{tabular}
+  \runnote{Table 5.1 of the thesis.}
+  \note{Backup: configuration constants.}
+\end{frame}
+
+\begin{frame}[fragile]{Backup: the single generation prompt}
+  \footnotesize
+\begin{verbatim}
+Answer the question using only the information given in the
+context below.
+
+Context:
+{context}
+
+Question: {question}
+
+Give the shortest possible answer: a single name, date, or short
+phrase, and nothing else. Do not explain your reasoning or add any
+surrounding text.
+\end{verbatim}
+  \runnote{Same prompt for Systems A, B and C (Appendix B).}
+  \note{Backup: the prompt constrains answers to short form, since exact match would score a wordy answer as wrong.}
+\end{frame}
+
+\begin{frame}{Backup: reproducing every number}
+  \begin{itemize}
+    \item Per-question result files stored with a hash manifest
+    \item \texttt{make -C thesis} regenerates every number, table and figure
+    \item \texttt{make -C deck} rebuilds these slides from the same macros
+    \item Later runs record their exact code commit next to the results
+  \end{itemize}
+  \runnote{Appendix A of the thesis.}
+  \note{Backup: no number on these slides is typed by hand.}
+\end{frame}
+
+\begin{frame}{Backup: run-to-run variation}
+  \centering\small
+  \begin{tabular}{@{}lrrr@{}}
+    \toprule
+    System & Answers changed & EM first run & EM second run \\
+    \midrule
+    A & \Rp{nondet.A.flip} & \Rd{nondet.A.em_a} & \Rd{nondet.A.em_b} \\
+    B & \Rp{nondet.B.flip} & \Rd{nondet.B.em_a} & \Rd{nondet.B.em_b} \\
+    C & \Rp{nondet.C.flip} & \Rd{nondet.C.em_a} & \Rd{nondet.C.em_b} \\
+    PC-C & \Rp{nondet.PCC.flip} & \Rd{nondet.PCC.em_a} & \Rd{nondet.PCC.em_b} \\
+    \bottomrule
+  \end{tabular}
+  \runnote{Original and repeat runs on the same 1,000 questions, temperature 0 (Table 6.1).}
+  \note{Backup: about one point of EM can come from rerunning alone, hence the two-point floor.}
+\end{frame}

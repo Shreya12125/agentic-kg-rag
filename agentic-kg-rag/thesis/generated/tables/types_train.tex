@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption[Exact match by question type with the training-split graph (primary setting)]{Exact match by question type with the training-split graph (primary setting). PC-C is compared with plain C on the same graph, with System B, and with System A. On the evaluation sample, A and B are the original runs of Table~\ref{tab:main}. Differences are paired (same questions); intervals are 95\% bootstrap intervals (10{,}000 resamples, seed 42). $^{\dagger}$: interval includes zero.}
+\label{tab:types-train}
+\begin{tabular}{llrrrrrccc}
+\toprule
+Set & Type & $n$ & A & B & C & PC-C & PC-C $-$ C & PC-C $-$ B & PC-C $-$ A \\
+\midrule
+Evaluation & Compositional & 449 & 0.194 & 0.325 & 0.178 & 0.325 & \begin{tabular}[c]{@{}c@{}}$+$0.147\\ {\tiny [0.114, 0.183]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.000$^{\dagger}$\\ {\tiny [$-$0.051, 0.049]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.131\\ {\tiny [0.087, 0.178]}\end{tabular} \\
+ & Inference & 107 & 0.196 & 0.206 & 0.224 & 0.234 & \begin{tabular}[c]{@{}c@{}}$+$0.009$^{\dagger}$\\ {\tiny [$-$0.019, 0.047]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.028$^{\dagger}$\\ {\tiny [$-$0.056, 0.121]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.037$^{\dagger}$\\ {\tiny [$-$0.056, 0.131]}\end{tabular} \\
+ & Comparison & 225 & 0.307 & 0.280 & 0.413 & 0.391 & \begin{tabular}[c]{@{}c@{}}$-$0.022$^{\dagger}$\\ {\tiny [$-$0.058, 0.009]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.111\\ {\tiny [0.040, 0.182]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.084\\ {\tiny [0.022, 0.147]}\end{tabular} \\
+ & Bridge-comp. & 219 & 0.269 & 0.174 & 0.479 & 0.457 & \begin{tabular}[c]{@{}c@{}}$-$0.023$^{\dagger}$\\ {\tiny [$-$0.068, 0.023]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.283\\ {\tiny [0.201, 0.361]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.187\\ {\tiny [0.105, 0.265]}\end{tabular} \\
+\midrule
+Held-out & Compositional & 412 & 0.206 & 0.345 & 0.170 & 0.318 & \begin{tabular}[c]{@{}c@{}}$+$0.148\\ {\tiny [0.112, 0.184]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$-$0.027$^{\dagger}$\\ {\tiny [$-$0.083, 0.029]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.112\\ {\tiny [0.065, 0.160]}\end{tabular} \\
+ & Inference & 121 & 0.124 & 0.190 & 0.273 & 0.289 & \begin{tabular}[c]{@{}c@{}}$+$0.017$^{\dagger}$\\ {\tiny [$-$0.025, 0.066]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.099$^{\dagger}$\\ {\tiny [0.000, 0.198]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.165\\ {\tiny [0.083, 0.248]}\end{tabular} \\
+ & Comparison & 247 & 0.352 & 0.316 & 0.381 & 0.381 & \begin{tabular}[c]{@{}c@{}}$+$0.000$^{\dagger}$\\ {\tiny [$-$0.024, 0.024]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.065\\ {\tiny [0.008, 0.121]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.028$^{\dagger}$\\ {\tiny [$-$0.024, 0.081]}\end{tabular} \\
+ & Bridge-comp. & 220 & 0.286 & 0.218 & 0.495 & 0.482 & \begin{tabular}[c]{@{}c@{}}$-$0.014$^{\dagger}$\\ {\tiny [$-$0.055, 0.027]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.264\\ {\tiny [0.191, 0.341]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.195\\ {\tiny [0.118, 0.273]}\end{tabular} \\
+\bottomrule
+\end{tabular}
+\end{table}

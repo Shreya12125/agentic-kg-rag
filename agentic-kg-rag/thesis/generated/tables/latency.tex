@@ -1,0 +1,16 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption[End-to-end time per question, measured on the first 100 questions of the 2WikiMultiHopQA evaluation sample with the systems run one at a time and nothing else running]{End-to-end time per question, measured on the first 100 questions of the 2WikiMultiHopQA evaluation sample with the systems run one at a time and nothing else running. API is the time inside the model call; wall-clock includes embedding, indexing, linking and edge scoring.}
+\label{tab:latency}
+\begin{tabular}{lrrrr}
+\toprule
+System & Tokens & API median (s) & Wall median (s) & Wall mean (s) \\
+\midrule
+A & 362 & 0.92 & 0.98 & 1.10 \\
+B & 656 & 0.94 & 1.03 & 1.10 \\
+C & 147 & 0.91 & 1.00 & 1.04 \\
+PC-C & 151 & 0.90 & 0.99 & 1.07 \\
+\bottomrule
+\end{tabular}
+\end{table}

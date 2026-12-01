@@ -1,0 +1,14 @@
+\label{app:prompts}
+This appendix gives the prompt templates exactly as used, exported from the code by \url{scripts/make_prompts.py}. Text in braces is replaced at run time.
+
+\section{Generation Prompt}
+Used by Systems A, B and C for the single model call. \texttt{\{context\}} is the gathered context, one passage or verbalised fact per line.
+\lstinputlisting{generated/prompts/generation.txt}
+
+\section{Closed-Book Prompt}
+Used only by the closed-book diagnostic run of System A, which gives the model no context.
+\lstinputlisting{generated/prompts/closed_book.txt}
+
+\section{Extraction Prompt}
+Used once per passage to build the HotpotQA knowledge graph (final version). The model sees only the title and the text of the passage.
+\lstinputlisting{generated/prompts/extraction.txt}

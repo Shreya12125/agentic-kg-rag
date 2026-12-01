@@ -1,0 +1,201 @@
+\label{chap.7}
+This chapter reports the results. Every difference is a paired difference on the same questions with a 95\% bootstrap interval, and differences under two points are not interpreted (Section~\ref{sec:noise}).
+
+\section{Main Comparison}
+\label{sec:res-main}
+
+All three systems were run on both evaluation samples with $k = 3$ and a budget of two; on 2WikiMultiHopQA, System C uses the unmasked graph and gold seeds (Tables~\ref{tab:main} and~\ref{tab:main-cmp}).
+
+\input{generated/tables/main}
+\input{generated/tables/main_cmp}
+
+On 2WikiMultiHopQA, iteration helped: System B answered \Rdci{cmp.2w.s.B-A.all.em} more questions exactly than System A. System C had the highest exact match, \Rdci{cmp.2w.s.C-B.all.em} above System B, and used the fewest tokens, \Ri{2w.s.C.tokens} against System B's \Ri{2w.s.B.tokens}. But System C's F1 was lower than System B's, by \Rmagci{cmp.2w.s.C-B.all.f1}. All six main comparisons remain significant after Holm's adjustment (largest adjusted $p = \Rpv{derived.holm.2w.B-A}$). On HotpotQA the ordering of B and C was reversed: System B led, and System C answered \Rmagci{cmp.hq.s.C-B.all.em} fewer questions exactly than System B, while using \Rp[0]{derived.tokratio.hq.C} of its tokens.
+
+EM and F1 disagree on 2WikiMultiHopQA for a visible reason. System C answered that the information was unavailable for \Rp[0]{2w.s.C.abstain} of the questions, against \Rp[0]{2w.s.B.abstain} for System B, and its other answers, often read from a templated fact, tend to be exactly right or wrong. System B's answers, written from three to six passages, more often contain the right words in a longer string, which earns F1 without EM. \enquote{More accurate} is therefore never used here without naming a metric. By question type (Table~\ref{tab:main-types}), System C's lead came from comparison, bridge-comparison and inference questions, while on compositional questions it was behind System B (\Rdci{cmp.2w.s.C-B.compositional.em}).
+
+\input{generated/tables/main_types}
+
+An alias-aware EM raised Systems A, B and C to \Rd{alias.table.0.em_alias}, \Rd{alias.table.1.em_alias} and \Rd{alias.table.2.em_alias}, leaving the ordering and its significance unchanged (C $-$ B: \Rdci{derived.alias.CminusB}).
+
+\section{Path-Conditioned Traversal}
+\label{sec:res-pathcond}
+
+PC-C was compared with plain System C on the 2WikiMultiHopQA sample and held-out set, with the unmasked graph and otherwise identical settings.
+
+PC-C improved exact match by \Rdci{cmp.2w.s.PCC-C.all.em} on the evaluation sample and by \Rdci{cmp.2w.h.PCC-C.all.em} on the held-out set, at almost the same token cost (\Ri{2w.s.PCC.tokens} against \Ri{2w.s.C.tokens}). F1 rose by a similar amount (\Rdci{cmp.2w.s.PCC-C.all.f1} on the sample). In the repeat runs, which log the walk, the mean number of graph hops per walk rose from \Rd[2]{2w.s.C_t2.graph_hops} to \Rd[2]{2w.s.PCCrepeat.graph_hops}, and the share of walks with a dead end fell from \Rp[0]{2w.s.C_t2.dead_end_rate} to \Rp[0]{2w.s.PCCrepeat.dead_end_rate}. A second run of PC-C from the committed code gave \Rd{2w.s.PCCrepeat.em} against \Rd{2w.s.PCC.em}, a difference of \Rdci{cmp.2w.s.PCCrepeat-PCC.all.em}, so the result reproduces.
+
+By question type, the gain was concentrated on compositional questions. On the held-out set it was \Rdci{cmp.2w.h.PCC-C.compositional.em} there, while for inference (\Rdci{cmp.2w.h.PCC-C.inference.em}), comparison (\Rdci{cmp.2w.h.PCC-C.comparison.em}) and bridge-comparison questions (\Rdci{cmp.2w.h.PCC-C.bridge_comparison.em}) it was not significant. On comparison questions the point estimate was negative on both sets (\Rdci{cmp.2w.s.PCC-C.comparison.em} on the sample).
+
+Path conditioning does what the offline diagnosis predicted, and its end-to-end gain is almost the same on held-out questions as on the sample it was designed on. The gain sits where the second hop matters, on compositional questions, whose answer lies one edge beyond the bridge entity. Table~\ref{tab:example} shows one such walk: scored against the question alone, the correct second edge (\enquote{Paul Gross's place of birth is Calgary.}) falls below the threshold; scored against the question and the first edge, it clears it. The trace also shows the bridge-entity leak: Paul Gross is already in the starting frontier, among the question's gold identifiers.
+
+\input{generated/tables/example}
+
+\subsection{Sensitivity to the Threshold}
+
+System C and PC-C were run with five values of $\theta$ after all other results (Table~\ref{tab:theta}).
+
+\input{generated/tables/theta}
+
+Exact match fell as $\theta$ rose for both systems, over the whole range tested. Lowering $\theta$ from 0.45 to 0.35 raised plain System C from \Rd{2w.s.C_th0.45.em} to \Rd{2w.s.C_th0.35.em}, and PC-C from \Rd{2w.s.PCC_th0.45.em} to \Rd{2w.s.PCC_th0.35.em}. Path conditioning improved exact match at every value of $\theta$, by between \Rs{cmp.2w.s.PCC_th0.55-C_th0.55.all.em.d} and \Rs{cmp.2w.s.PCC_th0.45-C_th0.45.all.em.d}, and its gain was largest at the value at which it was designed.
+
+Hence $\theta = 0.45$ is not an optimum for either system, and lowering the threshold alone recovers part of what path conditioning recovers. But path conditioning is not a substitute for a lower threshold: PC-C at 0.45 still answered more questions exactly than plain System C at any threshold tested. The gain at the chosen value is the most favourable in the sweep, a mild selection effect that the held-out result is not subject to, since $\theta$ was fixed before the held-out runs. Choosing a new $\theta$ from this sweep would be tuning on the evaluation sample.
+
+\subsection{Budget}
+
+Four configurations were run at budgets of one to four (Table~\ref{tab:hops}): System B, System C, System C with graph traversal switched off, and PC-C.
+
+\input{generated/tables/hops}
+
+Within these runs, PC-C led System B at every budget from two to four, by \Rdci{cmp.2w.s.PCCrepeat-B_t2.all.em}, \Rdci{cmp.2w.s.PCCt3-B_t3.all.em} and \Rdci{cmp.2w.s.PCCt4-B_t4.all.em}. Its gain over plain System C shrank as the budget grew, from \Rs{cmp.2w.s.PCCrepeat-C_t2.all.em.d} at two steps to \Rs{cmp.2w.s.PCCt3-C_t3.all.em.d} at three and \Rs{cmp.2w.s.PCCt4-C_t4.all.em.d} at four. System C with traversal switched off was indistinguishable from System B at every budget (at two steps, \Rdci{cmp.2w.s.Cnotrav_t2-B_t2.all.em}). Even at four steps, plain System C took on average only \Rd[2]{2w.s.C_t4.graph_hops} graph hops.
+
+The gain of System C over System B comes from the walk, not from entity linking alone. With a larger budget, plain System C spends its extra steps on retrieval after its walk dead-ends, which narrows the gap path conditioning closes. A larger budget also cost something on some questions: in the runs of Table~\ref{tab:hops}, PC-C's exact match on bridge-comparison questions fell from \Rd{2w.s.PCCrepeat.em_bridge_comparison} at two steps to \Rd{2w.s.PCCt4.em_bridge_comparison} at four, consistent with longer walks adding distracting facts, which was not tested further.
+
+\section{The Three Graph Settings}
+\label{sec:res-settings}
+
+System C and PC-C were run with the training-split (primary), masked and unmasked graphs on both question sets (Table~\ref{tab:settings}, Figure~\ref{fig:settings}).
+
+\input{generated/tables/settings}
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=\linewidth]{settings.pdf}
+	\caption{Exact-match difference from System B for System C and PC-C in each graph setting, on the 2WikiMultiHopQA evaluation sample and the held-out set ($n = 1{,}000$ each). Error bars are 95\% paired bootstrap intervals; the vertical line marks no difference.}
+	\label{fig:settings}
+\end{figure}
+
+With the training-split graph, PC-C answered \Rdci{cmp.2w.s.PCCtrain-B.all.em} more questions exactly than System B on the evaluation sample and \Rdci{cmp.2w.h.PCCtrain-B.all.em} on the held-out set, using \Ri{2w.s.PCCtrain.tokens} tokens per question against System B's \Ri{2w.s.B.tokens}, about \Rp[0]{derived.tokratio.s.PCCtrain}. But its F1 was lower than System B's on both sets (\Rdci{cmp.2w.s.PCCtrain-B.all.f1} and \Rdci{cmp.2w.h.PCCtrain-B.all.f1}). Plain System C did not differ significantly from System B on either set (\Rdci{cmp.2w.s.Ctrain-B.all.em} and \Rdci{cmp.2w.h.Ctrain-B.all.em}). Path conditioning still improved System C, by \Rdci{cmp.2w.s.PCCtrain-Ctrain.all.em} on the sample and \Rdci{cmp.2w.h.PCCtrain-Ctrain.all.em} on the held-out set.
+
+The masked graph gave similar results, slightly higher than the training-split graph: PC-C on the training-split graph minus PC-C on the masked graph was \Rdci{cmp.2w.s.PCCtrain-PCCmask.all.em}. With the unmasked graph, PC-C's lead over System B rose to \Rdci{cmp.2w.s.PCC-B.all.em} on the sample and \Rdci{cmp.2w.h.PCC-B.all.em} on the held-out set, and its F1 also exceeded System B's on the sample.
+
+Roughly half or more of PC-C's unmasked lead over System B therefore depends on the graph holding the evaluation questions' own chains. Under the primary setting, PC-C keeps a lead in exact match of \Rs{cmp.2w.h.PCCtrain-B.all.em.d} to \Rs{cmp.2w.s.PCCtrain-B.all.em.d} at about a third of System B's tokens but loses on F1, and plain System C has no reliable lead. The unmasked figures are an upper bound, not an expected result.
+
+\section{Results by Question Type}
+\label{sec:res-types}
+
+Exact match by question type under the primary setting is given in Table~\ref{tab:types-train} and Figure~\ref{fig:types}, and the other settings in Table~\ref{tab:types-all}.
+
+\input{generated/tables/types_train}
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=\linewidth]{types.pdf}
+	\caption{Exact match by question type with the training-split graph, on the 2WikiMultiHopQA evaluation sample and held-out set. Error bars are 95\% bootstrap intervals of the mean; group sizes are given in Table~\ref{tab:types-train}.}
+	\label{fig:types}
+\end{figure}
+
+On compositional questions, PC-C was level with System B on both sets (\Rdci{cmp.2w.s.PCCtrain-B.compositional.em} and \Rdci{cmp.2w.h.PCCtrain-B.compositional.em}), even though path conditioning improved plain System C there by \Rdci{cmp.2w.s.PCCtrain-Ctrain.compositional.em} and \Rdci{cmp.2w.h.PCCtrain-Ctrain.compositional.em}. PC-C's overall lead came from bridge-comparison questions (\Rdci{cmp.2w.s.PCCtrain-B.bridge_comparison.em} on the sample) and comparison questions (\Rdci{cmp.2w.s.PCCtrain-B.comparison.em}), on which path conditioning itself changed nothing (\Rdci{cmp.2w.s.PCCtrain-Ctrain.bridge_comparison.em} and \Rdci{cmp.2w.s.PCCtrain-Ctrain.comparison.em}). On bridge-comparison questions System B was itself weaker than System A (\Rdci{cmp.2w.s.B-A.bridge_comparison.em}). Against System A, PC-C's lead there was smaller but still clear (\Rdci{cmp.2w.s.PCCtrain-A.bridge_comparison.em}).
+
+\input{generated/tables/types_all}
+
+PC-C's overall lead thus has two separate sources. On compositional questions, path conditioning repairs the second hop, but without the evaluation chains in the graph this brings PC-C level with System B rather than ahead. On comparison-type questions, System C leads both baselines with or without path conditioning. That lead is consistent with System C starting at both compared entities through the gold seeds, which Systems A and B do not receive, and with the graph often holding the compared facts; part of it may also reflect System B's weakness against System A on these questions. Neither explanation was isolated (Section~\ref{sec:disc-comparison}).
+
+\section{Chain Coverage of the Graph}
+\label{sec:res-coverage}
+
+For every question, the share of its gold triples present in the training-split graph was counted (Table~\ref{tab:coverage}), and exact match was split by whether the full chain, part of it or none of it is present (Table~\ref{tab:coverage-em}, Figure~\ref{fig:coverage}). This split is observational.
+
+\input{generated/tables/coverage}
+\input{generated/tables/coverage_em}
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=\linewidth]{coverage.pdf}
+	\caption{Exact match split by how much of the question's gold chain the training-split graph contains (observational), on the 2WikiMultiHopQA evaluation sample and held-out set. Error bars are 95\% bootstrap intervals of the mean.}
+	\label{fig:coverage}
+\end{figure}
+
+The full gold chain was present for only \Rp{misc.cov.s.full_share} of the evaluation sample and \Rp{misc.cov.h.full_share} of the held-out set. It was present for about a third of compositional questions (\Rp[0]{misc.cov.s.compositional.full_share} and \Rp[0]{misc.cov.h.compositional.full_share}), but for under a tenth of comparison and bridge-comparison questions. Their compared values are mostly dates and numbers, which can never be edges. Where the full chain was present, PC-C's exact match exceeded System B's by \Rdci{misc.cov.s.vsB.PCCtrain.full} on the sample and \Rdci{misc.cov.h.vsB.PCCtrain.full} on the held-out set. Where only part of the chain was present, PC-C was below System B (\Rdci{misc.cov.s.vsB.PCCtrain.partial}).
+
+This is consistent with the walk helping when the graph holds the whole chain and hurting when the chain breaks partway, leaving a misleading partial context. But the groups differ in question type and in how often their entities appear in the training data, so the split shows how much coverage varies, not a causal effect.
+
+\section{Ablations}
+\label{sec:res-ablations}
+The retrieval-depth sweep is given in Table~\ref{tab:depth}. System A improved with more passages, while Systems B and C changed little between $k = 2$ and $k = 5$. System C's tokens grew only slowly with $k$, since a graph step adds one sentence regardless of $k$ and $k$ affects only walks that fall back to retrieval. The hop-budget sweep was reported in Section~\ref{sec:res-pathcond}, and Figure~\ref{fig:frontier} places every configuration on the plane of accuracy against cost.
+
+\input{generated/tables/depth}
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=\linewidth]{frontier.pdf}
+	\caption{Exact match against mean tokens per question for every budget and depth configuration on the 2WikiMultiHopQA evaluation sample (unmasked graph unless stated). Error bars are 95\% bootstrap intervals of the mean. The two single points show PC-C at a budget of two with the masked and the training-split graph. The curves use the October ablation runs and the repeat run of PC-C, so their budget-two points differ slightly from Table~\ref{tab:main}.}
+	\label{fig:frontier}
+\end{figure}
+
+\section{Entity Linking}
+\label{sec:res-linking}
+
+System C and PC-C were run on the sample with the unmasked graph and three linkers: gold identifiers, gold identifiers restricted to question-named entities (removing the bridge entity), and the learned linker (Table~\ref{tab:linkers}). Linker accuracy was measured against question-named gold entities, and on HotpotQA against the supporting titles as a proxy (Table~\ref{tab:linking}).
+
+\input{generated/tables/linkers}
+\input{generated/tables/linking}
+
+Removing the bridge entity from the seeds changed System C's exact match by \Rdci{cmp.2w.s.Cqgold-C_t2.all.em}, which is not significant, with a minimum detectable effect of \Rd[3]{cmp.2w.s.Cqgold-C_t2.all.mde}. Replacing gold identifiers by the learned linker changed it by a further \Rdci{cmp.2w.s.Clearned-Cqgold.all.em}, also not significant. With the learned linker, PC-C still improved on plain System C by \Rdci{cmp.2w.s.PCClearned-Clearned.all.em} and answered \Rdci{cmp.2w.s.PCClearned-B_t2.all.em} more questions exactly than the repeat run of System B, in the unmasked setting. The learned linker found at least one correct entity for \Rp{misc.link.2wiki_sample_extended_vs_question-named_gold.hit_rate} of the sampled questions with a precision of \Rp{misc.link.2wiki_sample_extended_vs_question-named_gold.precision}, and almost the same on the held-out set (\Rp{misc.link.2wiki_held-out_extended_vs_question-named_gold.hit_rate} and \Rp{misc.link.2wiki_held-out_extended_vs_question-named_gold.precision}).
+
+The leaked bridge entity contributed little in this configuration, within run-to-run variation. The reason could not be measured, since the first hops of the walks were not logged. The linker's held-out accuracy matches its accuracy on the sample whose failures shaped its rules. These results are unmasked only, and the learned linker with the training-split graph was not run.
+
+\section{Further Configurations on 2WikiMultiHopQA}
+\label{sec:res-diag}
+Table~\ref{tab:diag2w} collects the remaining configurations. Adding the source passage of each traversed edge to PC-C's context raised F1 by \Rdci{cmp.2w.s.PCCsrc-PCC.all.f1} but did not change exact match (\Rdci{cmp.2w.s.PCCsrc-PCC.all.em}), at \Ri{2w.s.PCCsrc.tokens} rather than \Ri{2w.s.PCC.tokens} tokens. Each of these is compared with a baseline from the same group of runs (Table~\ref{tab:diag2w}). Giving System A all ten passages raised its exact match by \Rdci{cmp.2w.s.Aall10-A_k3.all.em} over the repeat run of System A, to \Rd{2w.s.Aall10.em}, still well below System C. So System A's low exact match is not mainly a retrieval loss, and is more consistent with how the answer is phrased from long passages. Answering with no context at all lowered it by \Rmagci{cmp.2w.s.Aclosed-A_k3.all.em}. Reformulating System B's query with only the top passage of the previous step changed its exact match by \Rdci{cmp.2w.s.Btop1-B_t2.all.em} against the repeat run of System B. So System B's result does not depend on its reformulation rule, and the repeat run of PC-C led this variant (\Rdci{cmp.2w.s.PCCrepeat-Btop1.all.em}) by about as much as it led System B (\Rdci{cmp.2w.s.PCCrepeat-B_t2.all.em}).
+
+\input{generated/tables/diag2w}
+
+\section{HotpotQA}
+\label{sec:res-hotpot}
+
+PC-C, PC-C with source passages and four-step budgets for Systems B and C were run on the HotpotQA sample (Table~\ref{tab:hotpot-variants}).
+
+\input{generated/tables/hotpot_variants}
+
+Path conditioning made no measurable difference on HotpotQA (\Rdci{cmp.hq.s.PCC-C.all.em}). The minimum detectable effect of this comparison is \Rd[3]{cmp.hq.s.PCC-C.all.mde}, so a true effect larger than about one point would very likely have been detected. The null held on the \Ri{hq_linked.linked.n} bridge questions whose two supporting passages are directly linked in the graph (\Rdci{hq_linked.linked.d}), as well as on the others. Adding source passages helped (\Rdci{cmp.hq.s.PCCsrc-PCC.all.em}), and a budget of four steps helped System C much more (\Rdci{cmp.hq.s.Ct4-C.all.em}). Even then, System C remained below System B at the same budget (\Rdci{cmp.hq.s.Ct4-Bt4.all.em}). System B with four steps was indistinguishable from System A given all ten passages (\Rdci{cmp.hq.s.Bt4-Aall10.all.em}).
+
+On HotpotQA, what helps System C is more text, not the walk. Its deficit against System B was about the same on linked bridge questions (\Rdci{hq_linked.linked.CminusB}) as on unlinked ones (\Rdci{hq_linked.unlinked.CminusB}), so the low connectivity of the extracted graph by itself explains neither the deficit nor the null effect of path conditioning. On the \Ri{hq_linked.n_yesno} yes/no questions, System C reached \Rd{hq_linked.yesno.C} against System B's \Rd{hq_linked.yesno.B}, and overall it answered that the information was unavailable for \Rp{hq.s.C.abstain} of questions against \Rp{hq.s.B.abstain}.
+
+\section{Adaptive Stopping}
+\label{sec:res-adaptive}
+
+Systems B and C with the adaptive rule were compared with fixed budgets of four, testing equivalence with a margin of $\pm 0.02$ EM and 90\% intervals (Table~\ref{tab:adaptive}).
+
+\input{generated/tables/adaptive}
+
+The calibration signal separated supporting from distractor passages only weakly, with Youden's $J$ of \Rd[2]{misc.adaptive_thr.2wikimultihopqa.j} on 2WikiMultiHopQA and \Rd[2]{misc.adaptive_thr.hotpotqa.j} on HotpotQA. As a result, walks rarely stopped early: \Rp[0]{misc.adapt.2w.Cadapt.at_cap} of System C's adaptive walks on 2WikiMultiHopQA and \Rp[0]{misc.adapt.hq.Cadapt.at_cap} on HotpotQA used all four steps. Adaptive System C was equivalent to fixed four-step System C within the margin on both datasets. Adaptive System B used fewer tokens than fixed four-step System B but scored slightly lower, by \Rs{equiv.2w.Badapt-B_t4.d} and \Rs{equiv.hq.Badapt-Bt4.d}, so equivalence could not be shown. Every adaptive run made exactly one model call per question.
+
+The adaptive rule thus behaves like the fixed budget it nearly always reaches, and its gains over a budget of two are those of a larger budget, bought with more tokens.
+
+\section{Cost}
+\label{sec:res-cost}
+\subsection{Per-Question Cost and Time}
+
+Tokens come from the main runs and end-to-end time from the sequential run on 100 questions (Table~\ref{tab:latency}).
+
+\input{generated/tables/latency}
+
+The systems differ in tokens by a factor of about four, but their end-to-end time is almost the same. The median was \Rd[2]{2w.l.A.wall_median}, \Rd[2]{2w.l.B.wall_median}, \Rd[2]{2w.l.C.wall_median} and \Rd[2]{2w.l.PCC.wall_median} seconds for A, B, C and PC-C. The work done outside the model call, that is, embedding, indexing, linking and edge scoring, took between \Rd[2]{2w.l.A.nonllm_mean} and \Rd[2]{2w.l.C.nonllm_mean} seconds on average.
+
+At a few hundred tokens, a call's time is dominated by fixed overhead, so the systems differ in model cost, not in speed.
+
+\subsection{Building and Updating the Graphs}
+Table~\ref{tab:construction} gives the one-time cost of each graph. Assembling the 2WikiMultiHopQA graph from the dataset's triples took \Rd[2]{costs.build2w.min} to \Rd[2]{costs.build2w.max} seconds over three runs and no model call, but this is the cost of assembling triples that already exist, not of building a graph from text. Extracting the HotpotQA graph cost \$\Rd[2]{costs.extract.usd} and \Ri{costs.extract.latency_sum} seconds of API time.
+
+\input{generated/tables/construction}
+
+Updating a graph batch by batch produced exactly the same graph as rebuilding it, for both datasets and after every batch (Table~\ref{tab:update}): identical nodes, edges and labels, and the same edge selected for all test questions. The build times in that table cover graph assembly alone and are within timing noise at this scale, so they do not separate the two methods. The saving lies in model calls: an extracted graph updated after each of the three batches needed \Ri{costs.update_calls.incremental} extraction calls in total, against \Ri{costs.update_calls.rebuild_each} for rebuilding it after every batch.
+
+\input{generated/tables/update}
+
+\subsection{When Does the Graph Pay for Itself?}
+
+The extraction's \Ri{costs.extract.tokens} tokens were set against System C's saving per question under several pricing assumptions (Table~\ref{tab:amortization}, Figure~\ref{fig:amortization}).
+
+\input{generated/tables/amortization}
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.62\linewidth]{amortization.pdf}
+	\caption{Cumulative tokens of System B and of System C (extraction plus queries) on HotpotQA, against the number of queries, at the per-query token counts of the main runs. The dashed line marks the break-even point.}
+	\label{fig:amortization}
+\end{figure}
+
+Against System B, the saving of \Rd[0]{costs.amort.C-B.saving} tokens per question repays the extraction after about \Ri{costs.amort.C-B.q_tokens} questions in tokens, or \Ri{costs.amort.C-B.q_usd} in dollars at the input price. The figure ranges from \Ri{costs.amort.C-B.q_usd_blend} to \Ri{costs.amort.C-B.q_usd_x2} under the other assumptions of Table~\ref{tab:amortization}. These prices are the list prices of gpt-4o-mini at its release \cite{openai2024gpt4omini}.
+
+Every one of these savings comes with lower accuracy: System C answered \Rd[3]{costs.amort.C-B.em_gap} fewer questions exactly than System B, and no configuration of System C matched System B. There is no break-even at equal accuracy; the figures say only how soon a cheaper but less accurate system recovers its graph's cost.

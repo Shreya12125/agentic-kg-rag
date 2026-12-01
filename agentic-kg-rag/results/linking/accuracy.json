@@ -1,0 +1,83 @@
+{
+  "2wiki sample [ner] vs all gold entity_ids": {
+    "questions": 1000,
+    "hit_rate": 0.486,
+    "precision": 0.6935483870967742,
+    "recall": 0.22928630024610336,
+    "empty_frontier": 0.348,
+    "mean_links_per_question": 0.806
+  },
+  "2wiki sample [ner] vs question-named gold": {
+    "questions": 1000,
+    "hit_rate": 0.483,
+    "precision": 0.6873449131513648,
+    "recall": 0.4043795620437956,
+    "empty_frontier": 0.348,
+    "mean_links_per_question": 0.806
+  },
+  "2wiki held-out [ner] vs all gold entity_ids": {
+    "questions": 1000,
+    "hit_rate": 0.498,
+    "precision": 0.71712158808933,
+    "recall": 0.23688524590163934,
+    "empty_frontier": 0.343,
+    "mean_links_per_question": 0.806
+  },
+  "2wiki held-out [ner] vs question-named gold": {
+    "questions": 1000,
+    "hit_rate": 0.494,
+    "precision": 0.7109181141439206,
+    "recall": 0.4158200290275762,
+    "empty_frontier": 0.343,
+    "mean_links_per_question": 0.806
+  },
+  "2wiki sample [extended] vs all gold entity_ids": {
+    "questions": 1000,
+    "hit_rate": 0.662,
+    "precision": 0.853515625,
+    "recall": 0.3584905660377358,
+    "empty_frontier": 0.245,
+    "mean_links_per_question": 1.024
+  },
+  "2wiki sample [extended] vs question-named gold": {
+    "questions": 1000,
+    "hit_rate": 0.616,
+    "precision": 0.796875,
+    "recall": 0.5956204379562043,
+    "empty_frontier": 0.245,
+    "mean_links_per_question": 1.024
+  },
+  "2wiki held-out [extended] vs all gold entity_ids": {
+    "questions": 1000,
+    "hit_rate": 0.665,
+    "precision": 0.8470254957507082,
+    "recall": 0.3676229508196721,
+    "empty_frontier": 0.236,
+    "mean_links_per_question": 1.059
+  },
+  "2wiki held-out [extended] vs question-named gold": {
+    "questions": 1000,
+    "hit_rate": 0.617,
+    "precision": 0.7903682719546742,
+    "recall": 0.6074020319303338,
+    "empty_frontier": 0.236,
+    "mean_links_per_question": 1.059
+  },
+  "hotpotqa supporting titles present as graph nodes": 0.921,
+  "hotpotqa sample [ner] vs supporting-title proxy": {
+    "questions": 1000,
+    "hit_rate": 0.48,
+    "precision": 0.3002597402597403,
+    "recall": 0.289,
+    "empty_frontier": 0.087,
+    "mean_links_per_question": 1.925
+  },
+  "hotpotqa sample [extended] vs supporting-title proxy": {
+    "questions": 1000,
+    "hit_rate": 0.559,
+    "precision": 0.35300101729399797,
+    "recall": 0.347,
+    "empty_frontier": 0.058,
+    "mean_links_per_question": 1.966
+  }
+}

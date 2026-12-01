@@ -1,0 +1,44 @@
+{
+  "construction": {
+    "llm_calls": 9828,
+    "tokens": 8222753,
+    "usd": 2.0231093999999996,
+    "api_seconds_sequential": 24139.619542937493
+  },
+  "per_query": {
+    "A": {
+      "tokens": 387.524,
+      "wall_s": 1.0998208994187881,
+      "em": 0.418
+    },
+    "B": {
+      "tokens": 777.275,
+      "wall_s": 1.1772768663396127,
+      "em": 0.474
+    },
+    "C": {
+      "tokens": 192.365,
+      "wall_s": 1.3114647770184091,
+      "em": 0.308
+    }
+  },
+  "versus": {
+    "A": {
+      "token_saving_per_query": 195.159,
+      "queries_to_repay_tokens": 42133.60900598999,
+      "queries_to_repay_usd": 69109.78228008957,
+      "wall_saving_per_query_s": -0.211643877599621,
+      "queries_to_repay_wall_clock": null,
+      "em_difference_c_minus_other": -0.10999999999999999
+    },
+    "B": {
+      "token_saving_per_query": 584.91,
+      "queries_to_repay_tokens": 14058.1508266229,
+      "queries_to_repay_usd": 23058.925304747736,
+      "wall_saving_per_query_s": -0.13418791067879643,
+      "queries_to_repay_wall_clock": null,
+      "em_difference_c_minus_other": -0.16599999999999998
+    }
+  },
+  "assumptions": "construction is the recorded\nextraction of the 9,828 sample passages (prompt and completion\ntokens priced separately); per-query tokens are priced at the input\nrate, since prompts are hundreds of tokens and answers a few, so the\nquery-side saving is if anything slightly understated; queries are\ndrawn from the same distribution as the evaluation sample; the graph\nis built once and not updated."
+}

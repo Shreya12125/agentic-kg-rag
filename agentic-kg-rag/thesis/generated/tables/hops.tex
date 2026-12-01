@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption[Hop-budget sweep on the 2WikiMultiHopQA evaluation sample]{Hop-budget sweep on the 2WikiMultiHopQA evaluation sample (unmasked graph, $k = 3$). C$\setminus$T is System C with graph traversal switched off. PC-C at a budget of one is identical to C, since path conditioning only affects hops after the first. Graph hops and dead-end walks are for plain C. Runs: B, C and C$\setminus$T are the October ablation runs, so the budget-two row holds the repeat runs of B and C, not the originals of Table~\ref{tab:main}; PC-C at budget two is the repeat run, and at three and four separate runs.}
+\label{tab:hops}
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+Budget & \multicolumn{2}{c}{B} & \multicolumn{2}{c}{C} & \multicolumn{2}{c}{C$\setminus$T} & \multicolumn{2}{c}{PC-C} & Graph & Dead-end \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+$T$ & EM & Tok. & EM & Tok. & EM & Tok. & EM & Tok. & hops & walks \\
+\midrule
+1 & 0.243 & 377 & 0.269 & 101 & 0.241 & 377 & -- & -- & 0.83 & 11\% \\
+2 & 0.276 & 666 & 0.355 & 154 & 0.271 & 666 & 0.508 & 157 & 1.03 & 75\% \\
+3 & 0.285 & 884 & 0.383 & 392 & 0.286 & 884 & 0.500 & 307 & 1.06 & 91\% \\
+4 & 0.303 & 949 & 0.404 & 642 & 0.298 & 949 & 0.486 & 581 & 1.07 & 93\% \\
+\bottomrule
+\end{tabular}
+\end{table}

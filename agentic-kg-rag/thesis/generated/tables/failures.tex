@@ -1,0 +1,35 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption[Failure cases with their traversal traces]{Failure cases with their traversal traces (path-conditioned scoring). Each case is the first question in sample order matching the stated pattern; answers are those stored from the actual runs.}
+\label{tab:failures}
+\begin{tabular}{clp{0.52\linewidth}rl}
+\toprule
+Hop & Scored against & Candidate edge & Score & Decision \\
+\midrule
+\multicolumn{5}{p{0.95\linewidth}}{\textit{(a) Chain only partly in the training-split graph; PC-C wrong, B right.} ``Where did the director of film Things Behind The Sun study?'' Gold: UCLA School of Theater, Film and Television. Stored answers: A ``Not provided.''; B ``UCLA School of Theater, Film and Television''; C ``Not provided.''; PC-C ``UCLA School of Theater, Film and Television''; C (training-split graph) ``Not provided.''; PC-C (training-split graph) ``Not provided.''.} \\
+1 & question & Things Behind the Sun's director is Allison Anders. & 0.634 & advance \\
+ &  & Allison Anders's award received is MacArthur Fellowship. & 0.149 &  \\
+ &  & Allison Anders's country of citizenship is American. & 0.004 &  \\
+2 & question + path & Allison Anders's award received is MacArthur Fellowship. & 0.423 & dead end ($<0.45$) \\
+ &  & Allison Anders's country of citizenship is American. & 0.313 &  \\
+\midrule
+\multicolumn{5}{p{0.95\linewidth}}{\textit{(b) PC-C answers that the information is unavailable (training-split graph).} ``What is the date of death of Philibert I, Duke Of Savoy's mother?'' Gold: 23 August 1478. Stored answers: A ``Not provided''; B ``23 August 1478''; C ``Yolande of Valois''; PC-C ``Yolande of Valois''; C (training-split graph) ``Unknown''; PC-C (training-split graph) ``Unknown''.} \\
+1 & question & Philibert I, Duke of Savoy's spouse is Bianca Maria Sforza. & 0.594 & advance \\
+2 & question + path & Bianca Maria Sforza's father is Galeazzo Maria Sforza. & 0.492 & advance \\
+ &  & Bianca Maria Sforza's place of birth is Milan. & 0.442 &  \\
+\midrule
+\multicolumn{5}{p{0.95\linewidth}}{\textit{(c) Path conditioning advances to a wrong second edge (unmasked graph).} ``When did Joanna Of Aragon, Countess Of Foix's mother die?'' Gold: 23 October 1378. Stored answers: A ``September 1407''; B ``September 1407''; C ``Not provided.''; PC-C ``Not provided.''; C (training-split graph) ``Martha of Armagnac, September 1407''; PC-C (training-split graph) ``Martha of Armagnac, September 1407''.} \\
+1 & question & Joanna of Aragon, Countess of Foix's mother is Martha of Armagnac. & 0.812 & advance \\
+ &  & Martha of Armagnac's spouse is John I of Aragon. & 0.420 &  \\
+2 & question + path & Martha of Armagnac's spouse is John I of Aragon. & 0.539 & advance \\
+\midrule
+\multicolumn{5}{p{0.95\linewidth}}{\textit{(d) HotpotQA bridge question; C wrong, B right (extracted graph, learned linker).} ``Ken Pruitt  was a Republican member of an upper house of the legislature with how many members ?'' Gold: 40 members. Stored answers: A ``20 members''; B ``40 members''; C ``Senate''; PC-C ``Senate''.} \\
+1 & question & Ken Pruitt's representative of is 28th District. & 0.749 & advance \\
+ &  & Ken Pruitt's previously member of is Florida House of Representatives. & 0.744 &  \\
+ &  & Ken Pruitt's occupation is politician. & 0.721 &  \\
+ & & \textit{\ldots{} 12 more} & & \\
+2 & question + path & \multicolumn{2}{l}{no outgoing edge} & dead end \\
+\bottomrule
+\end{tabular}
+\end{table}

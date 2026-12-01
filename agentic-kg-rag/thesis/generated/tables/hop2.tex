@@ -1,0 +1,24 @@
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption[Second hop examined offline from the gold bridge entity]{Second hop examined offline from the gold bridge entity, scoring each outgoing edge against the bare question (Q) or against the question followed by the verbalised gold first edge (Q+P). Chain questions are the compositional and inference questions. The held-out questions are disjoint from the evaluation sample. No language model is involved.}
+\label{tab:hop2}
+\begin{tabular}{lrrrr}
+\toprule
+ & \multicolumn{2}{c}{Evaluation sample} & \multicolumn{2}{c}{Held-out set} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+ & Q & Q+P & Q & Q+P \\
+\midrule
+Chain questions & 556 & 556 & 533 & 533 \\
+\quad with any outgoing edge & 524 & 524 & 511 & 511 \\
+\quad with more than one outgoing edge & 332 & 332 & 332 & 332 \\
+Correct edge ranked first (any) & 422 & 422 & 413 & 404 \\
+Correct edge ranked first (more than one edge) & 246 & 246 & 250 & 241 \\
+Dead ends (best score below 0.45) & 313 & 71 & 295 & 44 \\
+\quad of which correct edge ranked first & 256 & 52 & 259 & 35 \\
+Hops that advanced & 211 & 453 & 216 & 467 \\
+\quad of which correct & 166 & 370 & 154 & 369 \\
+Precision of advancing hops & 78.7\% & 81.7\% & 71.3\% & 79.0\% \\
+\bottomrule
+\end{tabular}
+\end{table}

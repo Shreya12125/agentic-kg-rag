@@ -1,0 +1,207 @@
+\label{chap.5}
+This chapter describes how the problem of Chapter~\ref{chap.4} was put into practice. Table~\ref{tab:hyper} lists every setting shared by the runs.
+
+\input{generated/tables/hyper}
+
+\section{Datasets}
+\label{sec:datasets}
+\subsection{2WikiMultiHopQA}
+2WikiMultiHopQA \cite{ho2020twowiki} is built from Wikipedia and Wikidata, and the release with Wikidata identifiers (QIDs) was used. Besides its ten passages and type label, each record carries the gold reasoning chain as text triples (\texttt{evidences}), the same chain with QIDs (\texttt{evidences\_\allowbreak id}), and the QIDs of the question's entities (\texttt{entity\_\allowbreak ids}).
+
+The evaluation sample is \Ri{2w.s.A.n} questions drawn at random from the \Ri{data.2w.dev}-question validation split with seed 42; the test split has no answers. The held-out set of \Ri{2w.h.A.n} questions was drawn with seed 7 from the remaining questions, so the two sets share no question (Table~\ref{tab:datasets}). In \Rp{derived.two_triple_pct} of the sampled questions the gold chain has exactly two triples. Compositional and inference questions are all two-hop, while bridge-comparison questions need \Ri{derived.bc_pathlen_min} or \Ri{derived.bc_pathlen_max} triples.
+
+\input{generated/tables/datasets}
+
+Two properties of this data matter. First, \texttt{evidences\_\allowbreak id} is empty whenever a triple of the chain does not resolve to two entities, usually because a compared value is a literal such as a date. This holds for \Ri{data.2w.empty_evid.comparison} of the \Ri{data.2w.types.s.comparison} comparison and \Ri{data.2w.empty_evid.bridge_comparison} of the \Ri{data.2w.types.s.bridge_comparison} bridge-comparison questions in the sample. Second, \texttt{entity\_\allowbreak ids} also contains the bridge entity of a chain, which a system is supposed to discover; its effect is measured in Chapter~\ref{chap.7}.
+
+\subsection{HotpotQA}
+HotpotQA \cite{yang2018hotpotqa} was used in its distractor setting. The validation split was taken from a mirror on the Hugging Face Hub, pinned to a fixed revision and checked against its SHA-256 hash. It has \Ri{data.hq.dev} questions, each with two supporting passages, and ships no identifiers, triples, seed entities or answer aliases. The sample was drawn with seed 42, and \Ri{data.hq.ten_passages} of its questions have exactly ten passages.
+
+\subsection{The Distractor Setting}
+Answering from ten given passages is much easier than retrieving from all of Wikipedia. On the first 50 questions of each sample, the top-ranked passage was a supporting one for \Ri{data.2w.retrieval_top1} on 2WikiMultiHopQA and \Ri{data.hq.retrieval_top1} on HotpotQA, and a supporting passage was in the top three for \Ri{data.2w.retrieval_top3} and \Ri{data.hq.retrieval_top3}. Finding a relevant passage is therefore rarely the problem; the systems differ mainly in whether they gather the second fact and how they present the evidence.
+
+\section{Knowledge Graph from Gold Triples}
+\label{sec:kg-2wiki}
+\subsection{Construction}
+The 2WikiMultiHopQA graph was assembled from the \texttt{evidences\_\allowbreak id} triples. A node is a QID labelled with one of its observed names, and an edge is a triple. If the graph held only each question's own chain, an entity reached during a walk would usually have a single outgoing edge, its correct next hop, and choosing the best edge would amount to reading the answer key. This is called the oracle trap here. To avoid it, the triples of many questions were pooled, so that an entity typically has several outgoing facts and the correct one has to be chosen by scoring.
+
+The validation split alone gave too little choice: only \Rp[0]{derived.kg.dev.present_share} of the sample's seed entities were in that graph, and only \Ri{data.2w.kg.dev.multi} had more than one outgoing edge. The chains of the \Ri{data.2w.train_records} training questions were therefore added, which raised seed coverage to \Rp[0]{derived.kg.devtrain.present_share} and the seeds with a choice of edge to \Ri{data.2w.kg.devtrain.multi}, while the mean out-degree barely changed (\Rd[2]{data.2w.kg.dev.outdeg_nonzero} to \Rd[2]{data.2w.kg.devtrain.outdeg_nonzero}).
+
+Records with an empty \texttt{evidences\_\allowbreak id} (\Ri{costs.build2w.skipped_len} of \Ri{costs.build2w.records}) and triples with a literal subject or object (\Ri{costs.build2w.skipped_lit}) were skipped, and identical triples were collapsed into one edge. Table~\ref{tab:graphs} gives the graph sizes.
+
+\input{generated/tables/graphs}
+
+\subsection{The Three Graph Settings}
+Pooling avoids the oracle trap for a single question, but since the validation split was pooled, every evaluation question's own chain is in the graph by construction. For this reason the graph is used in the three settings of Section~\ref{sec:graph-settings}.
+
+For the masked setting, the set of questions contributing each edge was recorded, using the same filters and edge key (subject QID, relation, object QID) as the builder. During a walk for question $q$, a candidate edge whose only contributor is $q$ is skipped. The gold chain decides only which edges to hide, never which remaining edge to choose. The training-split setting builds the graph from the training split alone (last 2WikiMultiHopQA row of Table~\ref{tab:graphs}).
+
+\section{Knowledge Graph by Language-Model Extraction}
+\label{sec:kg-hotpot}
+For HotpotQA the graph had to be extracted from the passages (Figure~\ref{fig:kg-pipeline}). The corpus was the union of the sample's passages, deduplicated by title and text, giving \Ri{data.hq.unique_passages} passages with \Ri{data.hq.unique_titles} distinct titles.
+
+\begin{figure}[htbp]
+	\centering
+	\begin{tikzpicture}[node distance=0.55cm and 0.55cm, box/.style={draw, rounded corners, align=center, font=\footnotesize, minimum height=0.9cm, text width=2.35cm}, arr/.style={-{Stealth[length=2mm]}}]
+		\node[box] (p) {Passages of the sample\\(deduplicated)};
+		\node[box, right=of p] (x) {gpt-4o-mini:\\triples as JSON};
+		\node[box, right=of x] (c) {Normalise names\\(exact match)};
+		\node[box, right=of c] (g) {Directed\\multigraph};
+		\node[box, below=of x] (pv) {Prompt revised\\on 50 pilot passages};
+		\node[box, below=of g] (v) {Manual check\\of 50 edges};
+		\draw[arr] (p) -- (x); \draw[arr] (x) -- (c); \draw[arr] (c) -- (g); \draw[arr] (pv) -- (x); \draw[arr] (g) -- (v);
+	\end{tikzpicture}
+	\caption{Construction of the HotpotQA knowledge graph. Each passage is sent to the language model once; the model sees only the title and text of the passage and never whether it supports any question. Names are merged only when their normalised forms are identical.}
+	\label{fig:kg-pipeline}
+\end{figure}
+
+\subsection{Extraction}
+Each passage was sent once to gpt-4o-mini at temperature zero, with a prompt asking for (subject, relation, object) triples as JSON. The prompt sees only the title and text of the passage, never whether it supports a question, so the graph cannot encode which facts are gold.
+
+The prompt was revised twice on 50 pilot passages. The first version produced relations such as \enquote{on} and \enquote{is} and subjects such as \enquote{The series}, which after normalisation would have become a false hub joining unrelated facts. The final version asks for named-entity subjects, short attribute-style relations and an explicit direction for every fact (Table~\ref{tab:prompts}; prompt in Appendix~\ref{app:prompts}).
+
+\input{generated/tables/prompts}
+
+\subsection{Merging Entities}
+A conservative merging policy was chosen: names are normalised (Unicode normalisation, lower case, punctuation and a leading article removed, whitespace collapsed), and two mentions are merged only if their normalised forms are identical, without coreference or fuzzy merging, as documented for GraphRAG \cite{edge2024graphrag}. Aggressive merging would join different entities that share a name; the cost of the conservative policy, true duplicates kept apart, was measured. Dates and quantities were kept as nodes, since they are often the answer, but cannot act as hubs: the \Ri{data.hq.kg.numeric_nodes} purely numeric nodes have \Ri{data.hq.kg.numeric_out_edges} outgoing edges between them.
+
+\subsection{Cost, Size and Quality}
+The extraction made \Ri{costs.extract.calls} calls with \Ri{costs.extract.prompt} prompt and \Ri{costs.extract.completion} completion tokens, \$\Rd[2]{costs.extract.usd} at list price (\$\Rd[2]{costs.extract.usd_with_pilots} with the pilots), and \Ri{costs.extract.latency_sum} seconds of summed latency. \Ri{costs.extract.truncated} completions were truncated and \Ri{costs.extract.parse_error} could not be parsed. The graph has \Ri{data.hq.kg.nodes} nodes and \Ri{data.hq.kg.edges} edges and its assembly from the stored extractions took \Rd[2]{costs.buildhq.seconds} seconds in a single run.
+
+A random sample of \Ri{misc.verify.correct.n} edges (seed 42) was judged by a team member against the source passages (Appendix~\ref{app:annotation}): is the fact stated, does a node merge different things, and is a separate node the same thing? \Ri{misc.verify.correct.k} of the \Ri{misc.verify.correct.n} edges were stated by their passage (\Rp[0]{derived.verify.correct_share}, Wilson 95\% interval \Rpci{misc.verify.correct}), \Ri{misc.verify.false_merge.k} involved a false merge and \Ri{misc.verify.missed_merge.k} involved missed merges (Table~\ref{tab:verify}). The conservative policy thus trades rare false merges for more frequent missed ones, the safer error for a walk.
+
+\input{generated/tables/verify}
+
+Connectivity was measured with the titles of each question's two supporting passages standing in for its seed entities; \Ri{data.hq.kg.seeds_present} of the \Ri{data.hq.kg.seeds} titles are nodes. The two supporting passages of a bridge question are joined by a direct edge for \Ri{data.hq.link.bridge} of the \Ri{data.hq.link.n_bridge} bridge questions, \Rp{derived.hq.link.bridge_share} (Wilson 95\% interval \Rpci{data.hq.link.bridge_ci}). A looser rule that also counts a node whose name contains the other title gives \Rp{derived.hq.link.loose_bridge_share}, but it also links \Rp{derived.hq.link.loose_comparison_share} of comparison questions, whose entities should never be linked. The difference of \Rd[1]{derived.hq.link.loose_minus_strict_pts} points is therefore only an upper bound on what conservative merging costs in connectivity.
+
+\section{The Three Systems}
+\label{sec:systems}
+The three systems share everything except the actions available to them (Figure~\ref{fig:systems}).
+
+\begin{figure}[htbp]
+	\centering
+	\begin{tikzpicture}[box/.style={draw, rounded corners, align=center, font=\scriptsize, minimum height=0.65cm, minimum width=1.55cm}, dec/.style={draw, diamond, aspect=2.2, inner sep=1pt, align=center, font=\scriptsize}, arr/.style={-{Stealth[length=1.6mm]}}, back/.style={-{Stealth[length=1.6mm]}, densely dashed}, lab/.style={font=\footnotesize\bfseries}, el/.style={font=\tiny, inner sep=1.5pt}]
+		% System A
+		\node[lab] at (0, 0) {System A};
+		\node[box] (aq) at (0, -0.8) {Question};
+		\node[box] (ar) at (0, -2.6) {Retrieve top $k$};
+		\node[box] (ag) at (0, -4.4) {Generate (1 call)};
+		\draw[arr] (aq) -- (ar); \draw[arr] (ar) -- (ag);
+		% System B
+		\node[lab] at (4.4, 0) {System B};
+		\node[box] (bq) at (4.4, -0.8) {Question};
+		\node[dec] (brt) at (4.4, -2.3) {Router};
+		\node[box] (bret) at (3.0, -4.4) {Retrieve\\(reformulated)};
+		\node[box] (bg) at (5.8, -4.4) {Generate (1 call)};
+		\draw[arr] (bq) -- (brt);
+		\draw[arr] (brt.south west) -- node[el, left, pos=0.45] {$t < T_B$} (bret.north);
+		\draw[arr] (brt.south east) -- node[el, right, pos=0.45] {$t = T_B$} (bg.north);
+		\draw[back] (bret.south) -- (3.0, -5.3) -- (1.9, -5.3) |- (brt.west);
+		% System C
+		\node[lab] at (11.0, 0) {System C};
+		\node[box] (cq) at (11.0, -0.8) {Question};
+		\node[box] (cl) at (11.0, -1.75) {Entity linking};
+		\node[dec] (crt) at (11.0, -2.9) {Router};
+		\node[box] (cret) at (8.6, -4.6) {Retrieve};
+		\node[box] (ctr) at (11.0, -4.6) {Traverse};
+		\node[box] (cg) at (13.4, -4.6) {Generate (1 call)};
+		\draw[arr] (cq) -- (cl); \draw[arr] (cl) -- (crt);
+		\draw[arr] (crt.south west) -- node[el, above left, pos=0.5] {otherwise} (cret.north);
+		\draw[arr] (crt.south) -- node[el, right, pos=0.5] {progress} (ctr.north);
+		\draw[arr] (crt.south east) -- node[el, above right, pos=0.5] {$t = T_C$} (cg.north);
+		\draw[back] (ctr.south) -- (11.0, -5.5) -- (7.5, -5.5) |- (crt.west);
+		\draw[densely dashed] (cret.south) -- (8.6, -5.5);
+	\end{tikzpicture}
+	\caption{Control flow of the three systems. Each makes exactly one call to the language model, at the Generate step. The routers of B and C are fixed rules, not model calls; $t$ counts the steps taken, and the step budget ($T_B$, $T_C$) forces Generate when it is reached. System C traverses while it has a frontier and its last step made progress, and retrieves otherwise. After every Retrieve or Traverse step, control returns to the router (dashed).}
+	\label{fig:systems}
+\end{figure}
+
+\subsection{Shared Components}
+One encoder, all-MiniLM-L6-v2 \cite{reimers2019sbert, minilm_model}, is used for every embedding: retrieval, edge scoring and entity linking. For each question a flat FAISS index \cite{johnson2019faiss} over its ten passages makes every search exact.
+
+Every system answers through the same generation step, gpt-4o-mini at temperature zero with the same prompt (Appendix~\ref{app:prompts}), which asks for the shortest possible answer, since exact match would score a correct but wordy answer as wrong. Rate-limit waits are excluded from the recorded latency. The model version, logged for every question of the later runs, was gpt-4o-mini-2024-07-18 throughout. The control flow of Systems B and C was built with LangGraph \cite{langgraph} as a small state machine holding the question, the context, the frontier and counts of steps, calls and tokens.
+
+\subsection{System A: Single Retrieval}
+System A embeds the question, retrieves the top $k = 3$ passages and generates. It was built first, to show that the retrieval and generation stack works before any looping was added.
+
+\subsection{System B: Iterative Retrieval}
+System B retrieves more than once, reformulating the query without the model: first the question, then the question followed by all text retrieved so far. Since on ten passages this query tends to bring back the same passages, each step keeps the top $k = 3$ passages not already gathered. The router retrieves $T_B = 2$ times and then answers; two steps were chosen because \Rp{derived.two_triple_pct} of the sampled gold chains have two triples.
+
+\subsection{System C: Retrieval and Graph Traversal}
+System C has everything System B has, and in addition it can walk the graph. Algorithm~\ref{alg:systemc} summarises one run.
+
+\begin{algorithm}[htbp]
+	\caption{One run of System C}
+	\label{alg:systemc}
+	\begin{algorithmic}[1]
+		\Require question $q$, passages $\mathcal{D}_q$, graph $\mathcal{G}$, budget $T_C$, threshold $\theta$
+		\State $\mathcal{F} \gets \textsc{Link}(q)$; \quad $C \gets [\,]$; \quad $P \gets [\,]$; \quad $\textit{progress} \gets \text{true}$
+		\For{$t = 1, \dots, T_C$}
+			\If{$\mathcal{F} \neq \emptyset$ \textbf{and} \textit{progress}}
+				\State $q_h \gets q$ \textbf{if} plain scoring \textbf{else} $q \oplus P$ \Comment{Equation~\ref{eq:path-cond}}
+				\State $(s, r, o) \gets \arg\max_{e \in \mathrm{out}(\mathcal{F})} \cos(\mathbf{e}(q_h), \mathbf{e}(\mathrm{verb}(e)))$
+				\If{score $< \theta$ \textbf{or} $\mathrm{out}(\mathcal{F}) = \emptyset$}
+					\State $\textit{progress} \gets \text{false}$ \Comment{dead end}
+				\Else
+					\State $\mathcal{F} \gets \{o\}$; append $\mathrm{verb}(s, r, o)$ to $C$ and to $P$
+				\EndIf
+			\Else
+				\State append the top $k$ new passages for the reformulated query to $C$
+			\EndIf
+		\EndFor
+		\State \Return $g(q, C)$ \Comment{the single model call}
+	\end{algorithmic}
+\end{algorithm}
+
+\paragraph{Entity linking.} On 2WikiMultiHopQA, spaCy's recogniser \cite{honnibal2020spacy} checks that the question mentions an entity, and the frontier is then seeded with the question's gold \texttt{entity\_\allowbreak ids}, following the usual KGQA convention of a given starting entity \cite{zhang2018metaqa, sun2024tog}. Systems A and B receive no equivalent information, an asymmetry in System C's favour. Section~\ref{sec:linker} describes a linker without gold identifiers, required for HotpotQA.
+
+\paragraph{Graph traversal.} A step writes every outgoing edge of the frontier as a sentence (Equation~\ref{eq:edge-score}), embeds the sentences and the scoring query, and selects the highest cosine, with no model call. The Wikidata relation names (\emph{father}, \emph{employer}) read close enough to English for the template to work.
+
+\paragraph{The dead-end threshold.} A best score below $\theta = 0.45$ is a dead end. The threshold was chosen on the evaluation sample before path conditioning existed. On the \Ri{offline.thr.checked_first_hop_with_1_out-edge} sampled questions whose first gold hop starts from an entity with more than one outgoing edge, the top-scoring edge was correct in \Rp{offline.thr.argmax_accuracy} of cases. The score did not separate right from wrong picks (mean \Rd{offline.thr.mean_best_score_when_correct} against \Rd{offline.thr.mean_best_score_when_wrong}), but it mostly separated plausible candidates from noise: over \Ri{offline.thr.broad_noise_n_pairs} pairs of a question with another question's first gold triple, the 99th percentile was \Rd[2]{offline.thr.broad_noise_99th_pct} and the maximum \Rd[2]{offline.thr.broad_noise_max}, while the lowest correct best score was \Rd[2]{offline.thr.min_best_score_among_correct_picks}. $\theta$ is thus a tuned operating point between overlapping distributions, and its sensitivity is reported in Chapter~\ref{chap.7}.
+
+\paragraph{Routing.} If the budget is used up, the router answers; otherwise it traverses if there is a frontier and the last traversal made progress, and retrieves if not, so that a reported dead end is not retried. Every step counts towards $T_C = 2$. An outer backstop of four steps and three calls was never reached in any reported run.
+
+\section{Path-Conditioned Traversal}
+\label{sec:pathcond}
+\subsection{The Second-Hop Failure}
+The budget experiments of Chapter~\ref{chap.7} showed that the walk almost never went beyond one graph hop: at a budget of two, \Rp[0]{2w.s.C_t2.dead_end_rate} of walks reached a dead end, with \Rd[2]{2w.s.C_t2.graph_hops} graph hops on average.
+
+To find the reason, the second hop was examined offline, without any model call, on the \Ri{offline.hop2.s.q.chain_questions} compositional and inference questions of the sample. For each, every outgoing edge of the gold bridge entity, the entity a correct first hop reaches, was scored (Table~\ref{tab:hop2}, first column). Among the \Ri{offline.hop2.s.q.genuine_choice_1_candidate} questions whose bridge entity has more than one outgoing edge, the top-scoring edge was the gold second edge in \Ri{offline.hop2.s.q.genuine_choice_correct_ranked_first} (\Rp{derived.hop2.s.q.genuine_share}); \Ri{derived.hop2.s.single_candidate} further questions had a single candidate. But \Ri{offline.hop2.s.q.dead_ends_below_0.45} of the \Ri{offline.hop2.s.q.with_any_outgoing_edge} second hops scored below the threshold, and in \Ri{offline.hop2.s.q.dead_ends_correct_ranked_first} of those the chosen edge would have been correct. The threshold was rejecting correct second hops.
+
+\input{generated/tables/hop2}
+
+The threshold was set on first hops, where a correct edge names the question's own entity. A correct second edge describes an entity the question never mentions: for the Men With Brooms question it is \enquote{Paul Gross's place of birth is Calgary.}, which has low similarity to the question although it is exactly the fact needed. Figure~\ref{fig:hop2} shows that, scored against the bare question, correct second edges fall mostly below the threshold.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=\linewidth]{hop2_scores.pdf}
+	\caption{Cosine similarity of the correct second edge to the scoring query, for the chain questions whose bridge entity has the correct edge among its outgoing edges, on the evaluation sample and the held-out set. Scored against the bare question (filled), most correct edges fall below the dead-end threshold of 0.45 (dashed); scored against the question followed by the first edge (outline), most clear it. The first edge used here is the gold first edge.}
+	\label{fig:hop2}
+\end{figure}
+
+\subsection{The Change}
+The change scores every hop after the first against the question together with the path that led to it (Equation~\ref{eq:path-cond}); the first hop and $\theta = 0.45$ are unchanged. In the example, the second-hop query becomes \enquote{What is the place of birth of the composer of film Men With Brooms? Men with Brooms's composer is Paul Gross.}, which names Paul Gross. The walk's state keeps the sentences of the edges taken, and the only cost is one extra encoder pass per step, with no model call.
+
+\subsection{Offline Validation}
+Repeated with path-conditioned scoring (Table~\ref{tab:hop2}, second column), correct second hops rose from \Ri{offline.hop2.s.q.advanced_correct} to \Ri{offline.hop2.s.c.advanced_correct}, a factor of \Rd[1]{derived.hop2.s.correct_ratio}, and dead ends fell from \Ri{offline.hop2.s.q.dead_ends_below_0.45} to \Ri{offline.hop2.s.c.dead_ends_below_0.45}. The ranking was unchanged on the sample, so the gain comes from letting correct hops through the threshold, and the precision of advancing hops also rose, from \Rp{offline.hop2.s.q.precision_of_advancing_hops} to \Rp{offline.hop2.s.c.precision_of_advancing_hops}.
+
+Since the change was designed on the evaluation sample, the test was repeated on the \Ri{offline.hop2.h.q.chain_questions} chain questions of the held-out set. Correct second hops rose from \Ri{offline.hop2.h.q.advanced_correct} to \Ri{offline.hop2.h.c.advanced_correct}, dead ends fell from \Ri{offline.hop2.h.q.dead_ends_below_0.45} to \Ri{offline.hop2.h.c.dead_ends_below_0.45}, and precision rose from \Rp{offline.hop2.h.q.precision_of_advancing_hops} to \Rp{offline.hop2.h.c.precision_of_advancing_hops}, while ranking became slightly worse (\Ri{offline.hop2.h.c.genuine_choice_correct_ranked_first} rather than \Ri{offline.hop2.h.q.genuine_choice_correct_ranked_first} ranked first). This test starts from the gold bridge entity and conditions on the gold first edge, so it measures path conditioning under a correct first hop; the end-to-end effect, including wrong first hops, is reported in Chapter~\ref{chap.7}.
+
+\subsection{Source Passages for Traversed Edges}
+An optional variant adds, when an edge is taken, the question's own passage naming its subject or object (on HotpotQA, the passage it was extracted from) to the context, since a model answers better from a triple with its source text \cite{han2025ragvsgraphrag}. Only the question's own ten passages are used, as for Systems A and B.
+
+\section{Entity Linking without Gold Identifiers}
+\label{sec:linker}
+HotpotQA has no gold identifiers, so a linker was built from the question text alone. Candidate nodes are found by fuzzy matching each mention against node labels (rapidfuzz token-sort ratio, up to ten labels scoring at least 85), and each candidate is described by up to fifteen of its edges as sentences; the candidate whose description is closest to the question is chosen, so that namesakes are told apart by what the graph knows about them.
+
+Since spaCy's small model often cut title-like names badly, its entities are pooled with runs of capitalised words, split on \enquote{or} and stripped of possessive endings. These rules were written after looking at sample failures, so they were also checked on the held-out set. The linker never reads a gold label, but on 2WikiMultiHopQA its candidate descriptions come from a graph that, unmasked, contains the question's chain.
+
+\section{Adaptive Stopping}
+\label{sec:adaptive}
+A model-free stopping rule was tested for Systems B and C: after every retrieval step, the walk continues only if the cosine between the question and the best new passage is at least $\tau$, up to four steps, and System C also continues while its walk advances. $\tau$ was calibrated per dataset on the held-out questions by replaying System B's retrieval for four steps, labelling each later step by whether its best new passage was supporting, and maximising Youden's $J$ \cite{youden1950index}. This gave $\tau = \Rd{misc.adaptive_thr.2wikimultihopqa.tau}$ for 2WikiMultiHopQA and $\tau = \Rd{misc.adaptive_thr.hotpotqa.tau}$ for HotpotQA. $\tau$ plays no part in the held-out runs of Systems C and PC-C.
+
+\section{Cost Accounting}
+\label{sec:cost}
+Every system makes exactly one language-model call per question, the final generation; reformulation, routing, edge scoring and stopping use no model. If they did, every step would cost an extra call and the comparison would partly measure routing overhead rather than retrieval strategy. Model cost therefore differs only through the tokens of that call, and the call count was checked to be one for every question of every run.
+
+Per question, the harness records the tokens of the call, the time inside the call and, for the later runs, the end-to-end time including embedding, indexing, linking and edge scoring. The encoder's own computation and the graph's memory are not included. The one-time cost of each graph was measured separately. To compare updating with rebuilding, each graph's source data was split into three sequential batches; after each batch the previous graph was extended with the new batch, a fresh graph was built from all batches so far, and the two were compared on nodes, edges, labels and the edge traversal selects for \Ri{costs.update_equiv.0.traversal_questions} test questions.

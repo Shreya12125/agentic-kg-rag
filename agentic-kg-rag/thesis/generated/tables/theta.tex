@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption[Sensitivity to the dead-end threshold $\theta$ on the 2WikiMultiHopQA evaluation sample (unmasked graph)]{Sensitivity to the dead-end threshold $\theta$ on the 2WikiMultiHopQA evaluation sample (unmasked graph). The reported configuration uses $\theta = 0.45$; the sweep was run afterwards and was not used to choose $\theta$. Runs: C at 0.45 is the October repeat run of C and PC-C at 0.45 the repeat run of PC-C (Table~\ref{tab:noise}); the other values are separate runs of the sweep. B is the October repeat run of B, not the original of Table~\ref{tab:main}; no run of B was made with the sweep code itself. Differences are paired (same questions); intervals are 95\% bootstrap intervals (10{,}000 resamples, seed 42). $^{\dagger}$: interval includes zero.}
+\label{tab:theta}
+\begin{tabular}{lrrcccrr}
+\toprule
+$\theta$ & C & PC-C & PC-C $-$ C & C $-$ B & PC-C $-$ B & C dead ends & PC-C dead ends \\
+\midrule
+0.35 & 0.415 & 0.536 & \begin{tabular}[c]{@{}c@{}}$+$0.121\\ {\tiny [0.097, 0.146]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.139\\ {\tiny [0.101, 0.178]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.260\\ {\tiny [0.221, 0.299]}\end{tabular} & 64\% & 36\% \\
+0.40 & 0.383 & 0.516 & \begin{tabular}[c]{@{}c@{}}$+$0.133\\ {\tiny [0.108, 0.158]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.107\\ {\tiny [0.068, 0.145]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.240\\ {\tiny [0.200, 0.279]}\end{tabular} & 69\% & 43\% \\
+0.45 & 0.355 & 0.508 & \begin{tabular}[c]{@{}c@{}}$+$0.153\\ {\tiny [0.128, 0.179]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.079\\ {\tiny [0.041, 0.117]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.232\\ {\tiny [0.193, 0.272]}\end{tabular} & 75\% & 49\% \\
+0.50 & 0.330 & 0.459 & \begin{tabular}[c]{@{}c@{}}$+$0.129\\ {\tiny [0.105, 0.153]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.054\\ {\tiny [0.017, 0.091]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.183\\ {\tiny [0.145, 0.222]}\end{tabular} & 79\% & 58\% \\
+0.55 & 0.310 & 0.392 & \begin{tabular}[c]{@{}c@{}}$+$0.082\\ {\tiny [0.061, 0.105]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.034$^{\dagger}$\\ {\tiny [$-$0.001, 0.070]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.116\\ {\tiny [0.079, 0.154]}\end{tabular} & 82\% & 68\% \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,103 @@
+{
+  "commit": "9058180e1f94f4562ca25143550e73fcf08ae2d6",
+  "code_dirty": false,
+  "configs": {
+    "sample_C_masked": [
+      "sample",
+      "C",
+      {
+        "mask": true
+      }
+    ],
+    "sample_PCC_masked": [
+      "sample",
+      "C",
+      {
+        "mask": true,
+        "condition_on_path": true
+      }
+    ],
+    "sample_PCC_repeat": [
+      "sample",
+      "C",
+      {
+        "condition_on_path": true
+      }
+    ],
+    "heldout_A": [
+      "heldout",
+      "A",
+      {}
+    ],
+    "heldout_B": [
+      "heldout",
+      "B",
+      {}
+    ],
+    "heldout_C": [
+      "heldout",
+      "C",
+      {}
+    ],
+    "heldout_PCC": [
+      "heldout",
+      "C",
+      {
+        "condition_on_path": true
+      }
+    ],
+    "heldout_C_masked": [
+      "heldout",
+      "C",
+      {
+        "mask": true
+      }
+    ],
+    "heldout_PCC_masked": [
+      "heldout",
+      "C",
+      {
+        "mask": true,
+        "condition_on_path": true
+      }
+    ]
+  },
+  "frozen_config": {
+    "k": 3,
+    "target_hops_C": 2,
+    "target_retrievals_B": 2,
+    "max_hops": 4,
+    "max_calls": 3,
+    "dead_end_threshold": 0.45,
+    "triple_template": "{s}'s {r} is {o}.",
+    "model": "gpt-4o-mini",
+    "temperature": 0,
+    "prompt_sha256": "9382aa9c1c351a76e1f8e763e193dccced198d9a205729b5c5a2217c187aa37d"
+  },
+  "disjointness": {
+    "dev_pool": 12576,
+    "sample": 1000,
+    "held_out": 1000,
+    "overlap": 0,
+    "held_out_types": {
+      "compositional": 412,
+      "comparison": 247,
+      "bridge_comparison": 220,
+      "inference": 121
+    }
+  },
+  "model_versions": [
+    "gpt-4o-mini-2024-07-18"
+  ],
+  "rows": {
+    "sample_C_masked": 50,
+    "sample_PCC_masked": 50,
+    "sample_PCC_repeat": 50,
+    "heldout_A": 50,
+    "heldout_B": 50,
+    "heldout_C": 50,
+    "heldout_PCC": 50,
+    "heldout_C_masked": 50,
+    "heldout_PCC_masked": 50
+  }
+}

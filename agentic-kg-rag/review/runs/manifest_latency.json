@@ -1,0 +1,61 @@
+{
+  "commit": "22f2d5a41b44628a62a3557c2d45b98f90f44b0f",
+  "code_dirty": false,
+  "configs": {
+    "latency_A": [
+      "sample",
+      "A",
+      {}
+    ],
+    "latency_B": [
+      "sample",
+      "B",
+      {}
+    ],
+    "latency_C": [
+      "sample",
+      "C",
+      {}
+    ],
+    "latency_PCC": [
+      "sample",
+      "C",
+      {
+        "condition_on_path": true
+      }
+    ]
+  },
+  "frozen_config": {
+    "k": 3,
+    "target_hops_C": 2,
+    "target_retrievals_B": 2,
+    "max_hops": 4,
+    "max_calls": 3,
+    "dead_end_threshold": 0.45,
+    "triple_template": "{s}'s {r} is {o}.",
+    "model": "gpt-4o-mini",
+    "temperature": 0,
+    "prompt_sha256": "9382aa9c1c351a76e1f8e763e193dccced198d9a205729b5c5a2217c187aa37d"
+  },
+  "disjointness": {
+    "dev_pool": 12576,
+    "sample": 1000,
+    "held_out": 1000,
+    "overlap": 0,
+    "held_out_types": {
+      "compositional": 412,
+      "comparison": 247,
+      "bridge_comparison": 220,
+      "inference": 121
+    }
+  },
+  "model_versions": [
+    "gpt-4o-mini-2024-07-18"
+  ],
+  "rows": {
+    "latency_A": 100,
+    "latency_B": 100,
+    "latency_C": 100,
+    "latency_PCC": 100
+  }
+}

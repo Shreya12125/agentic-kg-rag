@@ -1,0 +1,31 @@
+{
+ "example": "fcc41df80bda11eba7f7acde48001122",
+ "failures": [
+  "36ecf33a0bde11eba7f7acde48001122",
+  "0729da3c0bde11eba7f7acde48001122",
+  "22a62e140bde11eba7f7acde48001122",
+  "5ae518655542993aec5ec139"
+ ],
+ "values": {
+  "fail_a": {
+   "n_candidates_hop1": 3,
+   "top1": 0.6342049241065979,
+   "spread_top3": 0.6301771812140942
+  },
+  "fail_b": {
+   "n_candidates_hop1": 1,
+   "top1": 0.5940406322479248,
+   "spread_top3": 0.0
+  },
+  "fail_c": {
+   "n_candidates_hop1": 2,
+   "top1": 0.8120228052139282,
+   "spread_top3": 0.3916873633861542
+  },
+  "fail_d": {
+   "n_candidates_hop1": 15,
+   "top1": 0.7488741278648376,
+   "spread_top3": 0.02795165777206421
+  }
+ }
+}

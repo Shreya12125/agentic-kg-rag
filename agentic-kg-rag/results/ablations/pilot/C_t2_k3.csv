@@ -1,0 +1,51 @@
+qid,system,benchmark,question_type,gold_answer,predicted_answer,predicted_answer_normalized,em,f1,llm_calls,total_tokens,latency_seconds,truncated,hops_used,graph_hops,dead_ends,wall_seconds
+91edc89c0bdc11eba7f7acde48001122,C_t2_k3,2wikimultihopqa,compositional,Cahiers du cinéma,Cahiers du cinéma,cahiers du cinéma,1,1.0,1,99,0.8806524160318077,False,2,2,0,0.9750731661915779
+cd80e22a08d711ebbd9aac1f6bf848b6,C_t2_k3,2wikimultihopqa,bridge_comparison,yes,Unknown,unknown,0,0.0,1,89,1.0072513329796493,False,2,1,1,1.0580239170230925
+ab94845c0baf11ebab90acde48001122,C_t2_k3,2wikimultihopqa,inference,Theuderic I,Theuderich I,theuderich i,0,0.5,1,820,0.8913593750912696,False,2,0,0,0.9762106670532376
+d347b6500bdb11eba7f7acde48001122,C_t2_k3,2wikimultihopqa,compositional,Austria,Norway,norway,0,0.0,1,81,0.8163305839989334,False,2,1,1,0.8918323339894414
+672e556408de11ebbd9eac1f6bf848b6,C_t2_k3,2wikimultihopqa,comparison,Friedrich Paschen,Friedrich Paschen,friedrich paschen,1,1.0,1,85,0.8516135830432177,False,2,1,1,0.9203170831315219
+396b04e7089911ebbd77ac1f6bf848b6,C_t2_k3,2wikimultihopqa,bridge_comparison,Blood Of The Losers,Blood Of The Losers,blood of losers,1,1.0,1,88,0.8462231250014156,False,2,1,1,0.9396195001900196
+f6e8ecc80bae11ebab90acde48001122,C_t2_k3,2wikimultihopqa,inference,Gruffudd Fychan II,Gruffudd Fychan II,gruffudd fychan ii,1,1.0,1,107,1.001051542116329,False,2,2,0,1.1731441668234766
+390da94e08a411ebbd7cac1f6bf848b6,C_t2_k3,2wikimultihopqa,bridge_comparison,Dokuz Dağın Efesi,Dokuz Dağın Efesi,dokuz dağın efesi,1,1.0,1,101,0.8534066251013428,False,2,1,1,1.0472454999107867
+01b2d6ae0bdd11eba7f7acde48001122,C_t2_k3,2wikimultihopqa,compositional,1027,Albert III,albert iii,0,0.0,1,90,0.9676903749350458,False,2,1,1,1.0328163329977542
+21eb30140bde11eba7f7acde48001122,C_t2_k3,2wikimultihopqa,compositional,Mount Holyoke College,Not provided.,not provided,0,0.0,1,91,0.9273280000779778,False,2,1,1,1.063436333090067
+8c6ba65608e511ebbda4ac1f6bf848b6,C_t2_k3,2wikimultihopqa,bridge_comparison,Bir Türk'E Gönül Verdim,Brutti Di Notte,brutti di notte,0,0.0,1,100,0.8246479160152376,False,2,1,1,0.894087916938588
+435eb4480baf11ebab90acde48001122,C_t2_k3,2wikimultihopqa,inference,Vladimir II Monomakh,Vladimir II Monomakh,vladimir ii monomakh,1,1.0,1,103,0.9198717498220503,False,2,2,0,1.0185425421223044
+2cc66d74089011ebbd72ac1f6bf848b6,C_t2_k3,2wikimultihopqa,bridge_comparison,Life Hits,It'S In The Air,its in air,0,0.0,1,88,1.3141639579553157,False,2,1,1,1.3798383329994977
+95f1b1b6087511ebbd67ac1f6bf848b6,C_t2_k3,2wikimultihopqa,bridge_comparison,Insaciable,Insaciable,insaciable,1,1.0,1,85,0.8579693329520524,False,2,1,1,1.0108011248521507
+fcc41df80bda11eba7f7acde48001122,C_t2_k3,2wikimultihopqa,compositional,Calgary,Not provided.,not provided,0,0.0,1,84,0.7655606658663601,False,2,1,1,0.919769249856472
+eec1dcfb08b911ebbd88ac1f6bf848b6,C_t2_k3,2wikimultihopqa,bridge_comparison,Battle Of Memories,Battle Of Memories,battle of memories,1,1.0,1,92,0.9830904160626233,False,2,1,1,1.0480762089136988
+d64d24180bd911eba7f7acde48001122,C_t2_k3,2wikimultihopqa,compositional,"Weston-super-Mare, Somerset",Not provided.,not provided,0,0.0,1,81,0.8377277920953929,False,2,1,1,0.913028665818274
+5d18eb8408e311ebbda4ac1f6bf848b6,C_t2_k3,2wikimultihopqa,bridge_comparison,Hanuman Patal Vijay,"Hanuman Patal Vijay, 1951",hanuman patal vijay 1951,0,0.8571428571428571,1,101,0.9354092499706894,False,2,1,1,1.0223325421102345
+8b16280408ce11ebbd94ac1f6bf848b6,C_t2_k3,2wikimultihopqa,comparison,yes,Unknown,unknown,0,0.0,1,91,0.8737490000203252,False,2,1,1,0.9564832078758627
+8dfa054a0bda11eba7f7acde48001122,C_t2_k3,2wikimultihopqa,compositional,28 November 1993,Not provided.,not provided,0,0.0,1,81,0.6906772910151631,False,2,1,1,0.776824374916032
+a7f5782a0bdb11eba7f7acde48001122,C_t2_k3,2wikimultihopqa,compositional,Dearborn,Dearborn,dearborn,1,1.0,1,84,0.9995719168800861,False,2,2,0,1.095355625031516
+9f500386089111ebbd73ac1f6bf848b6,C_t2_k3,2wikimultihopqa,bridge_comparison,Rolling In Money,Rolling In Money,rolling in money,1,1.0,1,96,0.8755603330209851,False,2,1,1,1.0017524589784443
+95561eb008e111ebbda2ac1f6bf848b6,C_t2_k3,2wikimultihopqa,bridge_comparison,Best Of The Best 3: No Turning Back,Best Of The Best 3: No Turning Back,best of best 3 no turning back,1,1.0,1,103,0.975849999813363,False,2,1,1,1.1575009170919657
+f8819f3308a011ebbd78ac1f6bf848b6,C_t2_k3,2wikimultihopqa,bridge_comparison,Her Luck In London,Her Luck In London,her luck in london,1,1.0,1,88,0.7088344160001725,False,2,1,1,0.781063917092979
+22a62e140bde11eba7f7acde48001122,C_t2_k3,2wikimultihopqa,compositional,23 October 1378,Not provided.,not provided,0,0.0,1,94,0.8715985000599176,False,2,1,1,0.9856922090984881
+f64d2f04086111ebbd5dac1f6bf848b6,C_t2_k3,2wikimultihopqa,bridge_comparison,Darwin'S Nightmare,Hell To Pay,hell to pay,0,0.0,1,89,0.8767212498933077,False,2,1,1,1.032232540892437
+fec1cc4a087911ebbd67ac1f6bf848b6,C_t2_k3,2wikimultihopqa,bridge_comparison,Así En El Cielo Como En La Tierra,Buck And The Preacher,buck and preacher,0,0.0,1,102,0.7575572500936687,False,2,1,1,0.85001116595231
+0729da3c0bde11eba7f7acde48001122,C_t2_k3,2wikimultihopqa,compositional,23 August 1478,Yolande of Valois,yolande of valois,0,0.0,1,98,0.9307572499383241,False,2,1,1,0.9869514170568436
+65a915cc0bda11eba7f7acde48001122,C_t2_k3,2wikimultihopqa,compositional,Hungarian,Transylvania,transylvania,0,0.0,1,1319,0.7900963330175728,False,2,0,0,0.8804107077885419
+77dc576a0bdd11eba7f7acde48001122,C_t2_k3,2wikimultihopqa,compositional,London,Not provided.,not provided,0,0.0,1,86,0.8535569170489907,False,2,1,1,0.9812030829489231
+d18d25fa084f11ebbd56ac1f6bf848b6,C_t2_k3,2wikimultihopqa,bridge_comparison,Twisted Mistress,Köpekler Adası,köpekler adası,0,0.0,1,94,0.9635064590256661,False,2,1,1,1.0459317080676556
+1a3535d20bdd11eba7f7acde48001122,C_t2_k3,2wikimultihopqa,compositional,Filmfare Award,N/A,na,0,0.0,1,84,0.8668432498816401,False,2,1,1,0.9321390828117728
+cab3205608d411ebbd98ac1f6bf848b6,C_t2_k3,2wikimultihopqa,comparison,Der Wixxer,"Der Wixxer, 2004",der wixxer 2004,0,0.8,1,381,0.808648832840845,False,2,0,1,0.861335291992873
+06df84220bda11eba7f7acde48001122,C_t2_k3,2wikimultihopqa,compositional,Weferlingen,Weferlingen,weferlingen,1,1.0,1,114,1.1454052079934627,False,2,2,0,1.3174457920249552
+36ecf33a0bde11eba7f7acde48001122,C_t2_k3,2wikimultihopqa,compositional,"UCLA School of Theater, Film and Television",Not provided.,not provided,0,0.0,1,80,0.9008141248486936,False,2,1,1,0.9967117919586599
+c2ccbd23087811ebbd67ac1f6bf848b6,C_t2_k3,2wikimultihopqa,comparison,no,Yes,yes,0,0.0,1,95,0.9831202498171479,False,2,1,1,1.1672703751828521
+ce9cda1608a111ebbd79ac1f6bf848b6,C_t2_k3,2wikimultihopqa,comparison,Vindhyarani,Vindhyarani,vindhyarani,1,1.0,1,84,0.7835224170703441,False,2,1,1,0.8752429999876767
+c4bdfbea08c911ebbd92ac1f6bf848b6,C_t2_k3,2wikimultihopqa,comparison,Ausaf Ali,"Mohammad Ausaf Ali, May 11, 1982",mohammad ausaf ali may 11 1982,0,0.5,1,350,0.9667377499863505,False,2,0,1,1.0382908747997135
+500cf3b40bda11eba7f7acde48001122,C_t2_k3,2wikimultihopqa,compositional,Torre Annunziata,Torre Annunziata,torre annunziata,1,1.0,1,108,0.933720082975924,False,2,2,0,1.021969832945615
+f0441dea0bd911eba7f7acde48001122,C_t2_k3,2wikimultihopqa,compositional,Luxembourgish,Luxembourg,luxembourg,0,0.0,1,79,0.7273031668737531,False,2,1,1,0.9094300831202418
+afc5b57c0bdd11eba7f7acde48001122,C_t2_k3,2wikimultihopqa,compositional,United States,Standing Rock Reservation,standing rock reservation,0,0.0,1,74,0.8403391670435667,False,2,1,1,1.0433947080746293
+e66957060baf11ebab90acde48001122,C_t2_k3,2wikimultihopqa,inference,"Karl Alexander, 5th Prince of Thurn and Taxis",Not provided.,not provided,0,0.0,1,89,0.8845987080130726,False,2,1,1,1.094292249996215
+e1d2c3a708af11ebbd83ac1f6bf848b6,C_t2_k3,2wikimultihopqa,bridge_comparison,Outlaw King,Outlaw King,outlaw king,1,1.0,1,84,0.8533942089416087,False,2,1,1,1.0472716249059886
+2e2fabfc095e11ebbdafac1f6bf848b6,C_t2_k3,2wikimultihopqa,comparison,Scandal At The Girls' School,"Dangerous Night, 2003",dangerous night 2003,0,0.0,1,207,0.7170376249123365,False,2,0,1,0.9052012080792338
+0d4b4cfc0bde11eba7f7acde48001122,C_t2_k3,2wikimultihopqa,compositional,American,United States,united states,0,0.0,1,82,0.7985874579753727,False,2,1,1,0.8840985000133514
+16915f740bdc11eba7f7acde48001122,C_t2_k3,2wikimultihopqa,compositional,Le Plessis-Bouchard,Unknown,unknown,0,0.0,1,88,0.8384348750114441,False,2,1,1,0.9130862499587238
+7cb81afc0bd911eba7f7acde48001122,C_t2_k3,2wikimultihopqa,compositional,New York,Not provided.,not provided,0,0.0,1,90,0.8352781250141561,False,2,1,1,0.9267332919407636
+ff2926840bd911eba7f7acde48001122,C_t2_k3,2wikimultihopqa,compositional,Yuen Siu-tien,Yuen Woo-ping,yuen wooping,0,0.5,1,93,0.7831214580219239,False,2,1,1,0.8754789580125362
+bf3aacfc086211ebbd5dac1f6bf848b6,C_t2_k3,2wikimultihopqa,bridge_comparison,Land And Freedom,"Aardram, 1956",aardram 1956,0,0.0,1,592,0.8167846670839936,False,2,0,0,0.8841440000105649
+08292515088411ebbd6dac1f6bf848b6,C_t2_k3,2wikimultihopqa,comparison,Sampathige Savaal,Stella's Oorlog,stellas oorlog,0,0.0,1,94,0.7936515000183135,False,2,1,1,0.8997960002161562

@@ -1,0 +1,41 @@
+\label{chap.6}
+This chapter describes which questions were used for what, which configurations were run, and how accuracy, cost and differences were measured.
+
+\section{Question Sets}
+\label{sec:qsets}
+Three groups of questions are kept apart, because the method was partly designed on data.
+\begin{itemize}
+	\item The \emph{evaluation sample}: the \Ri{2w.s.A.n} questions per dataset of Section~\ref{sec:datasets}, on which every main result is reported.
+	\item The \emph{design questions}: the \Ri{offline.thr.checked_first_hop_with_1_out-edge} questions used to set $\theta$ and the \Ri{offline.hop2.s.q.chain_questions} chain questions used to diagnose the second-hop failure, both inside the 2WikiMultiHopQA evaluation sample. The linker's mention rules were also written from failures in that sample.
+	\item The \emph{held-out set}: \Ri{2w.h.A.n} further 2WikiMultiHopQA validation questions (seed 7), disjoint from the sample by question identifier (overlap \Ri{data.2w.overlap_s_h}).
+\end{itemize}
+Results for System C on the evaluation sample are therefore in-sample with respect to $\theta$ and path conditioning. The held-out set was used to check the linker's rules, to calibrate $\tau$, to repeat the offline second-hop test, and to run Systems A, B, C and PC-C end to end under the frozen configuration. No parameter of System C or PC-C was set using held-out results.
+
+\section{Configurations}
+\label{sec:configs}
+All configurations of a dataset were checked to contain exactly the same question identifiers, without duplicates.
+\begin{itemize}
+	\item \textbf{Main comparison.} Systems A, B and C with $k = 3$ and $T_B = T_C = 2$ on both datasets; on HotpotQA, System C walks the extracted graph from the learned linker.
+	\item \textbf{Graph settings.} System C and PC-C on 2WikiMultiHopQA with the unmasked, masked and training-split graphs, on the sample and the held-out set.
+	\item \textbf{Ablations.} 22 configurations planned before any result was seen: budgets $T \in \{1, 2, 3, 4\}$ for Systems B and C, depths $k \in \{1, 2, 3, 5\}$ for all systems, and System C with traversal switched off at each budget. Every run at a budget of four used exactly four steps, so the backstop never cut a value short.
+	\item \textbf{Path conditioning.} PC-C on both datasets with and without source passages; on 2WikiMultiHopQA also with gold identifiers restricted to question-named entities, with the learned linker, at budgets of three and four, and repeated from the committed code.
+	\item \textbf{Diagnostics.} System A closed-book (no context, minimal prompt with the same answer-format instruction) and with all ten passages; System B reformulating with only the previous step's top passage; on HotpotQA, Systems B and C at a budget of four.
+	\item \textbf{Threshold.} System C and PC-C with $\theta \in \{0.35, 0.40, 0.45, 0.50, 0.55\}$, run after all other results and not used to choose $\theta$.
+	\item \textbf{Adaptive stopping.} Systems B and C with the rule of Section~\ref{sec:adaptive}, against fixed budgets of two and four.
+	\item \textbf{Latency.} Systems A, B, C and PC-C on the first 100 questions of the sample, run one after another with nothing else running.
+\end{itemize}
+
+\section{Metrics}
+EM and F1 are computed as in Section~\ref{sec:bg-metrics} and always reported together. Normalisation is applied as a safety net even though the prompt asks for a short answer; in one case it resolved a non-breaking space, and on HotpotQA it turns \enquote{Yes.} into \enquote{yes}. For 2WikiMultiHopQA an alias-aware EM also credits any alias or demonym of the gold answer's Wikidata entity from the dataset's alias table. The share of answers stating that the information is unavailable, which always score zero, was recorded by matching the phrases \enquote{unknown}, \enquote{not provided}, \enquote{not mentioned}, \enquote{cannot} and \enquote{no information}. Cost is recorded as described in Section~\ref{sec:cost}; since every system makes one call, tokens are the main per-question measure.
+
+\section{Statistical Analysis}
+Every difference is a paired difference on the same questions with a 95\% bootstrap interval from 10,000 resamples with seed 42 (Section~\ref{sec:bg-stats}). The six comparisons between Systems A, B and C on the two datasets were planned before any result and are confirmatory, with exact McNemar $p$-values adjusted by Holm's procedure. Everything else, including every result for path conditioning, is exploratory; since path conditioning was designed on the evaluation sample, its held-out results carry more weight. For non-significant differences the minimum detectable effect is reported where it matters.
+
+\section{Run-to-Run Variation}
+\label{sec:noise}
+The model is not fully deterministic at temperature zero \cite{atil2024nondeterminism}. Four configurations were run twice on the same \Ri{2w.s.A.n} questions (Table~\ref{tab:noise}). Between \Rp[0]{nondet.min_flip} and \Rp[0]{nondet.max_flip} of the answers changed, while exact match moved by at most \Rd{nondet.max_em_diff}; PC-C, with its short templated context, was the most stable. Among \Ri{nondet.fingerprint_calls_pilot} pilot calls of the held-out runs, the API reported \Ri{nondet.fingerprints_pilot} different system fingerprints for the same model version. Differences smaller than two points are therefore not interpreted as effects, even when their interval excludes zero. The second runs of A, B and C are the budget-two and $k = 3$ runs of the October ablations, and the second run of PC-C is a repeat from the committed code. Headline results (Tables~\ref{tab:main}--\ref{tab:main-types}, the graph settings and the abstract) use the original runs. The threshold sweep, the budget and depth sweeps, the linker comparison and the further configurations (Tables~\ref{tab:theta}, \ref{tab:hops}, \ref{tab:depth}, \ref{tab:linkers} and~\ref{tab:diag2w}) use the repeat runs and compare against the repeat baseline, as stated in each caption.
+
+\input{generated/tables/noise}
+
+\section{Fairness and Reproducibility}
+The model, prompt, encoder, temperature, normalisation and harness were identical for every system and dataset. Every run of more than 50 questions was preceded by a 50-question pilot with a cost estimate, and every run was checkpointed per question. In one long run the computer went to sleep; the affected rows were found by their latency, deleted and re-run. The later runs (graph settings, held-out runs, $\theta$ sweep, System B variant and latency run) were made from committed code, with the commit recorded in a manifest next to their results. Every table, figure and number in Chapter~\ref{chap.7} is generated from the stored result files (Appendix~\ref{app:repro}). Dependencies were pinned, among them Python 3.13.7, LangGraph 1.2.11, sentence-transformers 6.0.1, FAISS 1.15.0, NetworkX 3.6.1 and spaCy 3.8.16 with \texttt{en\_core\_web\_sm} 3.8.0.

@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption[System C and PC-C with three entity linkers on the 2WikiMultiHopQA evaluation sample (unmasked graph)]{System C and PC-C with three entity linkers on the 2WikiMultiHopQA evaluation sample (unmasked graph). Runs: the gold-ID row uses the October repeat runs of C and PC-C (Table~\ref{tab:noise}), not the originals of Table~\ref{tab:main}; the other rows are single runs from the October code.}
+\label{tab:linkers}
+\begin{tabular}{lrrrrr}
+\toprule
+Seed entities & C EM & C F1 & C tokens & PC-C EM & PC-C F1 \\
+\midrule
+Gold IDs (default) & 0.355 & 0.438 & 154 & 0.508 & 0.584 \\
+Gold IDs named in the question & 0.351 & 0.438 & 154 & 0.501 & 0.580 \\
+Learned linker, no gold IDs & 0.332 & 0.430 & 250 & 0.443 & 0.542 \\
+\bottomrule
+\end{tabular}
+\end{table}

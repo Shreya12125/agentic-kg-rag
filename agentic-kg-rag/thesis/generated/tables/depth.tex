@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption[Retrieval-depth sweep on the 2WikiMultiHopQA evaluation sample]{Retrieval-depth sweep on the 2WikiMultiHopQA evaluation sample (unmasked graph). $k$ is the number of passages per retrieval round; B and C use a budget of two. All runs are the October ablation runs; the $k = 3$ row is therefore the repeat run of A, B and C, not the originals of Table~\ref{tab:main}.}
+\label{tab:depth}
+\begin{tabular}{lrrrrrr}
+\toprule
+ & \multicolumn{2}{c}{A} & \multicolumn{2}{c}{B} & \multicolumn{2}{c}{C} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+$k$ & EM & Tok. & EM & Tok. & EM & Tok. \\
+\midrule
+1 & 0.200 & 177 & 0.264 & 319 & 0.351 & 112 \\
+2 & 0.222 & 288 & 0.289 & 509 & 0.352 & 137 \\
+3 & 0.245 & 377 & 0.276 & 666 & 0.355 & 154 \\
+5 & 0.252 & 536 & 0.300 & 950 & 0.357 & 186 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,13 @@
+dataset,batch,method,records,graph_seconds,llm_calls,llm_tokens,llm_seconds,nodes,edges
+2wikimultihopqa,1,incremental,60010,0.1901,0,0,0.0,74028,72120
+2wikimultihopqa,1,rebuild,60010,0.1766,0,0,0.0,74028,72120
+2wikimultihopqa,2,incremental,60010,0.1945,0,0,0.0,126012,127380
+2wikimultihopqa,2,rebuild,120020,0.3697,0,0,0.0,126012,127380
+2wikimultihopqa,3,incremental,60010,0.1857,0,0,0.0,165826,171536
+2wikimultihopqa,3,rebuild,180030,0.5296,0,0,0.0,165826,171536
+hotpotqa,1,incremental,3276,0.4514,3276,2751135,8074.0,30462,38498
+hotpotqa,1,rebuild,3276,0.154,3276,2751135,8074.0,30462,38498
+hotpotqa,2,incremental,3276,0.5846,3276,2738411,8037.8,57775,76606
+hotpotqa,2,rebuild,6552,0.7499,6552,5489546,16111.8,57775,76606
+hotpotqa,3,incremental,3276,0.1761,3276,2733207,8027.8,83101,114576
+hotpotqa,3,rebuild,9828,1.2085,9828,8222753,24139.6,83101,114576

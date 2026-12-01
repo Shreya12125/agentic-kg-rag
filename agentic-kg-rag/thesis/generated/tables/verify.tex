@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption[Manual check of 50 randomly sampled HotpotQA graph edges (seed 42), judged by a team member against the source passages]{Manual check of 50 randomly sampled HotpotQA graph edges (seed 42), judged by a team member against the source passages. Intervals are 95\% Wilson intervals.}
+\label{tab:verify}
+\begin{tabular}{lrrr}
+\toprule
+Judgement & Count & Share & 95\% CI \\
+\midrule
+Fact stated by the source passage & 48 / 50 & 96\% & [86.5\%, 98.9\%] \\
+A merged node joins different entities & 1 / 50 & 2\% & [0.4\%, 10.5\%] \\
+An unmerged node is the same entity & 4 / 50 & 8\% & [3.2\%, 18.8\%] \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,24 @@
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption[Settings shared by every reported run unless a table states otherwise]{Settings shared by every reported run unless a table states otherwise.}
+\label{tab:hyper}
+\begin{tabular}{lp{0.62\linewidth}}
+\toprule
+Setting & Value \\
+\midrule
+Language model & gpt-4o-mini, snapshot gpt-4o-mini-2024-07-18, temperature 0, max.\ 300 completion tokens \\
+Encoder & all-MiniLM-L6-v2, 384 dimensions, unit-normalised \\
+Passage index & FAISS flat inner-product index per question (10 passages) \\
+Passages per retrieval round $k$ & 3 \\
+Budget $T_B$, $T_C$ & 2 (swept 1--4) \\
+Backstop & 4 hops, 3 model calls (never reached in any reported run) \\
+Dead-end threshold $\theta$ & 0.45 (swept 0.35--0.55 afterwards) \\
+Triple template & ``\{s\}'s \{r\} is \{o\}.'' \\
+Linker (learned) & rapidfuzz token-sort ratio $\geq 85$, top 10 candidates, up to 15 triples per candidate \\
+Adaptive threshold $\tau$ & 0.282 (2WikiMultiHopQA), 0.359 (HotpotQA); cap 4 hops \\
+Samples & 1,000 questions, seed 42; held-out 1,000, seed 7 \\
+Bootstrap & paired, 10,000 resamples, seed 42 \\
+\bottomrule
+\end{tabular}
+\end{table}

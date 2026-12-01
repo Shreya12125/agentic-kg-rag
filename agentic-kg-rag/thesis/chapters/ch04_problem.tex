@@ -1,0 +1,48 @@
+\label{chap.4}
+This chapter states the problem and fixes the notation, which is also listed in the List of Symbols.
+
+\section{Task}
+A question $q$ is given with a set $\mathcal{D}_q$ of ten passages, and a system must return a short answer $\hat{a}$, scored against a gold answer $a$ with EM and F1 (Section~\ref{sec:bg-metrics}). Some systems also use a knowledge graph $\mathcal{G} = (\mathcal{V}, \mathcal{E})$ whose edges are triples $(s, r, o)$ with $s, o \in \mathcal{V}$. Every system answers with exactly one call to a frozen language model $g$,
+\begin{equation}
+	\hat{a} = g\big(q, C\big),
+\end{equation}
+where the context $C$ is an ordered list of texts gathered before the call. The systems differ only in how they build $C$, so they can differ in accuracy only through the evidence they gather, and in cost only through the size of $C$.
+
+\section{Actions and Budget}
+A system builds $C$ in steps, taking one of three actions at each:
+\begin{itemize}
+	\item \textsc{Retrieve}: add the $k$ passages of $\mathcal{D}_q$ most similar to a query to $C$, skipping passages already in $C$;
+	\item \textsc{Traverse}: move along one edge of $\mathcal{G}$ from the frontier $\mathcal{F} \subseteq \mathcal{V}$ and add a sentence describing it to $C$;
+	\item \textsc{Answer}: call $g(q, C)$ and stop.
+\end{itemize}
+\textsc{Retrieve} and \textsc{Traverse} each count as one step, and at most $T$ steps are allowed. A router, which in this thesis is a fixed rule and not a language model, decides the next action. System A takes one \textsc{Retrieve} with the question as query. System B takes up to $T_B$ \textsc{Retrieve} steps, each with a query built from the question and the passages already gathered. System C first links the question to a frontier $\mathcal{F}_0$ and then takes up to $T_C$ steps chosen from \textsc{Retrieve} and \textsc{Traverse}. Since System C has every action of System B at the same budget, a difference between them can only come from \textsc{Traverse} and from its starting frontier.
+
+\section{Edge Scoring}
+A \textsc{Traverse} step chooses one edge among the outgoing edges of the frontier, $\mathrm{out}(\mathcal{F})$. Each edge is written as a sentence by the template $\mathrm{verb}(s, r, o) = $ \enquote{$s$'s $r$ is $o$.}, and the edge chosen is the one most similar to a scoring query $q_h$:
+\begin{equation}
+	e^{*}_h = \arg\max_{(s,r,o) \in \mathrm{out}(\mathcal{F})} \cos\Big(\mathbf{e}(q_h),\, \mathbf{e}\big(\mathrm{verb}(s, r, o)\big)\Big),
+	\label{eq:edge-score}
+\end{equation}
+where $h$ counts the graph hops. If the best score is below a threshold $\theta$, the step reports a dead end and the frontier stays. Otherwise the frontier becomes the object of $e^{*}_h$ and its sentence is added to $C$. In plain scoring, $q_h = q$. In path-conditioned scoring, every hop after the first is scored against the question followed by the sentences of the edges already taken,
+\begin{equation}
+	q_h = q \oplus P_h, \qquad P_h = \mathrm{verb}(e^{*}_1) \oplus \dots \oplus \mathrm{verb}(e^{*}_{h-1}),
+	\label{eq:path-cond}
+\end{equation}
+where $\oplus$ joins texts with a space and $P_1$ is empty, so the first hop is the same under both. The path contains only edges the walk itself selected, never gold triples.
+
+\section{Graph Settings}
+\label{sec:graph-settings}
+For 2WikiMultiHopQA the graph is assembled from the dataset's gold reasoning chains. Let $R(x)$ be the edges contributed by the chain of question $x$, and $Q_{\mathrm{dev}}$ and $Q_{\mathrm{train}}$ the questions of the validation and training splits; evaluation questions come from $Q_{\mathrm{dev}}$. Three settings are used.
+\begin{itemize}
+	\item The \emph{unmasked} graph $\mathcal{G}_{\mathrm{full}} = \bigcup_{x \in Q_{\mathrm{dev}} \cup Q_{\mathrm{train}}} R(x)$ contains every evaluation question's chain. It is an upper bound.
+	\item The \emph{masked} graph $\mathcal{G}_{\mathrm{mask}}(q)$ is $\mathcal{G}_{\mathrm{full}}$ without the edges whose only contributor is $q$. It also removes true facts a complete Wikidata graph would hold, so it is a conservative bound.
+	\item The \emph{training-split} graph $\mathcal{G}_{\mathrm{train}} = \bigcup_{x \in Q_{\mathrm{train}}} R(x)$ contains no validation chain. It is the standard setting of a graph built without the evaluation data, and the primary setting of this thesis.
+\end{itemize}
+
+\section{Research Questions}
+\begin{description}
+	\item[RQ1] Does a knowledge-graph step improve accuracy over iteration alone at equal budget, and how does this depend on the graph setting and question type?
+	\item[RQ2] Why does an encoder-scored graph walk fail beyond its first hop, and does scoring later hops against the path so far (Equation~\ref{eq:path-cond}) repair it, on held-out questions as well as on the sample it was designed on?
+	\item[RQ3] What does each system cost per question in tokens and time, and what does it cost to build and update the graph?
+	\item[RQ4] Can a simple rule that needs no model call decide when to stop gathering evidence, and does it improve on a fixed budget?
+\end{description}

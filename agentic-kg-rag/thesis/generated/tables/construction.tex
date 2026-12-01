@@ -1,0 +1,14 @@
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption[One-time cost of building each graph]{One-time cost of building each graph. For HotpotQA the API time is the sum of the latencies of all extraction calls. The 2WikiMultiHopQA time covers reading and JSON-decoding the raw records, filtering the triples and assembling the graph, in a fresh process, over three runs; it is the cost of assembling triples the dataset already provides, not of building a graph from text. The HotpotQA build time is graph assembly from the stored extractions, in a single run.}
+\label{tab:construction}
+\begin{tabular}{lp{2.6cm}p{3.0cm}rrrr}
+\toprule
+Dataset & Construction & Time & Memory & Calls & Tokens & Cost \\
+\midrule
+2Wiki & Assemble given triples & 6.55--6.70 s (3 runs) & 1.9--2.0 GB & 0 & 0 & \$0 \\
+HotpotQA & LLM extraction + build & 24,140 s API + 0.77 s build & 0.45 GB & 9,828 & 8,222,753 & \$2.02 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,51 @@
+qid,system,benchmark,question_type,gold_answer,predicted_answer,predicted_answer_normalized,em,f1,llm_calls,total_tokens,latency_seconds,truncated,hops_used,graph_hops,dead_ends,wall_seconds
+91edc89c0bdc11eba7f7acde48001122,Cnotrav_t2_k3,2wikimultihopqa,compositional,Cahiers du cinéma,Les Films du Losange,les films du losange,0,0.28571428571428575,1,1018,0.8514711249154061,False,2,0,0,0.9303207921329886
+cd80e22a08d711ebbd9aac1f6bf848b6,Cnotrav_t2_k3,2wikimultihopqa,bridge_comparison,yes,No.,no,0,0.0,1,328,0.8103015841916203,False,2,0,0,0.9192300830036402
+ab94845c0baf11ebab90acde48001122,Cnotrav_t2_k3,2wikimultihopqa,inference,Theuderic I,Theuderich I,theuderich i,0,0.5,1,820,0.934404541971162,False,2,0,0,1.0022849161177874
+d347b6500bdb11eba7f7acde48001122,Cnotrav_t2_k3,2wikimultihopqa,compositional,Austria,Germany,germany,0,0.0,1,336,0.7883898329455405,False,2,0,0,0.892134957946837
+672e556408de11ebbd9eac1f6bf848b6,Cnotrav_t2_k3,2wikimultihopqa,comparison,Friedrich Paschen,"Friedrich Paschen, 1947",friedrich paschen 1947,0,0.8,1,749,0.7469458328559995,False,2,0,0,0.8531797090545297
+396b04e7089911ebbd77ac1f6bf848b6,Cnotrav_t2_k3,2wikimultihopqa,bridge_comparison,Blood Of The Losers,Blood of the Losers,blood of losers,1,1.0,1,355,1.0039495839737356,False,2,0,0,1.0665977920871228
+f6e8ecc80bae11ebab90acde48001122,Cnotrav_t2_k3,2wikimultihopqa,inference,Gruffudd Fychan II,Gruffudd Fychan II,gruffudd fychan ii,1,1.0,1,942,1.042438207892701,False,2,0,0,1.2314349999651313
+390da94e08a411ebbd7cac1f6bf848b6,Cnotrav_t2_k3,2wikimultihopqa,bridge_comparison,Dokuz Dağın Efesi,"Dokuz Dağın Efesi, August 4, 2012",dokuz dağın efesi august 4 2012,0,0.6666666666666666,1,527,1.0878524170257151,False,2,0,0,1.1464605410583317
+01b2d6ae0bdd11eba7f7acde48001122,Cnotrav_t2_k3,2wikimultihopqa,compositional,1027,"Albert III, Count of Namur, born 1027",albert iii count of namur born 1027,0,0.25,1,484,1.2037628330290318,False,2,0,0,1.2747231251560152
+21eb30140bde11eba7f7acde48001122,Cnotrav_t2_k3,2wikimultihopqa,compositional,Mount Holyoke College,Temple University,temple university,0,0.0,1,484,0.778442915994674,False,2,0,0,0.8502683329861611
+8c6ba65608e511ebbda4ac1f6bf848b6,Cnotrav_t2_k3,2wikimultihopqa,bridge_comparison,Bir Türk'E Gönül Verdim,"Brutti di notte, 1968",brutti di notte 1968,0,0.0,1,284,0.8582382081076503,False,2,0,0,0.9150704159401357
+435eb4480baf11ebab90acde48001122,Cnotrav_t2_k3,2wikimultihopqa,inference,Vladimir II Monomakh,Vladimir II Monomakh,vladimir ii monomakh,1,1.0,1,1271,0.9083090829662979,False,2,0,0,1.0222251659724861
+2cc66d74089011ebbd72ac1f6bf848b6,Cnotrav_t2_k3,2wikimultihopqa,bridge_comparison,Life Hits,Life Hits,life hits,1,1.0,1,252,0.8776071250904351,False,2,0,0,1.0090082080569118
+95f1b1b6087511ebbd67ac1f6bf848b6,Cnotrav_t2_k3,2wikimultihopqa,bridge_comparison,Insaciable,Insaciable,insaciable,1,1.0,1,547,0.9477644581347704,False,2,0,0,1.0778879169374704
+fcc41df80bda11eba7f7acde48001122,Cnotrav_t2_k3,2wikimultihopqa,compositional,Calgary,"Calgary, Alberta",calgary alberta,0,0.6666666666666666,1,517,0.8922583339735866,False,2,0,0,0.9686847501434386
+eec1dcfb08b911ebbd88ac1f6bf848b6,Cnotrav_t2_k3,2wikimultihopqa,bridge_comparison,Battle Of Memories,"Battle of Memories, 1981",battle of memories 1981,0,0.8571428571428571,1,342,1.1375909158959985,False,2,0,0,1.1718583749607205
+d64d24180bd911eba7f7acde48001122,Cnotrav_t2_k3,2wikimultihopqa,compositional,"Weston-super-Mare, Somerset","Weston-super-Mare, Somerset",westonsupermare somerset,1,1.0,1,369,0.7397461249493062,False,2,0,0,0.8366719998884946
+5d18eb8408e311ebbda4ac1f6bf848b6,Cnotrav_t2_k3,2wikimultihopqa,bridge_comparison,Hanuman Patal Vijay,"Hanuman Patal Vijay, 1951",hanuman patal vijay 1951,0,0.8571428571428571,1,890,1.1554930419661105,False,2,0,0,1.2231668750755489
+8b16280408ce11ebbd94ac1f6bf848b6,Cnotrav_t2_k3,2wikimultihopqa,comparison,yes,No.,no,0,0.0,1,328,1.0034898750018328,False,2,0,0,1.0822965409606695
+8dfa054a0bda11eba7f7acde48001122,Cnotrav_t2_k3,2wikimultihopqa,compositional,28 November 1993,28 November 1993,28 november 1993,1,1.0,1,536,0.8551087500527501,False,2,0,0,0.9326590418349952
+a7f5782a0bdb11eba7f7acde48001122,Cnotrav_t2_k3,2wikimultihopqa,compositional,Dearborn,"Geoffrey Paul Polites, 20 April 2008",geoffrey paul polites 20 april 2008,0,0.0,1,858,0.9612389579415321,False,2,0,0,1.0335153329651803
+9f500386089111ebbd73ac1f6bf848b6,Cnotrav_t2_k3,2wikimultihopqa,bridge_comparison,Rolling In Money,"Rolling in Money, 1885",rolling in money 1885,0,0.8571428571428571,1,372,0.9303365000523627,False,2,0,0,0.9805153331253678
+95561eb008e111ebbda2ac1f6bf848b6,Cnotrav_t2_k3,2wikimultihopqa,bridge_comparison,Best Of The Best 3: No Turning Back,"Best of the Best 3: No Turning Back, 1995",best of best 3 no turning back 1995,0,0.9333333333333333,1,884,0.9992881249636412,False,2,0,0,1.08985387487337
+f8819f3308a011ebbd78ac1f6bf848b6,Cnotrav_t2_k3,2wikimultihopqa,bridge_comparison,Her Luck In London,"The Death Kiss, 1951",death kiss 1951,0,0.0,1,718,1.0175127079710364,False,2,0,0,1.0731762920040637
+22a62e140bde11eba7f7acde48001122,Cnotrav_t2_k3,2wikimultihopqa,compositional,23 October 1378,September 1407,september 1407,0,0.0,1,889,1.055716292001307,False,2,0,0,1.1447335830889642
+f64d2f04086111ebbd5dac1f6bf848b6,Cnotrav_t2_k3,2wikimultihopqa,bridge_comparison,Darwin'S Nightmare,Darwin's Nightmare,darwins nightmare,1,1.0,1,751,0.8232709160074592,False,2,0,0,0.8840944168623537
+fec1cc4a087911ebbd67ac1f6bf848b6,Cnotrav_t2_k3,2wikimultihopqa,bridge_comparison,Así En El Cielo Como En La Tierra,"Buck and the Preacher, 1972",buck and preacher 1972,0,0.0,1,394,0.9474747078493237,False,2,0,0,1.0592089998535812
+0729da3c0bde11eba7f7acde48001122,Cnotrav_t2_k3,2wikimultihopqa,compositional,23 August 1478,23 August 1478,23 august 1478,1,1.0,1,584,0.6653055839706212,False,2,0,0,0.7121526249684393
+65a915cc0bda11eba7f7acde48001122,Cnotrav_t2_k3,2wikimultihopqa,compositional,Hungarian,Transylvania,transylvania,0,0.0,1,1319,0.8323441671673208,False,2,0,0,0.951776374829933
+77dc576a0bdd11eba7f7acde48001122,Cnotrav_t2_k3,2wikimultihopqa,compositional,London,England,england,0,0.0,1,378,0.8306098750326782,False,2,0,0,0.9872605830896646
+d18d25fa084f11ebbd56ac1f6bf848b6,Cnotrav_t2_k3,2wikimultihopqa,bridge_comparison,Twisted Mistress,"Twisted Mistress, 6 February 1989",twisted mistress 6 february 1989,0,0.5714285714285715,1,686,0.8811466251499951,False,2,0,0,1.0104339998215437
+1a3535d20bdd11eba7f7acde48001122,Cnotrav_t2_k3,2wikimultihopqa,compositional,Filmfare Award,1958 Filmfare Award for Best Music Director,1958 filmfare award for best music director,0,0.4444444444444445,1,1156,0.9068466250319034,False,2,0,0,1.0569257498718798
+cab3205608d411ebbd98ac1f6bf848b6,Cnotrav_t2_k3,2wikimultihopqa,comparison,Der Wixxer,"The Butterfly Room, 2012",butterfly room 2012,0,0.0,1,474,1.1926466671284288,False,2,0,0,1.2675294170621783
+06df84220bda11eba7f7acde48001122,Cnotrav_t2_k3,2wikimultihopqa,compositional,Weferlingen,Oberzulzbürg Castle,oberzulzbürg castle,0,0.0,1,674,0.8589627500623465,False,2,0,0,1.0328955829609185
+36ecf33a0bde11eba7f7acde48001122,Cnotrav_t2_k3,2wikimultihopqa,compositional,"UCLA School of Theater, Film and Television","UCLA School of Theater, Film and Television",ucla school of theater film and television,1,1.0,1,311,1.0934148749802262,False,2,0,0,1.1571097909472883
+c2ccbd23087811ebbd67ac1f6bf848b6,Cnotrav_t2_k3,2wikimultihopqa,comparison,no,No.,no,1,1.0,1,352,0.8981279169674963,False,2,0,0,0.9820820840541273
+ce9cda1608a111ebbd79ac1f6bf848b6,Cnotrav_t2_k3,2wikimultihopqa,comparison,Vindhyarani,"Vindhyarani, 1948",vindhyarani 1948,0,0.6666666666666666,1,698,0.8843394159339368,False,2,0,0,0.9420082499273121
+c4bdfbea08c911ebbd92ac1f6bf848b6,Cnotrav_t2_k3,2wikimultihopqa,comparison,Ausaf Ali,"Mohammad Ausaf Ali, May 11, 1982",mohammad ausaf ali may 11 1982,0,0.5,1,394,0.8146251670550555,False,2,0,0,0.9708899171091616
+500cf3b40bda11eba7f7acde48001122,Cnotrav_t2_k3,2wikimultihopqa,compositional,Torre Annunziata,Torre Annunziata,torre annunziata,1,1.0,1,938,0.8558004589285702,False,2,0,0,0.9705811669118702
+f0441dea0bd911eba7f7acde48001122,Cnotrav_t2_k3,2wikimultihopqa,compositional,Luxembourgish,Luxembourg,luxembourg,0,0.0,1,1078,0.9268932919949293,False,2,0,0,1.1122616659849882
+afc5b57c0bdd11eba7f7acde48001122,Cnotrav_t2_k3,2wikimultihopqa,compositional,United States,Standing Rock Indian Reservation,standing rock indian reservation,0,0.0,1,719,0.937260625185445,False,2,0,0,1.0947833331301808
+e66957060baf11ebab90acde48001122,Cnotrav_t2_k3,2wikimultihopqa,inference,"Karl Alexander, 5th Prince of Thurn and Taxis",None,none,0,0.0,1,695,0.8559482078999281,False,2,0,0,0.9741716659627855
+e1d2c3a708af11ebbd83ac1f6bf848b6,Cnotrav_t2_k3,2wikimultihopqa,bridge_comparison,Outlaw King,"Outlaw King, 2018",outlaw king 2018,0,0.8,1,660,0.8135747499763966,False,2,0,0,0.9081913749687374
+2e2fabfc095e11ebbdafac1f6bf848b6,Cnotrav_t2_k3,2wikimultihopqa,comparison,Scandal At The Girls' School,"Scandal at the Girls' School, 1953",scandal at girls school 1953,0,0.888888888888889,1,382,0.9005716249812394,False,2,0,0,0.9672715000342578
+0d4b4cfc0bde11eba7f7acde48001122,Cnotrav_t2_k3,2wikimultihopqa,compositional,American,United States,united states,0,0.0,1,1023,1.0362412501126528,False,2,0,0,1.1209813749883324
+16915f740bdc11eba7f7acde48001122,Cnotrav_t2_k3,2wikimultihopqa,compositional,Le Plessis-Bouchard,Le Plessis-Bouchard,le plessisbouchard,1,1.0,1,509,0.9813352499622852,False,2,0,0,1.0350832920521498
+7cb81afc0bd911eba7f7acde48001122,Cnotrav_t2_k3,2wikimultihopqa,compositional,New York,"Glen Cove, Long Island, New York",glen cove long island new york,0,0.5,1,869,1.0615415000356734,False,2,0,0,1.1789341249968857
+ff2926840bd911eba7f7acde48001122,Cnotrav_t2_k3,2wikimultihopqa,compositional,Yuen Siu-tien,Yuen Siu-tien,yuen siutien,1,1.0,1,842,0.7767557499464601,False,2,0,0,0.8992174579761922
+bf3aacfc086211ebbd5dac1f6bf848b6,Cnotrav_t2_k3,2wikimultihopqa,bridge_comparison,Land And Freedom,"Aardram, 1956",aardram 1956,0,0.0,1,592,1.0730217918753624,False,2,0,0,1.1882678328547627
+08292515088411ebbd6dac1f6bf848b6,Cnotrav_t2_k3,2wikimultihopqa,comparison,Sampathige Savaal,"Sampathige Savaal, 1974",sampathige savaal 1974,0,0.8,1,826,0.9779715419281274,False,2,0,0,1.0580450419802219

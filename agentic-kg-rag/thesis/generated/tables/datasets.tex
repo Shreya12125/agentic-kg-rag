@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption[Question sets used in this thesis]{Question sets used in this thesis. Types are compositional / inference / comparison / bridge-comparison for 2WikiMultiHopQA and bridge / comparison for HotpotQA. Every question comes with ten passages (997 of the 1,000 HotpotQA questions have exactly ten). The held-out set is drawn after removing the evaluation sample, so the two sets share no question.}
+\label{tab:datasets}
+\begin{tabular}{llrl}
+\toprule
+Dataset & Set & Questions & Question types \\
+\midrule
+2WikiMultiHopQA & Evaluation sample (seed 42) & 1,000 & 449 / 107 / 225 / 219 \\
+ & Held-out set (seed 7) & 1,000 & 412 / 121 / 247 / 220 \\
+ & Validation split (pool) & 12,576 & -- \\
+\midrule
+HotpotQA & Evaluation sample (seed 42) & 1,000 & 801 / 199 \\
+ & Validation split (pool) & 7,405 & 5,918 / 1,487 \\
+\bottomrule
+\end{tabular}
+\end{table}

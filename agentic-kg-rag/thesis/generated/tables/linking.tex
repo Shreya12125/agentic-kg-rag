@@ -1,0 +1,16 @@
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption[Accuracy of the learned entity linker]{Accuracy of the learned entity linker. For 2WikiMultiHopQA the reference is the gold entities the question itself names; for HotpotQA it is the titles of the two supporting passages, a proxy that understates precision. Hit rate is the share of questions with at least one correct link; precision and recall are over links.}
+\label{tab:linking}
+\begin{tabular}{lrrrrr}
+\toprule
+Questions & Hit rate & Precision & Recall & No link & Links / q. \\
+\midrule
+2WikiMultiHopQA, evaluation & 61.6\% & 79.7\% & 59.6\% & 24.5\% & 1.02 \\
+2WikiMultiHopQA, held-out & 61.7\% & 79.0\% & 60.7\% & 23.6\% & 1.06 \\
+2WikiMultiHopQA, evaluation (NER only) & 48.3\% & 68.7\% & 40.4\% & 34.8\% & 0.81 \\
+HotpotQA, evaluation (title proxy) & 55.9\% & 35.3\% & 34.7\% & 5.8\% & 1.97 \\
+\bottomrule
+\end{tabular}
+\end{table}

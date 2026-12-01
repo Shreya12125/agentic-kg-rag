@@ -1,0 +1,23 @@
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption[Coverage of the questions' gold reasoning chains in the training-split graph]{Coverage of the questions' gold reasoning chains in the training-split graph. Representable is the share of a question's gold triples whose two ends are both entities (literal values such as dates can never be edges); coverage is the share of all gold triples present as edges; full chain counts questions whose every gold triple is present.}
+\label{tab:coverage}
+\begin{tabular}{llrrrr}
+\toprule
+Set & Type & $n$ & Representable & Coverage & Full chain present \\
+\midrule
+Evaluation & Compositional & 449 & 93.2\% & 51.9\% & 140 (31.2\%) \\
+ & Inference & 107 & 100.0\% & 42.1\% & 20 (18.7\%) \\
+ & Comparison & 225 & 29.3\% & 3.6\% & 1 (0.4\%) \\
+ & Bridge-comp. & 219 & 12.3\% & 11.0\% & 16 (7.3\%) \\
+ & All & 1000 & -- & 31.0\% & 177 (17.7\%) \\
+\midrule
+Held-out & Compositional & 412 & 94.1\% & 54.4\% & 135 (32.8\%) \\
+ & Inference & 121 & 100.0\% & 52.5\% & 38 (31.4\%) \\
+ & Comparison & 247 & 31.6\% & 2.5\% & 1 (0.4\%) \\
+ & Bridge-comp. & 220 & 15.9\% & 13.6\% & 20 (9.1\%) \\
+ & All & 1000 & -- & 32.4\% & 194 (19.4\%) \\
+\bottomrule
+\end{tabular}
+\end{table}

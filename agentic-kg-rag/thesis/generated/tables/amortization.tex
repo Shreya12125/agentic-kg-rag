@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption[Number of HotpotQA queries after which System C's token saving per query repays the extraction cost, under several pricing assumptions]{Number of HotpotQA queries after which System C's token saving per query repays the extraction cost, under several pricing assumptions. The break-even is counted in tokens, in dollars at the input price of \$0.15 per million tokens, at a blended price of \$0.30 per million, and with the extraction cost doubled. The last column is C's exact-match difference against the comparison system: every saving comes with lower accuracy.}
+\label{tab:amortization}
+\begin{tabular}{lrrrrrr}
+\toprule
+Comparison & Saved / q. & Tokens & \$0.15/M & \$0.30/M & Cost $\times$2 & $\Delta$EM \\
+\midrule
+C vs.\ B & 585 & 14,058 & 23,059 & 11,529 & 46,118 & $-$0.166 \\
+C vs.\ A & 195 & 42,134 & 69,110 & 34,555 & 138,220 & $-$0.110 \\
+C vs.\ B, 4 steps & 483 & 17,033 & 27,939 & 13,969 & 55,877 & $-$0.064 \\
+\bottomrule
+\end{tabular}
+\end{table}

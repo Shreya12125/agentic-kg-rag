@@ -1,0 +1,16 @@
+\label{app:annotation}
+This appendix describes how the quality of the HotpotQA knowledge graph was checked by hand.
+
+\section{Sample}
+\Ri{misc.verify.correct.n} edges were drawn uniformly at random from the graph's edges with seed 42 by \texttt{write\_\allowbreak review\_\allowbreak sample} in \url{data/kg_hotpotqa.py}. For each edge the review sheet gives the edge as a sentence and as a triple, the title and text of the passage it was extracted from, every spelling merged into each of its two nodes, and similar node names that were kept separate.
+
+\section{Instructions to the Reviewer}
+The reviewer was a member of the project team who had not built the extraction. The written instructions asked for three judgements per edge, each answered with yes or no:
+\begin{itemize}
+	\item \emph{Correct}: does the passage state this fact, or does it follow directly from what is written? A fact stated the wrong way round counts as not correct. Pronouns are resolved from the passage itself.
+	\item \emph{False merge}: do two of the spellings merged into one node refer to clearly different things?
+	\item \emph{Missed merge}: is one of the similar names kept separate very likely the same thing as the node, in the context of the passage?
+\end{itemize}
+The reviewer judged only against the passage, without outside knowledge, ignored grammar produced by the sentence template, and added a note to uncertain judgements. Reviewers were asked to work independently, but one completed sheet was returned, so no agreement between reviewers could be measured.
+
+The counts in Table~\ref{tab:verify} are the reviewer's original judgements. With one reviewer and a small sample the intervals are wide, and a larger check with at least two independent reviewers is listed as further work in Chapter~\ref{chap.10}.

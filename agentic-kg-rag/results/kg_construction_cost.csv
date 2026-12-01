@@ -1,0 +1,13 @@
+run,dataset,stage,seconds,records,skipped_length_mismatch,skipped_non_qid,nodes,edges,peak_memory_mb,llm_calls,llm_tokens
+1,2wikimultihopqa,parse,3.208,180030,,,,,,0,0
+1,2wikimultihopqa,build,3.491,180030,34946,31766,165826,171536,,0,0
+1,2wikimultihopqa,total,6.699,180030,34946,31766,165826,171536,1992.0,0,0
+2,2wikimultihopqa,parse,3.102,180030,,,,,,0,0
+2,2wikimultihopqa,build,3.447,180030,34946,31766,165826,171536,,0,0
+2,2wikimultihopqa,total,6.548,180030,34946,31766,165826,171536,2015.4,0,0
+3,2wikimultihopqa,parse,3.314,180030,,,,,,0,0
+3,2wikimultihopqa,build,3.347,180030,34946,31766,165826,171536,,0,0
+3,2wikimultihopqa,total,6.661,180030,34946,31766,165826,171536,2034.7,0,0
+1,hotpotqa,extract,24139.62,9828,,,,,,9828,8222753
+1,hotpotqa,build,0.767,9828,,,83101,114576,,0,0
+1,hotpotqa,total,24140.387,9828,,,83101,114576,456.1,9828,8222753

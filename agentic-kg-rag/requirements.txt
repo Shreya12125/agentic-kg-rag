@@ -1,0 +1,33 @@
+# Pinned to the versions every reported result was produced with
+# (Python 3.13.7). The spaCy model is installed separately:
+#   python3 -m spacy download en_core_web_sm   (tested with 3.8.0)
+
+# embedding + dense passage index
+sentence-transformers==6.0.1
+faiss-cpu==1.15.0
+numpy==2.5.3
+
+# generation (frozen LLM)
+openai==3.14.0
+python-dotenv==1.2.3
+
+# evaluation harness
+pandas==3.0.5
+
+# agent orchestration (Systems B and C)
+langgraph==1.2.11
+
+# knowledge-graph construction
+networkx==3.6.1
+
+# entity linking (System C)
+spacy==3.8.16
+
+# HotpotQA loading (parquet distribution)
+pyarrow==26.0.0
+
+# Ablation analysis plots
+matplotlib==3.11.2
+
+# Entity linking without gold IDs (fuzzy candidate generation)
+rapidfuzz==3.14.6

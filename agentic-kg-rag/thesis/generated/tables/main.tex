@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption[Main comparison on the evaluation samples (1,000 questions each)]{Main comparison on the evaluation samples (1,000 questions each). Tokens are the prompt and completion tokens of the single model call; latency is the median time inside that call. ``Unavailable'' is the share of answers stating that the information is not available (e.g. ``Unknown''). Best value per dataset in bold.}
+\label{tab:main}
+\begin{tabular}{llrrrrrr}
+\toprule
+Dataset & System & EM & F1 & Tokens & Latency (s) & Calls & Unavailable \\
+\midrule
+2WikiMultiHopQA & A: single retrieval & 0.236 & 0.411 & 377 & 0.85 & 1 & 8.0\% \\
+ & B: iterative retrieval & 0.269 & \textbf{0.504} & 666 & 0.80 & 1 & 2.6\% \\
+ & C: retrieval + graph & \textbf{0.349} & 0.433 & \textbf{154} & 0.78 & 1 & 17.0\% \\
+\midrule
+HotpotQA & A: single retrieval & 0.418 & 0.581 & 388 & 0.90 & 1 & 1.9\% \\
+ & B: iterative retrieval & \textbf{0.474} & \textbf{0.648} & 777 & 0.90 & 1 & 0.5\% \\
+ & C: retrieval + graph & 0.308 & 0.421 & \textbf{192} & 0.88 & 1 & 6.9\% \\
+\bottomrule
+\end{tabular}
+\end{table}

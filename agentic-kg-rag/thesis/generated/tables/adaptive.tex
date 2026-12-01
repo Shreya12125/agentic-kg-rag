@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption[Adaptive stopping against a fixed budget of four hops]{Adaptive stopping against a fixed budget of four hops. The difference carries a 90\% bootstrap interval, the two one-sided test for equivalence within $\pm 0.02$ EM.}
+\label{tab:adaptive}
+\begin{tabular}{llrrrcrrrrr}
+\toprule
+Data & Sys. & $\tau$ & EM ad. & EM fix. & $\Delta$EM (90\%) & Equiv. & Hops & At cap & Tok. ad. & Tok. fix. \\
+\midrule
+2Wiki & C & 0.282 & 0.399 & 0.404 & \begin{tabular}[c]{@{}c@{}}$-$0.005\\ {\tiny [$-$0.014, 0.004]}\end{tabular} & yes & 3.95 & 96\% & 636 & 642 \\
+ & B &  & 0.290 & 0.303 & \begin{tabular}[c]{@{}c@{}}$-$0.013\\ {\tiny [$-$0.024, $-$0.002]}\end{tabular} & no & 3.48 & 62\% & 895 & 949 \\
+\midrule
+HotpotQA & C & 0.359 & 0.476 & 0.480 & \begin{tabular}[c]{@{}c@{}}$-$0.004\\ {\tiny [$-$0.011, 0.003]}\end{tabular} & yes & 3.90 & 92\% & 794 & 829 \\
+ & B &  & 0.528 & 0.544 & \begin{tabular}[c]{@{}c@{}}$-$0.016\\ {\tiny [$-$0.027, $-$0.005]}\end{tabular} & no & 3.19 & 48\% & 1,124 & 1,312 \\
+\bottomrule
+\end{tabular}
+\end{table}

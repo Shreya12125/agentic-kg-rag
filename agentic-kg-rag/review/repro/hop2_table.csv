@@ -1,0 +1,41 @@
+set,mode,quantity,reproduced,thesis,match
+sample,question,chain questions,556.0,556.0,yes
+sample,question,with any outgoing edge,524.0,524.0,yes
+sample,question,correct edge ranked first,422.0,422.0,yes
+sample,question,genuine choice (>1 candidate),332.0,,
+sample,question,genuine choice: correct ranked first,246.0,,
+sample,question,hops that advanced,211.0,211.0,yes
+sample,question,advanced: correct,166.0,166.0,yes
+sample,question,dead ends (below 0.45),313.0,313.0,yes
+sample,question,dead ends: correct ranked first,256.0,256.0,yes
+sample,question,precision of advancing hops,0.7867298578199052,,
+sample,conditioned,chain questions,556.0,556.0,yes
+sample,conditioned,with any outgoing edge,524.0,524.0,yes
+sample,conditioned,correct edge ranked first,422.0,422.0,yes
+sample,conditioned,genuine choice (>1 candidate),332.0,,
+sample,conditioned,genuine choice: correct ranked first,246.0,,
+sample,conditioned,hops that advanced,453.0,453.0,yes
+sample,conditioned,advanced: correct,370.0,370.0,yes
+sample,conditioned,dead ends (below 0.45),71.0,71.0,yes
+sample,conditioned,dead ends: correct ranked first,52.0,52.0,yes
+sample,conditioned,precision of advancing hops,0.8167770419426048,,
+held-out,question,chain questions,533.0,533.0,yes
+held-out,question,with any outgoing edge,511.0,511.0,yes
+held-out,question,correct edge ranked first,413.0,413.0,yes
+held-out,question,hops that advanced,216.0,216.0,yes
+held-out,question,advanced: correct,154.0,154.0,yes
+held-out,question,dead ends (below 0.45),295.0,295.0,yes
+held-out,question,dead ends: correct ranked first,259.0,259.0,yes
+held-out,question,genuine choice (>1 candidate),332.0,,
+held-out,question,genuine choice: correct ranked first,250.0,,
+held-out,question,precision of advancing hops,0.7129629629629629,,
+held-out,conditioned,chain questions,533.0,533.0,yes
+held-out,conditioned,with any outgoing edge,511.0,511.0,yes
+held-out,conditioned,correct edge ranked first,404.0,404.0,yes
+held-out,conditioned,hops that advanced,467.0,467.0,yes
+held-out,conditioned,advanced: correct,369.0,369.0,yes
+held-out,conditioned,dead ends (below 0.45),44.0,44.0,yes
+held-out,conditioned,dead ends: correct ranked first,35.0,35.0,yes
+held-out,conditioned,genuine choice (>1 candidate),332.0,,
+held-out,conditioned,genuine choice: correct ranked first,241.0,,
+held-out,conditioned,precision of advancing hops,0.7901498929336188,,

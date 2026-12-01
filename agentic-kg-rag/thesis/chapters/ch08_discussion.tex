@@ -1,0 +1,44 @@
+\label{chap.8}
+This chapter interprets the results of Chapter~\ref{chap.7}. Causal language is used only where an experiment isolated the cause; elsewhere the text says what the evidence is consistent with.
+
+\section{Answers to the Research Questions}
+\textbf{RQ1: Does a graph step help beyond iteration alone?} It depends on what the graph contains and on how the walk starts. With a graph holding the evaluation chains, System C and PC-C clearly lead iterative retrieval in exact match. In the primary setting, plain System C no longer leads System B, and PC-C leads by \Rs{cmp.2w.h.PCCtrain-B.all.em.d} to \Rs{cmp.2w.s.PCCtrain-B.all.em.d} in exact match while trailing in F1. On compositional questions it is then level with System B, and its lead comes from comparison-type questions, where it starts from gold seeds; that lead was not traced to the graph (Section~\ref{sec:disc-comparison}). The lead does not require the full chain to be in the graph: on questions with no gold triple in the training-split graph, PC-C still exceeded System B (\Rdci{misc.cov.s.vsB.PCCtrain.none} on the sample), a group of which \Rp[0]{misc.cov.s.none_cmptype_share} are comparison-type questions. On HotpotQA, System C is clearly behind System B.
+
+\textbf{RQ2: Why does the walk fail beyond its first hop, and does path conditioning repair it?} The correct second edge usually ranks first but falls below the dead-end threshold, because it describes an entity the question does not name. Scoring later hops against the question and the path repairs this, end to end on held-out questions (\Rdci{cmp.2w.h.PCC-C.all.em}) and with a graph free of the evaluation chains (\Rdci{cmp.2w.h.PCCtrain-Ctrain.all.em}), mainly on compositional questions. A lower threshold recovers part of the same loss without path conditioning.
+
+\textbf{RQ3: What does each system cost?} The systems differ by a factor of about four in tokens but not measurably in time. The 2WikiMultiHopQA graph takes seconds to assemble from existing triples; the HotpotQA graph cost \$\Rd[2]{costs.extract.usd} to extract, and its token savings would repay this only after about \Ri{costs.amort.C-B.q_tokens} questions, at an accuracy well below System B's. Updating it batch by batch gives exactly the same graph as rebuilding it; build times are within noise at this scale, and the saving lies in model calls (\Ri{costs.update_calls.incremental} against \Ri{costs.update_calls.rebuild_each} over three batches).
+
+\textbf{RQ4: Can a model-free stopping rule help?} Not in this setting: its signal separates useful from useless passages too weakly, so adaptive walks almost always run to their cap.
+
+\section{Why Path Conditioning Works, and Where It Stops}
+The evidence for the mechanism is direct. In the offline test the correct second edge scored a mean of \Rd[2]{offline.hop2.s.q.gold_score_mean} against the bare question and \Rd[2]{offline.hop2.s.c.gold_score_mean} against the question and path (Figure~\ref{fig:hop2}), while ranking was unchanged on the sample and only slightly worse on the held-out set, so the gain comes from the threshold decision.
+
+Four limits apply. First, the offline test used the gold first edge; when the first hop is wrong, conditioning on it can only make things worse, as in failure case (b) of Table~\ref{tab:failures}. Second, conditioning makes the walk more willing to advance, which is wrong when the needed fact is a literal such as a date of death: in case (c) it lifted an edge from the mother to her spouse above the threshold. Third, the threshold was set too high for both variants, and a lower one narrows the gap. Fourth, with larger budgets plain System C catches up partly, so in the budget sweep the gain shrinks from \Rs{cmp.2w.s.PCCrepeat-C_t2.all.em.d} at two steps to \Rs{cmp.2w.s.PCCt4-C_t4.all.em.d} at four. Path conditioning thus repairs one specific failure, the rejection of correct later edges by a threshold set on first hops, and is not a general improvement of the walk.
+
+
+\section{What the Graph Contributes and What It Contains}
+The three graph settings separate two things usually reported together. PC-C's lead over System B was \Rdci{cmp.2w.s.PCC-B.all.em} with the unmasked graph and \Rdci{cmp.2w.s.PCCtrain-B.all.em} with the training-split graph, so roughly half or more of the larger figure depends on the graph holding the evaluation chains. A graph assembled from a dataset's gold annotations does this by construction whenever the evaluation split is pooled, and pooling is exactly what makes it dense enough to walk.
+
+Results for graph methods on datasets that ship gold triples should therefore state whether the evaluation split's triples are in the graph, and report a setting in which they are not. Chain coverage in the training-split graph is low (\Rp{misc.cov.s.full_share} of the sample have their full chain), and where the chain was present PC-C's lead was large (\Rdci{misc.cov.s.vsB.PCCtrain.full}); that split is confounded with question type but points the same way.
+
+\section{The Lead on Comparison Questions}
+\label{sec:disc-comparison}
+Under the primary setting, PC-C's whole lead over System B comes from comparison and bridge-comparison questions, on which path conditioning changes nothing. Two explanations are consistent with the data, and neither was isolated.
+
+The first is the gold seeds: for a comparison question System C starts from both compared entities, whose facts, such as a date of birth or a country, are often edges even when the whole chain is not, and Systems A and B receive no equivalent help. The second is System B's own weakness: it scored below System A on bridge-comparison questions (\Rdci{cmp.2w.s.B-A.bridge_comparison.em}), consistent with its second retrieval adding passages about intermediate entities. PC-C's lead over System A there is smaller but clear, so System B's weakness cannot be the whole explanation.
+
+Three experiments, not run here, would separate these: PC-C with the learned linker on the training-split graph, Systems A and B given the gold seed names in their query, and a count of how often a comparison question's compared facts are edges of the training-split graph. Until then, the comparison lead is a property of System C with gold seeds on this dataset, not evidence that graph traversal helps comparison questions in general.
+
+\section{Why HotpotQA Differs}
+On HotpotQA, only \Rp{derived.hq.link.bridge_share} of bridge questions have their two supporting passages joined by an edge, but the deficit against System B was about the same on linked (\Rdci{hq_linked.linked.CminusB}) and unlinked questions (\Rdci{hq_linked.unlinked.CminusB}), so connectivity alone explains neither the deficit nor the null effect of path conditioning.
+
+Other factors are consistent with the deficit but untested: the learned linker finds a supporting-title entity for only \Rp{misc.link.hotpotqa_sample_extended_vs_supporting-title_proxy.hit_rate} of questions by the proxy measure; the extracted relations are free phrases rather than Wikidata properties, so the templated sentences read less naturally; and in failure (d) the top three candidates scored within \Rd[3]{examples.fail_d.spread_top3} of one another and the chosen node had no outgoing edges. What helped System C was more text: source passages and a larger budget raised its exact match, and at four steps it came within \Rs{cmp.hq.s.Ct4-Bt4.all.em.d} of System B. On an extracted graph of this quality, the walk mainly serves as a cheap way to reach some text.
+
+\section{Failure Cases}
+Table~\ref{tab:failures} gives four real failures, chosen by fixed rules rather than by outcome.
+
+\input{generated/tables/failures}
+
+In case (a), the training-split graph holds the first edge of the chain (the film's director) but not the second (where the director studied); the walk stops at a dead end and PC-C answers that the information is not provided, while with the unmasked graph it answered correctly. In case (b), the first hop chose the spouse rather than the mother, whose edge was absent, and every later step followed the wrong person. In case (c), the needed date of death is a literal, and a conditioned edge to the mother's spouse cleared the threshold. In case (d), on HotpotQA, \Ri{examples.fail_d.n_candidates_hop1} candidates competed at the first hop with almost equal top scores, the chosen node was a dead end, and the system answered with an entity rather than the number asked for.
+
+These are illustrations, not frequency estimates, but they show that the walk fails for different reasons that no single change can fix: missing edges, wrong first hops, literal facts and noisy extracted relations.

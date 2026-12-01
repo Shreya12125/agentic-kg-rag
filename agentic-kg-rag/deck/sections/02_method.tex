@@ -1,0 +1,125 @@
+\section{Method}
+
+% ---------------------------------------------------------------- 6
+\begin{frame}{Three systems differ only in how they gather evidence}
+  \begin{center}
+  \begin{tikzpicture}[scale=0.76, transform shape,
+      box/.style={draw, rounded corners, align=center, font=\small, minimum height=0.7cm, minimum width=1.9cm},
+      dec/.style={draw, diamond, aspect=2.4, inner sep=1pt, align=center, font=\small},
+      arr/.style={-{Stealth[length=1.8mm]}}, back/.style={-{Stealth[length=1.8mm]}, densely dashed},
+      lab/.style={font=\normalsize\bfseries}, el/.style={font=\scriptsize, inner sep=2pt}]
+    \node[lab, SysA] at (0, 0) {A: single retrieval};
+    \node[box] (ar) at (0, -1.3) {Retrieve top $k$};
+    \node[box] (ag) at (0, -3.2) {Generate (1 call)};
+    \draw[arr] (ar) -- (ag);
+    \node[lab, SysB] at (5.0, 0) {B: iterative retrieval};
+    \node[dec] (brt) at (5.0, -1.3) {Router};
+    \node[box] (bret) at (3.5, -3.2) {Retrieve again};
+    \node[box] (bg) at (6.6, -3.2) {Generate (1 call)};
+    \draw[arr] (brt.south west) -- node[el, left, pos=0.3] {$t < T_B$} (bret.north);
+    \draw[arr] (brt.south east) -- node[el, right, pos=0.3] {$t = T_B$} (bg.north);
+    \draw[back] (bret.south) -- (3.5, -4.1) -- (1.9, -4.1) |- (brt.west);
+    \node[lab, SysPCC] at (12.1, 0) {C: retrieval + graph walk};
+    \node[dec] (crt) at (12.1, -1.3) {Router};
+    \node[box] (cret) at (9.6, -3.2) {Retrieve};
+    \node[box] (ctr) at (12.1, -3.2) {Traverse};
+    \node[box] (cg) at (14.7, -3.2) {Generate (1 call)};
+    \draw[arr] (crt.south west) -- node[el, above left, pos=0.4] {otherwise} (cret.north);
+    \draw[arr] (crt.south) -- node[el, right] {progress} (ctr.north);
+    \draw[arr] (crt.south east) -- node[el, above right, pos=0.4] {$t = T_C$} (cg.north);
+    \draw[back] (ctr.south) -- (12.1, -4.1) -- (8.3, -4.1) |- (crt.west);
+    \draw[densely dashed] (cret.south) -- (9.6, -4.1);
+  \end{tikzpicture}
+  \end{center}
+  \begin{itemize}
+    \item Held constant: gpt-4o-mini (2024-07-18), temperature 0, one prompt, one encoder
+    \item Routers are fixed rules: \alert{exactly one model call} per question
+  \end{itemize}
+  {\scriptsize\color{Muted}$t$ steps taken; $T_B = T_C = 2$ step budgets; $k = 3$ passages per retrieval.}
+  \note{[Shruti] All three systems answer with exactly one call to the same model with the same prompt. System B retrieves twice with a rule-based reformulated query. System C can also take a step along the graph, chosen by a fixed rule: traverse while there is a frontier and the last step made progress, otherwise retrieve. So any difference between B and C comes from the graph and from how the walk starts.}
+\end{frame}
+
+% ---------------------------------------------------------------- 7
+\begin{frame}{Three graph settings separate method from contents}
+  \begin{columns}[T]
+    \begin{column}{0.45\textwidth}
+      \begin{itemize}
+        \item \textbf{2WikiMultiHopQA}: graph pooled from gold evidence triples
+        \item Pooling gives real choice at each entity (no oracle walk)
+        \item But pooling the validation split puts \alert{every evaluation chain} in the graph
+        \item \textbf{HotpotQA}: graph extracted by the LLM for \$\Rd[2]{costs.extract.usd}
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.53\textwidth}
+      \small
+      \begin{tabular}{@{}l>{\raggedright\arraybackslash}p{0.55\linewidth}@{}}
+        \toprule
+        Setting & What the graph holds \\
+        \midrule
+        Unmasked & every evaluation chain: \emph{upper bound} \\
+        Masked & minus edges only that question contributed \\
+        \textbf{Training split} & no validation chain: \textbf{primary} \\
+        \bottomrule
+      \end{tabular}
+      \vskip2mm
+      {\scriptsize\color{Muted}Training-split graph: \Ri{data.2w.kg.train.nodes} nodes, \Ri{data.2w.kg.train.edges} edges; seed coverage \Rp[0]{derived.kg.train.present_share} against \Rp[0]{derived.kg.devtrain.present_share} pooled.}
+    \end{column}
+  \end{columns}
+  \note{[Shruti] A graph holding only each question's own chain would be read like an answer key, so triples were pooled. Pooling the validation split, however, puts every evaluation question's own chain in the graph. Every System C result on 2WikiMultiHopQA is therefore reported in three settings. The training-split graph contains no validation chain and is the primary setting; it is also sparser.}
+\end{frame}
+
+% ---------------------------------------------------------------- 8
+\begin{frame}{The walk fails at hop two: the threshold rejects correct edges}
+  \begin{columns}[c]
+    \begin{column}{0.56\textwidth}
+      \includegraphics[width=\linewidth]{figures/hop2_slide.pdf}
+    \end{column}
+    \begin{column}{0.42\textwidth}
+      \begin{itemize}
+        \item Plain C dead-ends in \alert{\Rp[0]{2w.s.C_t2.dead_end_rate}} of walks
+        \item Correct edge ranked first in \Rp{derived.hop2.s.q.genuine_share} of genuine choices
+        \item Yet \Ri{offline.hop2.s.q.dead_ends_below_0.45} of \Ri{offline.hop2.s.q.with_any_outgoing_edge} second hops score below $\theta = 0.45$
+      \end{itemize}
+    \end{column}
+  \end{columns}
+  \takeaway{Notice: against the bare question, most correct second edges fall left of $\theta$.}
+  \runnote{$\theta$: dead-end threshold. Dead-end rate from the budget-sweep runs (Table 7.6). Offline test on the evaluation sample, from the gold bridge entity with the gold first edge.}
+  \note{[Shruti] With a budget of two, plain System C almost never went past one graph hop. Examined offline, the correct second edge usually ranks first but scores below the threshold, because it describes an entity the question does not name. This offline test starts from the gold bridge entity and conditions on the gold first edge, so it measures the mechanism after a correct first hop.}
+\end{frame}
+
+% ---------------------------------------------------------------- 9
+\begin{frame}{Path conditioning: score later hops with the path}
+  \[
+    q_h = q \oplus P_h, \qquad P_h = \mathrm{verb}(e^{*}_1) \oplus \dots \oplus \mathrm{verb}(e^{*}_{h-1})
+  \]
+  {\scriptsize\color{Muted}$q_h$ scoring query at hop $h$; $\mathrm{verb}(s,r,o)$ = \enquote{$s$'s $r$ is $o$.}; $e^{*}_i$ edge chosen at hop $i$; $\oplus$ joins texts; $P_1$ empty.}
+  \vskip2mm
+  \footnotesize
+  \begin{tabular}{@{}clll@{}}
+    \toprule
+    Hop & Scored against & Edge chosen & Score \\
+    \midrule
+    1 & $q$ & Men with Brooms's composer is Paul Gross. & \Rd{examples.trace.C.0} \\
+    \uncover<2->{2} & \uncover<2->{$q$} & \uncover<2->{Paul Gross's place of birth is Calgary.} & \uncover<2->{\Rd{examples.trace.C.3}\ \textcolor{SysB}{$< \theta$: dead end}} \\
+    \uncover<3->{2} & \uncover<3->{\alert{$q$ + path}} & \uncover<3->{Paul Gross's place of birth is Calgary.} & \uncover<3->{\Rd{examples.trace.PCC.3}\ \alert{$\geq \theta$: advance}} \\
+    \bottomrule
+  \end{tabular}
+  \vskip2mm
+  \onslide<3->{\begin{itemize}
+    \item No training, no extra model call; first hop and $\theta = 0.45$ unchanged
+  \end{itemize}}
+  \note{[Shruti] Every hop after the first is scored against the question followed by the sentences of the edges already taken. The path contains only edges the walk itself chose, never gold triples. In the worked example from Table 7.4, the second edge scores below the threshold against the question alone, and clears it once the path naming Paul Gross is added. The cost is one extra encoder pass per step.}
+\end{frame}
+
+% ---------------------------------------------------------------- 10
+\begin{frame}{Setup: held-out questions, paired statistics, a noise floor}
+  \begin{itemize}
+    \item \textbf{Sets}: \Ri{2w.s.A.n}-question samples per dataset; \Ri{2w.h.A.n} held-out 2Wiki questions, disjoint by id
+    \item \textbf{Design on the sample}: $\theta$ and path conditioning are in-sample there
+    \item \textbf{Metrics}: EM and F1 always together; tokens and time for cost
+    \item \textbf{Statistics}: paired bootstrap 95\% intervals; Holm over six planned tests
+    \item \textbf{Noise}: reruns change EM by up to \Rd{nondet.max_em_diff}; gaps under two points not read
+  \end{itemize}
+  \runnote{Headline results use the original runs; sweeps and diagnostics use repeat runs against the repeat baseline (Section 6.5).}
+  \note{[Shruti] The threshold and path conditioning were designed on the evaluation sample, so the held-out set is the out-of-sample check. Every difference is paired on the same questions with a 95 percent bootstrap interval. Two identical runs changed some answers and moved exact match by up to about one point, so differences under two points are not interpreted.}
+\end{frame}

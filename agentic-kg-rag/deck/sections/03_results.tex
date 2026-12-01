@@ -1,0 +1,172 @@
+\section{Results}
+
+% ---------------------------------------------------------------- 11
+\begin{frame}{Main comparison: ranking depends on dataset and metric}
+  \centering\small
+  \begin{tabular}{@{}llrrrc@{}}
+    \toprule
+    Data & System & EM & F1 & Tokens & Paired $\Delta$EM [95\% CI] \\
+    \midrule
+    2Wiki & A & \Rd{2w.s.A.em} & \Rd{2w.s.A.f1} & \Ri{2w.s.A.tokens} & \\
+     & B & \Rd{2w.s.B.em} & \textbf{\Rd{2w.s.B.f1}} & \Ri{2w.s.B.tokens} & B$-$A: \Rdci{cmp.2w.s.B-A.all.em} \\
+     & C & \textbf{\Rd{2w.s.C.em}} & \Rd{2w.s.C.f1} & \textbf{\Ri{2w.s.C.tokens}} & C$-$B: \Rdci{cmp.2w.s.C-B.all.em} \\
+    \midrule
+    HotpotQA & A & \Rd{hq.s.A.em} & \Rd{hq.s.A.f1} & \Ri{hq.s.A.tokens} & \\
+     & B & \textbf{\Rd{hq.s.B.em}} & \textbf{\Rd{hq.s.B.f1}} & \Ri{hq.s.B.tokens} & B$-$A: \Rdci{cmp.hq.s.B-A.all.em} \\
+     & C & \Rd{hq.s.C.em} & \Rd{hq.s.C.f1} & \textbf{\Ri{hq.s.C.tokens}} & C$-$B: \Rdci{cmp.hq.s.C-B.all.em} \\
+    \bottomrule
+  \end{tabular}
+  \raggedright
+  \begin{itemize}
+    \item 2Wiki: C leads B in EM but \alert{trails in F1}; C says \enquote{unavailable} for \Rp[0]{2w.s.C.abstain}
+    \item HotpotQA: C answers \Rmagci{cmp.hq.s.C-B.all.em} fewer questions exactly than B
+  \end{itemize}
+  \runnote{Original runs (Table 7.1--7.2). 2Wiki System C here: unmasked graph with gold seeds, an upper bound; the primary setting is on the graph-settings slide. Best value per dataset in bold.}
+  \note{[Vida] All six planned comparisons stay significant after Holm's adjustment. On 2WikiMultiHopQA the two metrics disagree: System C answers that the information is unavailable much more often, and those answers score zero, while System B's longer answers earn F1 credit without exact match. So more accurate is never said here without naming the metric. On HotpotQA, B leads and C is cheaper but clearly less accurate.}
+\end{frame}
+
+% ---------------------------------------------------------------- 12
+\begin{frame}{Path conditioning repairs hop two, held-out too}
+  \centering\small
+  \begin{tabular}{@{}llrcc@{}}
+    \toprule
+    Graph & Questions & PC-C EM & $\Delta$EM [95\% CI] & $\Delta$F1 [95\% CI] \\
+    \midrule
+    Training split & evaluation & \Rd{2w.s.PCCtrain.em} & \Rdci{cmp.2w.s.PCCtrain-Ctrain.all.em} & \Rdci{cmp.2w.s.PCCtrain-Ctrain.all.f1} \\
+     & held-out & \Rd{2w.h.PCCtrain.em} & \Rdci{cmp.2w.h.PCCtrain-Ctrain.all.em} & \Rdci{cmp.2w.h.PCCtrain-Ctrain.all.f1} \\
+    Unmasked & evaluation & \Rd{2w.s.PCC.em} & \Rdci{cmp.2w.s.PCC-C.all.em} & \Rdci{cmp.2w.s.PCC-C.all.f1} \\
+     & held-out & \Rd{2w.h.PCC.em} & \Rdci{cmp.2w.h.PCC-C.all.em} & \Rdci{cmp.2w.h.PCC-C.all.f1} \\
+    \bottomrule
+  \end{tabular}
+  \raggedright
+  \begin{itemize}
+    \item Gain sits on \alert{compositional} questions: \Rdci{cmp.2w.s.PCCtrain-Ctrain.compositional.em} (training split)
+    \item Holds at every threshold; repeat-run vs original PC-C: \Rdci{cmp.2w.s.PCCrepeat-PCC.all.em}
+  \end{itemize}
+  \runnote{$\Delta$ = PC-C $-$ C on the same graph. Evaluation-sample rows: training-split runs and original unmasked runs; held-out rows: one code version. Threshold sweep and rerun: repeat runs (Tables 7.5, 7.15).}
+  \note{[Vida] The gain held on held-out questions that played no part in designing the change, and in the primary training-split setting it is smaller but still clear. It sits on compositional questions, whose answer lies one edge beyond the bridge entity. Path conditioning improved exact match at every threshold in the sweep, though a lower threshold alone recovers part of the loss.}
+\end{frame}
+
+% ---------------------------------------------------------------- 13
+\begin{frame}{Graph settings: much of the lead depends on graph contents}
+  \begin{columns}[c]
+    \begin{column}{0.52\textwidth}
+      \includegraphics[width=\linewidth,height=0.66\textheight,keepaspectratio]{figures/settings_slide.pdf}
+    \end{column}
+    \begin{column}{0.46\textwidth}
+      \small
+      \begin{itemize}
+        \item \textbf{Primary} (training split): PC-C $-$ B = \Rdci{cmp.2w.s.PCCtrain-B.all.em} EM
+        \item But F1: \Rdci{cmp.2w.s.PCCtrain-B.all.f1}
+        \item At \Rp[0]{derived.tokratio.s.PCCtrain} of B's tokens
+        \item Plain C: no reliable lead (\Rdci{cmp.2w.h.Ctrain-B.all.em} held-out)
+        \item Unmasked \Rdci{cmp.2w.s.PCC-B.all.em}: an \alert{upper bound}
+      \end{itemize}
+    \end{column}
+  \end{columns}
+  \runnote{Evaluation sample: B and unmasked C, PC-C are original runs; masked and training-split rows are later runs, compared with the original B (no B run was made with that code). Held-out: one code version.}
+  \note{[Vida] Roughly half or more of PC-C's unmasked lead over System B depends on the graph holding the evaluation questions' own chains. In the primary setting, PC-C keeps a lead in exact match at about a third of B's tokens, but loses on F1, and plain System C has no reliable lead. The unmasked figures describe a graph that already contains every needed fact.}
+\end{frame}
+
+% ---------------------------------------------------------------- 14
+\begin{frame}{The primary-setting lead comes from comparison-type questions}
+  \begin{columns}[c]
+    \begin{column}{0.58\textwidth}
+      \includegraphics[width=\linewidth]{figures/types_slide.pdf}
+    \end{column}
+    \begin{column}{0.40\textwidth}
+      \small
+      \begin{itemize}
+        \item Compositional: PC-C \alert{level} with B, \Rdci{cmp.2w.s.PCCtrain-B.compositional.em}
+        \item Bridge-comp.: PC-C $-$ B = \Rdci{cmp.2w.s.PCCtrain-B.bridge_comparison.em}
+        \item There B trails A: \Rdci{cmp.2w.s.B-A.bridge_comparison.em}
+        \item Consistent with gold seeds, or B's weakness: \alert{neither isolated}
+      \end{itemize}
+    \end{column}
+  \end{columns}
+  \runnote{Training-split graph (primary), evaluation sample; held-out panel on a backup slide. A and B are the original runs.}
+  \note{[Vida] On compositional questions, path conditioning repairs the second hop, but without the evaluation chains in the graph this brings PC-C level with B rather than ahead. The lead comes from comparison and bridge-comparison questions, on which path conditioning changes nothing. System C starts there from both compared entities through gold seeds; System B is also weaker than System A on bridge-comparison questions. Neither explanation was isolated by an experiment.}
+\end{frame}
+
+% ---------------------------------------------------------------- 15
+\begin{frame}{Chain coverage: PC-C leads even with no gold triple}
+  \begin{columns}[c]
+    \begin{column}{0.58\textwidth}
+      \includegraphics[width=\linewidth]{figures/coverage_slide.pdf}
+    \end{column}
+    \begin{column}{0.40\textwidth}
+      \small
+      \begin{itemize}
+        \item Full chain present for only \Rp{misc.cov.s.full_share}
+        \item Full: PC-C $-$ B = \Rdci{misc.cov.s.vsB.PCCtrain.full}
+        \item Partly: PC-C trails B by \Rmagci{misc.cov.s.vsB.PCCtrain.partial}
+        \item None: PC-C $-$ B = \Rdci{misc.cov.s.vsB.PCCtrain.none}; \Rp[0]{misc.cov.s.none_cmptype_share} comparison-type
+      \end{itemize}
+    \end{column}
+  \end{columns}
+  \runnote{Training-split graph, evaluation sample (Table 7.11). Observational split: chain presence is not assigned at random and is tied to question type.}
+  \note{[Vida] This split is observational. The full chain was in the training-split graph for under a fifth of questions. Where it was, PC-C led B clearly; where the chain broke partway, PC-C was below B. Where no gold triple was present, PC-C still led, and most of those questions are comparison-type. So the lead does not require the full chain in the graph, and why it appears there is not explained.}
+\end{frame}
+
+% ---------------------------------------------------------------- 16
+\begin{frame}{Accuracy and cost: tokens differ, time hardly}
+  \begin{columns}[c]
+    \begin{column}{0.62\textwidth}
+      \includegraphics[width=\linewidth]{figures/frontier_slide.pdf}
+    \end{column}
+    \begin{column}{0.36\textwidth}
+      \small
+      \begin{itemize}
+        \item One model call each; cost is the tokens of that call
+        \item Median end-to-end time: A \Rd[2]{2w.l.A.wall_median}\,s, B \Rd[2]{2w.l.B.wall_median}\,s, C \Rd[2]{2w.l.C.wall_median}\,s, PC-C \Rd[2]{2w.l.PCC.wall_median}\,s
+        \item The training-split point (green) is the primary-setting PC-C
+      \end{itemize}
+    \end{column}
+  \end{columns}
+  \runnote{Curves: October ablation runs and the PC-C repeat run, unmasked graph, so their budget-two points differ slightly from the original runs. Time: sequential run on 100 questions (Table 7.18).}
+  \note{[Vida] At prompts of a few hundred tokens, a call's time is dominated by fixed overhead, so the systems differ in model cost, not in speed. The curves are in the unmasked setting; the green point shows PC-C on the primary training-split graph.}
+\end{frame}
+
+% ---------------------------------------------------------------- 17
+\begin{frame}{HotpotQA: with an extracted graph, the walk does not help}
+  \centering\small
+  \begin{tabular}{@{}lrrr@{}}
+    \toprule
+    System & EM & F1 & Tokens \\
+    \midrule
+    A & \Rd{hq.s.A.em} & \Rd{hq.s.A.f1} & \Ri{hq.s.A.tokens} \\
+    B & \textbf{\Rd{hq.s.B.em}} & \textbf{\Rd{hq.s.B.f1}} & \Ri{hq.s.B.tokens} \\
+    C & \Rd{hq.s.C.em} & \Rd{hq.s.C.f1} & \textbf{\Ri{hq.s.C.tokens}} \\
+    PC-C & \Rd{hq.s.PCC.em} & \Rd{hq.s.PCC.f1} & \Ri{hq.s.PCC.tokens} \\
+    \bottomrule
+  \end{tabular}
+  \raggedright
+  \begin{itemize}
+    \item Path conditioning: no measurable change, \Rdci{cmp.hq.s.PCC-C.all.em}
+    \item C trails B about equally on linked and unlinked bridge questions
+    \item More text helps C: four steps add \Rdci{cmp.hq.s.Ct4-C.all.em}
+  \end{itemize}
+  \runnote{Graph extracted by the LLM from the sample's passages; learned linker, no gold identifiers. Single runs.}
+  \note{[Vida] Only a minority of bridge questions have their two supporting passages joined by an edge, but C's deficit against B was about the same where they are linked as where they are not, so connectivity alone does not explain it, nor the null effect of path conditioning. Source passages and a larger budget helped C; even at four steps it stayed below B at the same budget.}
+\end{frame}
+
+% ---------------------------------------------------------------- 18
+\begin{frame}{Graph cost: cheap to update, but no saving at equal accuracy}
+  \begin{columns}[c]
+    \begin{column}{0.5\textwidth}
+      \includegraphics[width=\linewidth]{figures/amortization_slide.pdf}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \small
+      \begin{itemize}
+        \item HotpotQA extraction: \$\Rd[2]{costs.extract.usd}
+        \item Incremental update gives the \alert{identical graph} to a rebuild
+        \item Calls: \Ri{costs.update_calls.incremental} incremental against \Ri{costs.update_calls.rebuild_each} rebuilding per batch
+        \item Token break-even after \Ri{costs.amort.C-B.q_tokens} queries\dots
+        \item \dots at \Rd{costs.amort.C-B.em_gap} lower EM than B
+      \end{itemize}
+    \end{column}
+  \end{columns}
+  \runnote{Break-even in tokens against System B on HotpotQA (Table 7.21). A cheaper but less accurate system; there is no break-even at equal accuracy.}
+  \note{[Vida] Build times at this scale are within timing noise; the saving of an incremental update lies in model calls. The break-even figures describe how soon a cheaper but less accurate system recovers its graph's cost, and should not be read as a saving.}
+\end{frame}

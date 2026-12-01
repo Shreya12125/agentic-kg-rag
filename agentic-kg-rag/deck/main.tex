@@ -1,0 +1,128 @@
+% FYP Phase 1 review deck. Build with `make` in this directory (XeLaTeX).
+% Modes: pass \def\DeckMode{handout} or \def\DeckMode{notes} before \input{main}.
+\providecommand{\DeckMode}{talk}
+\def\ModeHandout{handout}\def\ModeNotes{notes}
+\ifx\DeckMode\ModeHandout
+  \documentclass[aspectratio=169,11pt,handout]{beamer}
+\else
+  \documentclass[aspectratio=169,11pt]{beamer}
+\fi
+\ifx\DeckMode\ModeHandout
+  \usepackage{pgfpages}
+  \pgfpagesuselayout{2 on 1}[a4paper,border shrink=6mm]
+\fi
+
+\usepackage{fontspec}
+% Calibri, as in the team's earlier review slides; Arial where Calibri is not installed.
+\def\CalibriDir{/Applications/Microsoft PowerPoint.app/Contents/Resources/DFonts/}
+\IfFileExists{\CalibriDir Calibri.ttf}{%
+  \setsansfont{Calibri}[Path=\CalibriDir, Extension=.ttf, UprightFont=Calibri, BoldFont=Calibrib,
+    ItalicFont=Calibrii, BoldItalicFont=Calibriz]}{\setsansfont{Arial}}
+\usefonttheme{professionalfonts}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{csquotes}
+\usepackage{siunitx}
+\sisetup{mode=text, reset-text-series=false, reset-text-shape=false}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, positioning, shapes.geometric}
+\usepackage{appendixnumberbeamer}
+\usepackage[authoryear,round]{natbib}
+% natbib's \citep loses its separators inside beamer frames; author and year are cited directly.
+\usepackage{url}\urlstyle{same}
+% DOIs in the body font (plainnat would otherwise set them in roman).
+\newcommand{\doi}[1]{doi: \url{#1}}
+\newcommand{\acite}[1]{(\citeauthor{#1}, \citeyear{#1})}
+\input{../thesis/generated/results_macros}
+
+% ---------------------------------------------------------------- palette
+% Black text and Amrita crimson as the single accent, as in the team's review slides.
+% Data colours are the Okabe-Ito hues of the thesis figures (colour-vision-deficiency safe).
+\definecolor{Ink}{HTML}{111111}
+\definecolor{Accent}{HTML}{111111}      % titles
+\definecolor{Highlight}{HTML}{9C1C3F}   % Amrita crimson: the one thing to notice
+\definecolor{Muted}{HTML}{6E6E6E}       % secondary text
+\definecolor{Rule}{HTML}{BFBFBF}
+\definecolor{SysA}{HTML}{666666}
+\definecolor{SysB}{HTML}{0072B2}
+\definecolor{SysC}{HTML}{E69F00}
+\definecolor{SysPCC}{HTML}{D55E00}
+
+% ---------------------------------------------------------------- theme
+\setbeamertemplate{navigation symbols}{}
+\setbeamercolor{normal text}{fg=Ink,bg=white}
+\setbeamercolor{frametitle}{fg=Accent,bg=white}
+\setbeamercolor{title}{fg=Ink}
+\setbeamercolor{alerted text}{fg=Highlight}
+\setbeamercolor{structure}{fg=Ink}
+\setbeamercolor{itemize item}{fg=Ink}
+\setbeamercolor{itemize subitem}{fg=Muted}
+\setbeamercolor{description item}{fg=Highlight}
+\setbeamerfont{frametitle}{size=\Large}
+\setbeamerfont{title}{size=\LARGE}
+\setbeamertemplate{itemize item}{\textbullet}
+\setbeamertemplate{itemize subitem}{\textendash}
+\setbeamersize{text margin left=12mm,text margin right=12mm}
+\setlength{\leftmargini}{1.3em}
+
+\newcommand{\ShortTitle}{Path-Conditioned KG Retrieval for Multi-Hop QA}
+\newcommand{\ShortAuthors}{Team C-17}
+
+\setbeamertemplate{headline}{\vskip4mm}
+\setbeamertemplate{frametitle}{%
+  \centering\usebeamerfont{frametitle}\usebeamercolor[fg]{frametitle}\insertframetitle\par\vskip1mm}
+
+\newif\ifbackup
+% Footer: team | short title | slide n / total (backup slides as B n).
+\setbeamertemplate{footline}{%
+  \hbox to \paperwidth{\hspace{12mm}{\tiny\color{Muted}\ShortAuthors}\hfill
+  {\tiny\color{Muted}\ShortTitle}\hfill
+  {\tiny\color{Muted}\ifbackup B\insertframenumber\else\insertframenumber\,/\,\inserttotalframenumber\fi}\hspace{12mm}}%
+  \vskip3mm}
+
+% Run-provenance and source footnote at the bottom of a frame.
+\newcommand{\runnote}[1]{\par\vfill{\footnotesize\color{Muted}#1\par}}
+\newcommand{\takeaway}[1]{{\small\color{Highlight}\textbf{#1}}}
+\newcommand{\pcc}{\textcolor{SysPCC}{\textbf{PC-C}}}
+
+\ifx\DeckMode\ModeNotes
+  \setbeameroption{show only notes}
+\fi
+
+\title{Agentic Knowledge Graph Retrieval with\\Path-Conditioned Traversal for\\Multi-Hop Question Answering}
+\date{28 October 2026}
+
+\begin{document}
+
+% ---------------------------------------------------------------- title
+\begin{frame}[plain,noframenumbering]
+  \centering
+  \vskip-2mm
+  \begin{tikzpicture}
+    \node[inner sep=0] (logo) {\includegraphics[height=10mm]{../thesis/images/univA.png}};
+    \node[right=3mm of logo, align=left, font=\scriptsize\bfseries, text=Muted] {DEPARTMENT OF\\ARTIFICIAL INTELLIGENCE\\COIMBATORE};
+  \end{tikzpicture}\par
+  \vskip4mm
+  {\usebeamerfont{title}\usebeamercolor[fg]{title}\inserttitle\par}
+  \vskip4mm
+  {\footnotesize\color{Muted}\textbf{Domain:} Natural Language Processing / Agentic AI / Knowledge Graphs\par}
+  \vskip3mm
+  {\footnotesize\color{Muted}\textbf{Student Details:}\par\vskip0.6mm
+  \begin{tabular}{@{}l@{\quad--\quad}l@{}}
+    1. Shruti Sivakumar & CB.SC.U4AIE23254 \\
+    2. Vida Nadheera S & CB.SC.U4AIE23244 \\
+    3. Shreya Sriram & CB.SC.U4AIE23248 \\
+  \end{tabular}\par}
+  \vskip3mm
+  {\footnotesize\color{Muted}\textbf{Team Number:} C-17\par
+  \textbf{Supervisor:} Dr.\ Ardra P.\ S., Assistant Professor (Sr.\ Gd.)\par
+  \vskip1.5mm FYP Phase 1 Review \textperiodcentered{} 28 October 2026\par}
+  \note{[Shreya] Introduce the team and the title. The thesis compares three ways of gathering evidence for multi-hop questions and repairs one failure of a graph walk.}
+\end{frame}
+
+\InputIfFileExists{sections/01_motivation}{}{}
+\InputIfFileExists{sections/02_method}{}{}
+\InputIfFileExists{sections/03_results}{}{}
+\InputIfFileExists{sections/04_conclusion}{}{}
+
+\end{document}

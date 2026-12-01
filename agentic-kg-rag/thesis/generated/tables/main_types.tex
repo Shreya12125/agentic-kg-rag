@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption[Exact match by question type on the evaluation samples (unmasked graph for 2WikiMultiHopQA)]{Exact match by question type on the evaluation samples (unmasked graph for 2WikiMultiHopQA). PC-C is path-conditioned System C. Best value per row in bold.}
+\label{tab:main-types}
+\begin{tabular}{lrrrrr}
+\toprule
+Question type & $n$ & A & B & C & PC-C \\
+\midrule
+Compositional & 449 & 0.194 & 0.325 & 0.263 & \textbf{0.566} \\
+Inference & 107 & 0.196 & 0.206 & 0.402 & \textbf{0.542} \\
+Comparison & 225 & 0.307 & 0.280 & \textbf{0.427} & 0.391 \\
+Bridge-comp. & 219 & 0.269 & 0.174 & 0.420 & \textbf{0.475} \\
+\midrule
+Bridge (HotpotQA) & 801 & 0.400 & \textbf{0.471} & 0.272 & 0.270 \\
+Comparison (HotpotQA) & 199 & \textbf{0.492} & 0.487 & 0.452 & 0.437 \\
+\bottomrule
+\end{tabular}
+\end{table}

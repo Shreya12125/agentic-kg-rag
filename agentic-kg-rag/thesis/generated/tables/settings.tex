@@ -1,0 +1,29 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption[System C and path-conditioned System C (PC-C) under the three graph settings, on the evaluation sample and the held-out set]{System C and path-conditioned System C (PC-C) under the three graph settings, on the evaluation sample and the held-out set. ``vs.\ B'' and ``vs.\ C'' are paired differences against System B and against plain System C in the same graph setting. Runs: on the evaluation sample, B and the unmasked C and PC-C are the original runs of Table~\ref{tab:main} and Section~\ref{sec:res-pathcond}, while the masked and training-split rows are later runs; no run of B was made with that later code. On the held-out set, every row comes from the same code. Differences are paired (same questions); intervals are 95\% bootstrap intervals (10{,}000 resamples, seed 42). $^{\dagger}$: interval includes zero.}
+\label{tab:settings}
+\begin{tabular}{llrrrccc}
+\toprule
+Graph setting & System & EM & F1 & Tokens & $\Delta$EM vs.\ B & $\Delta$F1 vs.\ B & $\Delta$EM vs.\ C \\
+\midrule
+\multicolumn{8}{l}{\textit{Evaluation sample (seed 42)}} \\
+Training split (primary) & C & 0.302 & 0.392 & 213 & \begin{tabular}[c]{@{}c@{}}$+$0.033$^{\dagger}$\\ {\tiny [$-$0.001, 0.067]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$-$0.112\\ {\tiny [$-$0.144, $-$0.081]}\end{tabular} & -- \\
+ & PC-C & 0.359 & 0.450 & 215 & \begin{tabular}[c]{@{}c@{}}$+$0.090\\ {\tiny [0.056, 0.125]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$-$0.053\\ {\tiny [$-$0.085, $-$0.022]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.057\\ {\tiny [0.037, 0.078]}\end{tabular} \\
+Own edges masked & C & 0.315 & 0.403 & 199 & \begin{tabular}[c]{@{}c@{}}$+$0.046\\ {\tiny [0.011, 0.081]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$-$0.100\\ {\tiny [$-$0.133, $-$0.069]}\end{tabular} & -- \\
+ & PC-C & 0.382 & 0.466 & 202 & \begin{tabular}[c]{@{}c@{}}$+$0.113\\ {\tiny [0.076, 0.150]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$-$0.037\\ {\tiny [$-$0.070, $-$0.005]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.067\\ {\tiny [0.046, 0.088]}\end{tabular} \\
+Unmasked (upper bound) & C & 0.349 & 0.433 & 154 & \begin{tabular}[c]{@{}c@{}}$+$0.080\\ {\tiny [0.043, 0.118]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$-$0.070\\ {\tiny [$-$0.105, $-$0.035]}\end{tabular} & -- \\
+ & PC-C & 0.504 & 0.580 & 157 & \begin{tabular}[c]{@{}c@{}}$+$0.235\\ {\tiny [0.196, 0.274]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.077\\ {\tiny [0.041, 0.112]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.155\\ {\tiny [0.128, 0.182]}\end{tabular} \\
+(reference) & B & 0.269 & 0.504 & 666 & -- & -- & -- \\
+\midrule
+\multicolumn{8}{l}{\textit{Held-out set (seed 7)}} \\
+Training split (primary) & C & 0.306 & 0.404 & 213 & \begin{tabular}[c]{@{}c@{}}$+$0.015$^{\dagger}$\\ {\tiny [$-$0.020, 0.048]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$-$0.138\\ {\tiny [$-$0.169, $-$0.107]}\end{tabular} & -- \\
+ & PC-C & 0.366 & 0.465 & 215 & \begin{tabular}[c]{@{}c@{}}$+$0.075\\ {\tiny [0.041, 0.108]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$-$0.077\\ {\tiny [$-$0.107, $-$0.046]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.060\\ {\tiny [0.041, 0.080]}\end{tabular} \\
+Own edges masked & C & 0.312 & 0.408 & 204 & \begin{tabular}[c]{@{}c@{}}$+$0.021$^{\dagger}$\\ {\tiny [$-$0.014, 0.055]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$-$0.133\\ {\tiny [$-$0.164, $-$0.102]}\end{tabular} & -- \\
+ & PC-C & 0.389 & 0.481 & 206 & \begin{tabular}[c]{@{}c@{}}$+$0.098\\ {\tiny [0.063, 0.133]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$-$0.061\\ {\tiny [$-$0.093, $-$0.030]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.077\\ {\tiny [0.057, 0.097]}\end{tabular} \\
+Unmasked (upper bound) & C & 0.339 & 0.427 & 159 & \begin{tabular}[c]{@{}c@{}}$+$0.048\\ {\tiny [0.011, 0.084]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$-$0.115\\ {\tiny [$-$0.148, $-$0.082]}\end{tabular} & -- \\
+ & PC-C & 0.483 & 0.570 & 162 & \begin{tabular}[c]{@{}c@{}}$+$0.192\\ {\tiny [0.156, 0.227]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.029$^{\dagger}$\\ {\tiny [$-$0.004, 0.061]}\end{tabular} & \begin{tabular}[c]{@{}c@{}}$+$0.144\\ {\tiny [0.120, 0.169]}\end{tabular} \\
+(reference) & B & 0.291 & 0.542 & 658 & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{table}

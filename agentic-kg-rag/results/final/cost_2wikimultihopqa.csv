@@ -1,0 +1,11 @@
+item,em,f1,llm_calls,tokens,llm_latency_mean_s,llm_latency_median_s,wall_mean_s,construction_seconds,construction_peak_memory_mb,nodes,edges,graph_seconds,llm_seconds,records
+"System A, per query",0.236,0.4109604414917728,1.0,377.231,0.9430506452663685,0.8473285624932032,,,,,,,,
+"System B, per query",0.269,0.5036763822177135,1.0,666.13,0.8763033788640169,0.7980243750207592,,,,,,,,
+"System C, per query",0.349,0.43344104784104787,1.0,154.232,0.8427006466781022,0.7785570415144321,,,,,,,,
+"Graph construction, one-time (median of 3 runs)",,,0.0,0.0,,,,6.661,2015.4,165826.0,171536.0,,,
+"Update, batch 1 (incremental)",,,0.0,0.0,,,,0.1901,,74028.0,72120.0,0.1901,0.0,60010.0
+"Update, batch 1 (rebuild)",,,0.0,0.0,,,,0.1766,,74028.0,72120.0,0.1766,0.0,60010.0
+"Update, batch 2 (incremental)",,,0.0,0.0,,,,0.1945,,126012.0,127380.0,0.1945,0.0,60010.0
+"Update, batch 2 (rebuild)",,,0.0,0.0,,,,0.3697,,126012.0,127380.0,0.3697,0.0,120020.0
+"Update, batch 3 (incremental)",,,0.0,0.0,,,,0.1857,,165826.0,171536.0,0.1857,0.0,60010.0
+"Update, batch 3 (rebuild)",,,0.0,0.0,,,,0.5296,,165826.0,171536.0,0.5296,0.0,180030.0

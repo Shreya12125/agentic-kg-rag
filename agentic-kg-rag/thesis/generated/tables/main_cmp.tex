@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption[Paired differences between the systems of Table~\ref{tab:main}]{Paired differences between the systems of Table~\ref{tab:main}. Differences are paired (same questions); intervals are 95\% bootstrap intervals (10{,}000 resamples, seed 42). $^{\dagger}$: interval includes zero.}
+\label{tab:main-cmp}
+\begin{tabular}{llccc}
+\toprule
+Dataset & Difference & $\Delta$EM [95\% CI] & $\Delta$F1 [95\% CI] & McNemar $p$ \\
+\midrule
+2WikiMultiHopQA & B $-$ A & $+$0.033 [0.007, 0.058] & $+$0.093 [0.068, 0.118] & 0.016 \\
+2WikiMultiHopQA & C $-$ B & $+$0.080 [0.043, 0.118] & $-$0.070 [$-$0.105, $-$0.035] & 3.8e-05 \\
+2WikiMultiHopQA & C $-$ A & $+$0.113 [0.078, 0.148] & $+$0.022 [$-$0.011, 0.056]$^{\dagger}$ & 2.3e-10 \\
+\midrule
+HotpotQA & B $-$ A & $+$0.056 [0.034, 0.078] & $+$0.067 [0.047, 0.087] & 9.7e-07 \\
+HotpotQA & C $-$ B & $-$0.166 [$-$0.197, $-$0.135] & $-$0.227 [$-$0.256, $-$0.198] & 8e-24 \\
+HotpotQA & C $-$ A & $-$0.110 [$-$0.139, $-$0.081] & $-$0.160 [$-$0.189, $-$0.132] & 9.9e-13 \\
+\bottomrule
+\end{tabular}
+\end{table}

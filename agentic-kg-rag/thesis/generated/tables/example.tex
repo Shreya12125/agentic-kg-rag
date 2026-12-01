@@ -1,0 +1,23 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption[Worked example: traversal trace]{Worked example: traversal trace for the question ``What is the place of birth of the composer of film Men With Brooms?'' (gold answer: Calgary). The three highest-scoring candidate edges are shown at each graph hop. Stored answers: C ``Not provided.'', PC-C ``Calgary'', B ``Calgary, Alberta''. The example is the first compositional question of the evaluation sample on which C dead-ends at the second hop and PC-C answers correctly.}
+\label{tab:example}
+\begin{tabular}{clp{0.52\linewidth}rl}
+\toprule
+Hop & Scored against & Candidate edge & Score & Decision \\
+\midrule
+\multicolumn{5}{l}{\textit{(a) System C: every hop scored against the question}} \\
+1 & question & Men with Brooms's composer is Paul Gross. & 0.592 & advance \\
+ &  & Men with Brooms's director is Paul Gross. & 0.485 &  \\
+ &  & Paul Gross's place of birth is Calgary. & 0.305 &  \\
+2 & question & Paul Gross's place of birth is Calgary. & 0.305 & dead end ($<0.45$) \\
+\midrule
+\multicolumn{5}{l}{\textit{(b) PC-C: hops after the first scored against the question and the path}} \\
+1 & question & Men with Brooms's composer is Paul Gross. & 0.592 & advance \\
+ &  & Men with Brooms's director is Paul Gross. & 0.485 &  \\
+ &  & Paul Gross's place of birth is Calgary. & 0.305 &  \\
+2 & question + path & Paul Gross's place of birth is Calgary. & 0.480 & advance \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,25 @@
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption[Incremental update against full rebuild, with the source data split into three sequential batches]{Incremental update against full rebuild, with the source data split into three sequential batches. After every batch both graphs had identical node and edge sets and labels, and traversal selected the same edge for all 200 test questions. Build time is graph assembly alone from records already in memory, without reading or decoding files, as the median of three repetitions, so it is lower than the construction times of Table~\ref{tab:construction}. At this scale build times are within timing noise (for example, HotpotQA batch 1); the saving of an incremental update lies in model calls: 9,828 calls in total for incremental updates against 19,656 for rebuilding after every batch.}
+\label{tab:update}
+\begin{tabular}{lrlrrrrr}
+\toprule
+Dataset & Batch & Method & Records read & Build (s) & LLM calls & Nodes & Edges \\
+\midrule
+2WikiMultiHopQA & 1 & incremental & 60,010 & 0.19 & 0 & 74,028 & 72,120 \\
+2WikiMultiHopQA & 1 & rebuild & 60,010 & 0.18 & 0 & 74,028 & 72,120 \\
+2WikiMultiHopQA & 2 & incremental & 60,010 & 0.19 & 0 & 126,012 & 127,380 \\
+2WikiMultiHopQA & 2 & rebuild & 120,020 & 0.37 & 0 & 126,012 & 127,380 \\
+2WikiMultiHopQA & 3 & incremental & 60,010 & 0.19 & 0 & 165,826 & 171,536 \\
+2WikiMultiHopQA & 3 & rebuild & 180,030 & 0.53 & 0 & 165,826 & 171,536 \\
+\midrule
+HotpotQA & 1 & incremental & 3,276 & 0.45 & 3,276 & 30,462 & 38,498 \\
+HotpotQA & 1 & rebuild & 3,276 & 0.15 & 3,276 & 30,462 & 38,498 \\
+HotpotQA & 2 & incremental & 3,276 & 0.58 & 3,276 & 57,775 & 76,606 \\
+HotpotQA & 2 & rebuild & 6,552 & 0.75 & 6,552 & 57,775 & 76,606 \\
+HotpotQA & 3 & incremental & 3,276 & 0.18 & 3,276 & 83,101 & 114,576 \\
+HotpotQA & 3 & rebuild & 9,828 & 1.21 & 9,828 & 83,101 & 114,576 \\
+\bottomrule
+\end{tabular}
+\end{table}
