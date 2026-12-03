@@ -66,7 +66,7 @@ _URL = (
 )
 # Empty until the first download has been hashed; while empty, the
 # file's hash is printed rather than checked.
-_SHA256 = ""
+_SHA256 = "15fa63794d18a94ce12411aca6e2327e65b6e83b0b1490efab3f1962e48abf3b"
 
 MUSIQUE_DIR = RAW_DIR / "musique"
 _DEV_JSONL = MUSIQUE_DIR / "musique_ans_v1.0_dev.jsonl"
