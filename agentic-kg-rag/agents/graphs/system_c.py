@@ -23,7 +23,11 @@ from langgraph.graph import END, START, StateGraph
 
 from agents.nodes.entity_linker import make_entity_linker_node
 from agents.nodes.generate import generate_node
-from agents.nodes.graph_traverse import DEAD_END_SIMILARITY_THRESHOLD, make_graph_traverse_node
+from agents.nodes.graph_traverse import (
+    DEAD_END_SIMILARITY_THRESHOLD,
+    DEFAULT_THRESHOLD_DECAY,
+    make_graph_traverse_node,
+)
 from agents.nodes.vector_retrieve import DEFAULT_TOP_K, make_vector_retrieve_node
 from agents.router import TARGET_HOPS_C, make_adaptive_route_system_c, make_route_system_c
 from agents.state import AgentState, initial_state
@@ -64,6 +68,10 @@ def build_system_c_graph(
     attach_sources: bool = False,
     excluded_edges: frozenset = frozenset(),
     dead_end_threshold: float = DEAD_END_SIMILARITY_THRESHOLD,
+    dynamic_threshold: bool = False,
+    threshold_decay: float = DEFAULT_THRESHOLD_DECAY,
+    path_top_k: int = 1,
+    detect_cycles: bool = False,
 ):
     if adaptive_threshold is None:
         route_system_c = make_route_system_c(target_hops, allow_traverse=allow_traverse)
@@ -79,7 +87,10 @@ def build_system_c_graph(
     graph.add_node("traverse", make_graph_traverse_node(
         knowledge_graph, condition_on_path=condition_on_path,
         passages=example.passages if attach_sources else None, excluded_edges=excluded_edges,
-        dead_end_threshold=dead_end_threshold))
+        dead_end_threshold=dead_end_threshold, dynamic_threshold=dynamic_threshold,
+        threshold_decay=threshold_decay, top_k=path_top_k,
+        walk_hops=target_hops if adaptive_threshold is None else DEFAULT_MAX_HOPS,
+        detect_cycles=detect_cycles))
     graph.add_node("generate", generate_node)
 
     # Entity linking spends no hop and no call, and hop_count/call_count
@@ -111,6 +122,10 @@ def run_system_c(
     attach_sources: bool = False,
     edge_mask=None,
     dead_end_threshold: float = DEAD_END_SIMILARITY_THRESHOLD,
+    dynamic_threshold: bool = False,
+    threshold_decay: float = DEFAULT_THRESHOLD_DECAY,
+    path_top_k: int = 1,
+    detect_cycles: bool = False,
 ) -> SystemResult:
     """Answer one question with System C.
 
@@ -143,6 +158,12 @@ def run_system_c(
     edge keys hidden from Graph-Traverse for that question (see
     `data.kg_2wiki.OwnOnlyEdgeMask`); the graph itself is not modified.
 
+    `dynamic_threshold`, `threshold_decay`, `path_top_k` (Graph-
+    Traverse's `top_k`, named apart from the retrieval depth `k`), and
+    `detect_cycles` are the opt-in walk refinements of
+    `agents.nodes.graph_traverse`; the lookahead plans to `target_hops`,
+    or to `max_hops` under adaptive stopping.
+
     `knowledge_graph` must be supplied by the caller (see
     `data.kg_2wiki.load_dense_graph`) rather than built here, since it
     is shared across every question in an evaluation run. To pass this
@@ -156,7 +177,8 @@ def run_system_c(
         linker=linker, adaptive_threshold=adaptive_threshold,
         condition_on_path=condition_on_path, attach_sources=attach_sources,
         excluded_edges=edge_mask(example) if edge_mask is not None else frozenset(),
-        dead_end_threshold=dead_end_threshold,
+        dead_end_threshold=dead_end_threshold, dynamic_threshold=dynamic_threshold,
+        threshold_decay=threshold_decay, path_top_k=path_top_k, detect_cycles=detect_cycles,
     )
 
     state = initial_state(example.question, max_hops=max_hops, max_calls=max_calls)

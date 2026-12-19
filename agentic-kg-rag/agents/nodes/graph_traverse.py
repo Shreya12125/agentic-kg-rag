@@ -53,6 +53,29 @@ Because this was found on the evaluation sample, it was re-checked on
 second hops rise from 154 to 369 of 511, dead ends fall from 295 to 44,
 and the share of advancing hops that are correct rises from 71.3% to
 79.0%.
+
+Opt-in walk refinements (not yet measured)
+-------------------------------------------
+Three further options are off by default, so every reported
+configuration is unchanged; `eval/phase3_experiments.py` measures them.
+
+- `dynamic_threshold`: the dead-end threshold falls by
+  `threshold_decay` for each position further along the walk path
+  (hop 1 uses the base value, hop 2 the base minus one decay, and so
+  on), on the same reasoning as path conditioning: a correct later edge
+  is further from the question's own wording.
+- `top_k > 1`: instead of committing to the single best-scoring edge,
+  the `top_k` best edges above the threshold are each extended by a
+  lookahead to the end of the hop budget (`walk_hops`), keeping the
+  `top_k` best edges at every depth, and the first edge of the path with
+  the highest cumulative score (the sum of its edges' scores) is taken.
+  The walk still advances one edge per hop, so hop and cost accounting
+  are unchanged, and the lookahead is recomputed at the next hop. It
+  spends encoder calls only, no LLM call. At the last hop of the budget
+  there is nothing to look ahead to and the choice is the plain argmax.
+- `detect_cycles`: edges into an entity the walk has already visited
+  (its seeds or any entity it has moved to, kept in
+  `visited_entities`) are not candidates.
 """
 
 from __future__ import annotations
@@ -60,10 +83,12 @@ from __future__ import annotations
 import networkx as nx
 import numpy as np
 
+from agents.router import TARGET_HOPS_C
 from agents.state import AgentState
 from retrieval.embed import encode
 
 DEAD_END_SIMILARITY_THRESHOLD = 0.45
+DEFAULT_THRESHOLD_DECAY = 0.05
 
 def verbalize_triple(subject_name: str, relation: str, object_name: str) -> str:
     """Render a (subject, relation, object) triple as a short natural-language sentence.
@@ -88,6 +113,11 @@ def make_graph_traverse_node(
     passages=None,
     excluded_edges: frozenset = frozenset(),
     dead_end_threshold: float = DEAD_END_SIMILARITY_THRESHOLD,
+    dynamic_threshold: bool = False,
+    threshold_decay: float = DEFAULT_THRESHOLD_DECAY,
+    top_k: int = 1,
+    walk_hops: int = TARGET_HOPS_C,
+    detect_cycles: bool = False,
 ):
     """Build a Graph-Traverse node bound to the dense knowledge graph.
 
@@ -112,21 +142,65 @@ def make_graph_traverse_node(
 
     `dead_end_threshold` defaults to the value used in every reported
     configuration and is exposed only for a sensitivity sweep.
+
+    `dynamic_threshold` and `threshold_decay`, `top_k` and `walk_hops`
+    (the hop budget the lookahead plans to), and `detect_cycles` are the
+    opt-in refinements described in the module docstring. At their
+    defaults the node behaves exactly as before they existed.
     """
     by_title = {}
     for passage in passages or []:
         by_title.setdefault(_normalize_title(passage.title), passage.text)
 
-    def graph_traverse_node(state: AgentState) -> dict:
+    def threshold_at(position: int) -> float:
+        """The dead-end threshold for the `position`-th edge of the walk path (1-based)."""
+        if not dynamic_threshold:
+            return dead_end_threshold
+        return dead_end_threshold - threshold_decay * (position - 1)
+
+    def candidates_from(entities, visited) -> list[tuple[str, str]]:
         candidates = []  # (object_qid, verbalized_text)
-        for entity in state["entity_frontier"]:
+        for entity in entities:
             if entity not in graph:
                 continue
             for _subject, obj_qid, data in graph.out_edges(entity, data=True):
                 if excluded_edges and (entity, data["relation"], obj_qid) in excluded_edges:
                     continue
+                if obj_qid in visited:
+                    continue
                 text = verbalize_triple(graph.nodes[entity]["name"], data["relation"], graph.nodes[obj_qid]["name"])
                 candidates.append((obj_qid, text))
+        return candidates
+
+    def score(question: str, texts: list[str], path: list[str]) -> np.ndarray:
+        candidate_embeddings = encode(texts)
+        query = question
+        if condition_on_path and path:
+            query = query + " " + " ".join(path)
+        question_embedding = encode([query])[0]
+        return candidate_embeddings @ question_embedding  # both L2-normalized: inner product = cosine similarity
+
+    def best_continuation(question: str, entity: str, path: list[str], visited: set, depth: int) -> float:
+        """Highest cumulative score of up to `depth` further edges from `entity`, keeping the `top_k` best per step."""
+        if depth == 0:
+            return 0.0
+        candidates = candidates_from([entity], visited)
+        if not candidates:
+            return 0.0
+        scores = score(question, [text for _, text in candidates], path)
+        threshold = threshold_at(len(path) + 1)
+        best = 0.0
+        for index in np.argsort(-scores, kind="stable")[:top_k]:
+            if scores[index] < threshold:
+                break
+            obj_qid, text = candidates[index]
+            onward = visited | {obj_qid} if detect_cycles else visited
+            best = max(best, float(scores[index]) + best_continuation(question, obj_qid, path + [text], onward, depth - 1))
+        return best
+
+    def graph_traverse_node(state: AgentState) -> dict:
+        visited = (set(state.get("visited_entities", ())) | set(state["entity_frontier"])) if detect_cycles else set()
+        candidates = candidates_from(state["entity_frontier"], visited)
 
         if not candidates:
             # No frontier entity has any outgoing edge at all.
@@ -134,17 +208,28 @@ def make_graph_traverse_node(
                     "last_action": "traverse", "last_evidence_score": 0.0}
 
         texts = [text for _, text in candidates]
-        candidate_embeddings = encode(texts)
-        query = state["question"]
-        if condition_on_path and state.get("walk_path"):
-            query = query + " " + " ".join(state["walk_path"])
-        question_embedding = encode([query])[0]
-        scores = candidate_embeddings @ question_embedding  # both L2-normalized: inner product = cosine similarity
+        path = state.get("walk_path") or []
+        scores = score(state["question"], texts, path)
 
         best_index = int(np.argmax(scores))
         best_score = float(scores[best_index])
+        threshold = threshold_at(len(path) + 1)
 
-        if best_score < dead_end_threshold:
+        lookahead = walk_hops - state["hop_count"] - 1
+        if top_k > 1 and lookahead > 0 and best_score >= threshold:
+            totals = {}
+            for index in np.argsort(-scores, kind="stable")[:top_k]:
+                if scores[index] < threshold:
+                    break
+                obj_qid, text = candidates[index]
+                onward = visited | {obj_qid} if detect_cycles else visited
+                totals[int(index)] = float(scores[index]) + best_continuation(
+                    state["question"], obj_qid, path + [text], onward, lookahead)
+            # Ties go to the higher-scoring first edge, the order `totals` was filled in.
+            best_index = max(totals, key=totals.get)
+            best_score = float(scores[best_index])
+
+        if best_score < threshold:
             # Every candidate looks unrelated to the question — a real
             # search was performed, it just found nothing worth acting
             # on, so this is reported as a dead end rather than
@@ -166,6 +251,7 @@ def make_graph_traverse_node(
             "accumulated_context": context,
             "walk_path": [best_text],
             "entity_frontier": {best_object_qid},
+            "visited_entities": set(state["entity_frontier"]) | {best_object_qid},
             "hop_count": 1,
             "made_progress": True,
             "graph_hops": 1,

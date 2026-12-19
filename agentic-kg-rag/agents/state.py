@@ -58,6 +58,11 @@ edge). The fixed-budget routers ignore both.
 `walk_path` accumulates the verbalized edges the walk has taken, so a
 later hop can be scored against the question together with the path
 that led to it (`make_graph_traverse_node(..., condition_on_path=True)`).
+
+`visited_entities` accumulates (by set union) every entity the walk has
+stood on: the frontier each Graph-Traverse hop started from and the
+entity it moved to. Only cycle detection
+(`make_graph_traverse_node(..., detect_cycles=True)`) reads it.
 """
 
 from __future__ import annotations
@@ -86,6 +91,7 @@ class AgentState(TypedDict):
     last_action: str  # "retrieve" or "traverse"; empty before the first hop
     last_evidence_score: float  # question similarity of the best new evidence from the last hop
     walk_path: Annotated[list[str], operator.add]  # verbalized edges Graph-Traverse has taken, in order
+    visited_entities: Annotated[set[EntityID], operator.or_]  # entities the walk has stood on
 
 
 def initial_state(
@@ -119,4 +125,5 @@ def initial_state(
         last_action="",
         last_evidence_score=0.0,
         walk_path=[],
+        visited_entities=set(),
     )
