@@ -1,0 +1,9 @@
+﻿ dataset      variant               baseline    n    em  em_baseline  em_difference  ci_low  ci_high    f1  f1_difference  tokens  tokens_baseline  mean_graph_hops  dead_end_rate  truncated
+hotpotqa   C_improved      C, original graph 1000 0.309        0.308          0.001  -0.011    0.013 0.422          0.001 200.223          192.365            0.891          0.788          0
+hotpotqa   C_improved                      B 1000 0.309        0.474         -0.165  -0.197   -0.134 0.422         -0.226 200.223          777.275            0.891          0.788          0
+hotpotqa PCC_improved C_cond, original graph 1000 0.307        0.303          0.004  -0.008    0.016 0.418          0.003 200.677          192.781            0.937          0.742          0
+hotpotqa PCC_improved                      B 1000 0.307        0.474         -0.167  -0.197   -0.136 0.418         -0.230 200.677          777.275            0.937          0.742          0
+ musique   C_improved      C, original graph 1000 0.099        0.094          0.005  -0.004    0.014 0.200          0.004 277.257          270.965            0.757          0.718          0
+ musique   C_improved                      B 1000 0.099        0.243         -0.144  -0.170   -0.118 0.200         -0.192 277.257          816.732            0.757          0.718          0
+ musique PCC_improved C_cond, original graph 1000 0.101        0.094          0.007  -0.001    0.016 0.204          0.004 278.147          271.888            0.849          0.626          0
+ musique PCC_improved                      B 1000 0.101        0.243         -0.142  -0.167   -0.117 0.204         -0.189 278.147          816.732            0.849          0.626          0

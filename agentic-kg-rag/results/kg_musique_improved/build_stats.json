@@ -1,0 +1,90 @@
+{
+  "stages": {
+    "build": {
+      "records": 11515,
+      "triples": 121895,
+      "skipped_self_loop": 323,
+      "skipped_empty": 30,
+      "duplicate_triples": 3246
+    },
+    "relations": {
+      "self_loops_dropped": 0,
+      "duplicate_edges_merged": 18,
+      "edges_filtered": 0,
+      "relations_changed": 1512,
+      "distinct_relations_before": 16574,
+      "distinct_relations_after": 16519,
+      "edges_with_canonical_relation": 70284
+    },
+    "merge": {
+      "self_loops_dropped": 577,
+      "duplicate_edges_merged": 427,
+      "edges_filtered": 0,
+      "matched_pairs": 20131,
+      "ambiguous_names": 2686,
+      "pairs_skipped_ambiguous": 13505,
+      "merged_groups": 5038,
+      "nodes_merged_away": 6342,
+      "nodes_before": 90212,
+      "nodes_after": 83870
+    },
+    "clean": {
+      "self_loops_dropped": 0,
+      "duplicate_edges_merged": 0,
+      "edges_filtered": 2336,
+      "isolated_nodes_dropped": 693,
+      "small_components_dropped": 1697,
+      "small_component_edges_dropped": 1713,
+      "nodes_after": 79783,
+      "edges_after": 113225
+    },
+    "confidence": {
+      "mean_confidence": 0.4620516027617755,
+      "edges_with_multiple_sources": 569
+    }
+  },
+  "density_original": {
+    "nodes": 90212,
+    "edges": 118296,
+    "nodes_with_out_edges": 29215,
+    "mean_out_degree_nonzero": 4.049152832449084,
+    "nodes_with_multiple_out_edges": 17627,
+    "seed_entities": 1304,
+    "seeds_present": 1147,
+    "seeds_with_choice": 1089,
+    "median_seed_out_degree": 7,
+    "hops": 2612,
+    "hops_recoverable": 1295,
+    "consecutive_hop_pairs": 1566,
+    "consecutive_hop_pairs_linked": 214,
+    "questions_with_linked_chain": 107,
+    "questions_with_measured_chain": 979,
+    "answers_present_as_node": 723,
+    "questions": 1000,
+    "linked_chain_2hop": "99/515",
+    "linked_chain_3hop": "8/317",
+    "linked_chain_4hop": "0/147"
+  },
+  "density_improved": {
+    "nodes": 79783,
+    "edges": 113225,
+    "nodes_with_out_edges": 26323,
+    "mean_out_degree_nonzero": 4.301371424229761,
+    "nodes_with_multiple_out_edges": 17089,
+    "seed_entities": 1304,
+    "seeds_present": 1112,
+    "seeds_with_choice": 1062,
+    "median_seed_out_degree": 7,
+    "hops": 2612,
+    "hops_recoverable": 1243,
+    "consecutive_hop_pairs": 1566,
+    "consecutive_hop_pairs_linked": 228,
+    "questions_with_linked_chain": 121,
+    "questions_with_measured_chain": 979,
+    "answers_present_as_node": 642,
+    "questions": 1000,
+    "linked_chain_2hop": "113/515",
+    "linked_chain_3hop": "8/317",
+    "linked_chain_4hop": "0/147"
+  }
+}

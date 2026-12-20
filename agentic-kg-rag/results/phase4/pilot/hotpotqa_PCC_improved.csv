@@ -1,0 +1,51 @@
+qid,system,benchmark,question_type,gold_answer,predicted_answer,predicted_answer_normalized,em,f1,llm_calls,total_tokens,latency_seconds,truncated,hops_used,graph_hops,dead_ends,wall_seconds,model_version,system_fingerprint
+5ae143ed55429920d5234360,PCC_improved,hotpotqa,bridge,1755,Not provided.,not provided,0,0.0,1,94,1.8892053000163287,False,2,1,1,3.2680387999862432,gpt-4o-mini-2024-07-18,fp_180952c101
+5abc19705542993a06baf86e,PCC_improved,hotpotqa,bridge,Dutch,Not provided.,not provided,0,0.0,1,79,1.2337919000419788,False,2,1,1,2.356594100012444,gpt-4o-mini-2024-07-18,fp_1290208eaf
+5ac3e0f7554299194317388b,PCC_improved,hotpotqa,bridge,Kevin Spacey,Kevin Spacey,kevin spacey,1,1.0,1,93,0.8603971999837086,False,2,2,0,2.4541314999805763,gpt-4o-mini-2024-07-18,fp_caf8584bb0
+5ae518655542993aec5ec139,PCC_improved,hotpotqa,bridge,40 members,Senate,senate,0,0.0,1,91,0.9158393999678083,False,2,1,1,2.6626566000049934,gpt-4o-mini-2024-07-18,fp_00c645802c
+5ab985eb554299131ca42360,PCC_improved,hotpotqa,comparison,Greyia,Calibanus,calibanus,0,0.0,1,81,0.8594927999656647,False,2,1,1,2.7682298999861814,gpt-4o-mini-2024-07-18,fp_9724db4c07
+5a8753d95542994846c1cd63,PCC_improved,hotpotqa,comparison,yes,John Updike,john updike,0,0.0,1,90,1.0188055000035092,False,2,1,1,2.5306144999922253,gpt-4o-mini-2024-07-18,fp_caf8584bb0
+5ab97d0a5542996be202051e,PCC_improved,hotpotqa,bridge,John André,Benedict Arnold,benedict arnold,0,0.0,1,98,0.8751273000380024,False,2,2,0,2.5847655999823473,gpt-4o-mini-2024-07-18,fp_b2849ea4f4
+5adef1b35542993a75d263af,PCC_improved,hotpotqa,bridge,Salma Hayek Pinault,Penélope Cruz and Salma Hayek,penélope cruz and salma hayek,0,0.5,1,253,1.0921015999629162,False,2,0,1,2.9662721000495367,gpt-4o-mini-2024-07-18,fp_7a908dfa51
+5a73b55855429978a71e9086,PCC_improved,hotpotqa,bridge,Gatwick Airport,Gatwick Airport,gatwick airport,1,1.0,1,93,1.032087700034026,False,2,1,1,2.758723300008569,gpt-4o-mini-2024-07-18,fp_9724db4c07
+5ae80919554299540e5a56f6,PCC_improved,hotpotqa,bridge,The Changing Scottish Landscape,Cairnburgh Castle,cairnburgh castle,0,0.0,1,110,0.6969984999741428,False,2,2,0,2.0837399999727495,gpt-4o-mini-2024-07-18,fp_161fdf2153
+5ae361605542994393b9e69b,PCC_improved,hotpotqa,bridge,"""Home of the Submarine Force""",US Naval Submarine Base New London,us naval submarine base new london,0,0.2,1,267,1.2246636999771,False,2,0,1,2.463391400000546,gpt-4o-mini-2024-07-18,fp_7b486df45f
+5ac3a76e554299741d48a2be,PCC_improved,hotpotqa,bridge,U2,U2,u2,1,1.0,1,336,0.9044093000120483,False,2,0,1,2.778753799968399,gpt-4o-mini-2024-07-18,fp_9724db4c07
+5a7557d75542992d0ec05f68,PCC_improved,hotpotqa,bridge,Laurie Metcalf,Laurie Metcalf,laurie metcalf,1,1.0,1,100,0.9528145000222139,False,2,2,0,2.9211394999874756,gpt-4o-mini-2024-07-18,fp_c3d72d387b
+5a8d12ca5542994ba4e3dbe2,PCC_improved,hotpotqa,bridge,"Nairobi, Kenya",Nairobi,nairobi,0,0.6666666666666666,1,871,1.077523299958557,False,2,0,0,2.277909600001294,gpt-4o-mini-2024-07-18,fp_f450f8aeef
+5ab7f6d35542993667794070,PCC_improved,hotpotqa,bridge,Cyclic Defrost,Cyclic Defrost,cyclic defrost,1,1.0,1,314,1.0384505999973044,False,2,0,1,2.8454184000147507,gpt-4o-mini-2024-07-18,fp_f450f8aeef
+5ac3d9135542995c82c4ac4c,PCC_improved,hotpotqa,bridge,729 at the 2010 census,729,729,0,0.4,1,341,0.9440041999914683,False,2,0,1,2.0454741999856196,gpt-4o-mini-2024-07-18,fp_aa4fe1576a
+5ae129115542990adbacf722,PCC_improved,hotpotqa,bridge,Francis McPeake,The Pogues,pogues,0,0.0,1,85,0.9451395999640226,False,2,1,1,2.5662633999600075,gpt-4o-mini-2024-07-18,fp_a6dca886f6
+5a86769c5542994775f60776,PCC_improved,hotpotqa,bridge,Slaughterhouse-Five,Slaughterhouse-Five,slaughterhousefive,1,1.0,1,92,0.9874106000061147,False,2,1,1,2.968044400040526,gpt-4o-mini-2024-07-18,fp_f5cc6ed8b0
+5ab31864554299233954ff06,PCC_improved,hotpotqa,bridge,strings,stringed instrument,stringed instrument,0,0.0,1,91,0.9101342000067234,False,2,2,0,2.5536303000408225,gpt-4o-mini-2024-07-18,fp_f5cc6ed8b0
+5a7b1023554299042af8f6c2,PCC_improved,hotpotqa,comparison,Ride a Wild Pony,The Many Adventures of Winnie the Pooh,many adventures of winnie pooh,0,0.0,1,100,0.8099545000004582,False,2,1,1,2.970460499986075,gpt-4o-mini-2024-07-18,fp_aa10ae5446
+5ac19f405542991316484b5b,PCC_improved,hotpotqa,comparison,dogs,dogs,dogs,1,1.0,1,82,0.8681716999853961,False,2,1,1,2.6859284000238404,gpt-4o-mini-2024-07-18,fp_9724db4c07
+5ae382ee5542992e3233c430,PCC_improved,hotpotqa,bridge,Modern thinkers associated with classical realism are Carl von Clausewitz,Classical Realism,classical realism,0,0.33333333333333337,1,1129,1.2886534000281245,False,2,0,0,3.258892100013327,gpt-4o-mini-2024-07-18,fp_e28d05b531
+5adcdf455542994ed6169c11,PCC_improved,hotpotqa,bridge,Royal Air Force,RAF,raf,0,0.0,1,92,1.3067271999898367,False,2,1,1,2.803239500033669,gpt-4o-mini-2024-07-18,fp_7b486df45f
+5ac35a7e554299741d48a257,PCC_improved,hotpotqa,bridge,Norwegian language,Norwegian,norwegian,0,0.6666666666666666,1,86,0.8796666999696754,False,2,1,1,1.8269639000063762,gpt-4o-mini-2024-07-18,fp_0472e11061
+5ab2659e554299340b5254b2,PCC_improved,hotpotqa,bridge,the Parthian Empire,Sassanian Empire,sassanian empire,0,0.5,1,99,1.211140199971851,False,2,1,1,2.9324033000157215,gpt-4o-mini-2024-07-18,fp_df5f84bf4c
+5adcbb815542994ed6169bde,PCC_improved,hotpotqa,bridge,Stone Brewing,Stone Brewing,stone brewing,1,1.0,1,94,0.9457581999595277,False,2,1,1,2.567218200012576,gpt-4o-mini-2024-07-18,fp_9724db4c07
+5a74f8bd5542993748c8976a,PCC_improved,hotpotqa,bridge,Tim Cluess,Tim Cluess,tim cluess,1,1.0,1,91,1.4293448999524117,False,2,1,1,2.9921804000041448,gpt-4o-mini-2024-07-18,fp_9e30fa7913
+5ade25ed5542997c77aded70,PCC_improved,hotpotqa,bridge,the Cold War (1947–91),Cold War,cold war,0,0.8,1,895,1.1488486000453122,False,2,0,0,2.808958400040865,gpt-4o-mini-2024-07-18,fp_a6dca886f6
+5a78ae8b5542990784727730,PCC_improved,hotpotqa,bridge,about 115 miles (185 km),Not provided.,not provided,0,0.0,1,400,1.1889174000243656,False,2,0,1,2.850116799992975,gpt-4o-mini-2024-07-18,fp_ecbf7f82bb
+5ae12a4b55429920d52342df,PCC_improved,hotpotqa,bridge,Puli Alam,Baraki Barak,baraki barak,0,0.0,1,111,0.816562999971211,False,2,2,0,2.0985609000199474,gpt-4o-mini-2024-07-18,fp_c3d72d387b
+5ae22eae554299495565da30,PCC_improved,hotpotqa,bridge,310,Not provided.,not provided,0,0.0,1,97,0.8995516000431962,False,2,2,0,3.278497499995865,gpt-4o-mini-2024-07-18,fp_caa65510a9
+5ab6aa4c55429953192ad359,PCC_improved,hotpotqa,bridge,"""Kitty Hawk""",Columbia,columbia,0,0.0,1,87,0.8287953999824822,False,2,1,1,2.6700529999798164,gpt-4o-mini-2024-07-18,fp_06de6b1dc7
+5adf3e835542993a75d26442,PCC_improved,hotpotqa,bridge,Marvel,S.H.I.E.L.D.,shield,0,0.0,1,90,0.9563269999925978,False,2,1,1,1.5853689999785274,gpt-4o-mini-2024-07-18,fp_062e03bdcd
+5a8ee3a755429917b4a5be02,PCC_improved,hotpotqa,bridge,"Harry Lillis ""Bing"" Crosby Jr.",Bing Crosby,bing crosby,0,0.5714285714285715,1,229,0.926386300008744,False,2,0,1,1.269819599983748,gpt-4o-mini-2024-07-18,fp_41daf16d27
+5ac0dcf25542996f0d89cc2c,PCC_improved,hotpotqa,bridge,Jane Mayer,Not provided.,not provided,0,0.0,1,407,0.8356024000095204,False,2,0,1,2.4743759999983013,gpt-4o-mini-2024-07-18,fp_161fdf2153
+5a7e618155429949594199b0,PCC_improved,hotpotqa,bridge,Albany,Dutchess,dutchess,0,0.0,1,94,0.9692139999824576,False,2,1,1,3.3526018999982625,gpt-4o-mini-2024-07-18,fp_ecbf7f82bb
+5ab916e155429919ba4e23a4,PCC_improved,hotpotqa,bridge,Chiwetel Ejiofor,Chiwetel Ejiofor,chiwetel ejiofor,1,1.0,1,286,0.8970886000315659,False,2,0,1,2.771218499983661,gpt-4o-mini-2024-07-18,fp_aa10ae5446
+5a713b325542994082a3e6b5,PCC_improved,hotpotqa,bridge,Agra,Agra,agra,1,1.0,1,421,2.661924900021404,False,2,0,1,3.6858136000228114,gpt-4o-mini-2024-07-18,fp_b654537e51
+5a87c13f5542996e4f30890c,PCC_improved,hotpotqa,bridge,Rome,New York,new york,0,0.0,1,95,1.0766144000226632,False,2,1,1,1.4719289999920875,gpt-4o-mini-2024-07-18,fp_45749412ab
+5a8843cd5542994846c1ce75,PCC_improved,hotpotqa,bridge,Buffalo,Riverine areas,riverine areas,0,0.0,1,91,1.1772770000388846,False,2,1,1,1.9962101000128314,gpt-4o-mini-2024-07-18,fp_7b486df45f
+5ab90d8955429916710eb0f1,PCC_improved,hotpotqa,bridge,Smoothie King Center,Not specified.,not specified,0,0.0,1,86,0.9567405000561848,False,2,1,1,2.0467645000317134,gpt-4o-mini-2024-07-18,fp_ecbf7f82bb
+5ae788fa55429952e35ea964,PCC_improved,hotpotqa,bridge,extensive use of segues,Travelers and Thieves,travelers and thieves,0,0.0,1,98,0.9481199999572709,False,2,2,0,2.99759039998753,gpt-4o-mini-2024-07-18,fp_df5f84bf4c
+5ae1925a554299492dc91b48,PCC_improved,hotpotqa,bridge,Charlotte Carnegie,James Kenneth Stephen,james kenneth stephen,0,0.0,1,253,0.9999016000074334,False,2,0,1,2.9756484999670647,gpt-4o-mini-2024-07-18,fp_5ea4265fc6
+5ae1443855429920d5234362,PCC_improved,hotpotqa,bridge,World War II,World War II,world war ii,1,1.0,1,124,0.7874551000422798,False,2,2,0,2.9479545999784023,gpt-4o-mini-2024-07-18,fp_aa10ae5446
+5ac54c435542993e66e822d1,PCC_improved,hotpotqa,bridge,Oklahoma State University,Oklahoma State,oklahoma state,0,0.8,1,1146,0.9198537000338547,False,2,0,0,2.7436697999946773,gpt-4o-mini-2024-07-18,fp_0472e11061
+5a7a77425542995eb53be83e,PCC_improved,hotpotqa,comparison,Brady Seals,Nick Carter,nick carter,0,0.0,1,82,0.9366222000098787,False,2,1,1,2.588718199986033,gpt-4o-mini-2024-07-18,fp_f8e6940db1
+5a7153d05542994082a3e7dc,PCC_improved,hotpotqa,comparison,Nusretiye Mosque,Nusretiye Mosque,nusretiye mosque,1,1.0,1,99,1.0034382000449114,False,2,1,1,2.8174351999768987,gpt-4o-mini-2024-07-18,fp_f450f8aeef
+5ae361805542992e3233c3c9,PCC_improved,hotpotqa,bridge,Georgetown University,Georgetown University,georgetown university,1,1.0,1,439,0.8660642000031658,False,2,0,1,2.8218756999704055,gpt-4o-mini-2024-07-18,fp_a6dca886f6
+5a72688c5542997f827839b2,PCC_improved,hotpotqa,comparison,Turkey,Turkey,turkey,1,1.0,1,91,0.8865217000129633,False,2,2,0,2.4476013999665156,gpt-4o-mini-2024-07-18,fp_f8e6940db1
+5a7ce0ce554299452d57ba92,PCC_improved,hotpotqa,bridge,William McKinley,"William McKinley, 1901",william mckinley 1901,0,0.8,1,105,0.895693400001619,False,2,1,1,2.9651669999584556,gpt-4o-mini-2024-07-18,fp_7a908dfa51

@@ -1,0 +1,76 @@
+{
+  "stages": {
+    "build": {
+      "records": 9828,
+      "triples": 116032,
+      "skipped_self_loop": 198,
+      "skipped_empty": 1,
+      "duplicate_triples": 1257
+    },
+    "relations": {
+      "self_loops_dropped": 0,
+      "duplicate_edges_merged": 15,
+      "edges_filtered": 0,
+      "relations_changed": 1783,
+      "distinct_relations_before": 13008,
+      "distinct_relations_after": 12959,
+      "edges_with_canonical_relation": 74540
+    },
+    "merge": {
+      "self_loops_dropped": 577,
+      "duplicate_edges_merged": 518,
+      "edges_filtered": 0,
+      "matched_pairs": 20348,
+      "ambiguous_names": 2797,
+      "pairs_skipped_ambiguous": 14252,
+      "merged_groups": 4773,
+      "nodes_merged_away": 5902,
+      "nodes_before": 83101,
+      "nodes_after": 77199
+    },
+    "clean": {
+      "self_loops_dropped": 0,
+      "duplicate_edges_merged": 0,
+      "edges_filtered": 1100,
+      "isolated_nodes_dropped": 347,
+      "small_components_dropped": 815,
+      "small_component_edges_dropped": 825,
+      "nodes_after": 75222,
+      "edges_after": 111541
+    },
+    "confidence": {
+      "mean_confidence": 0.4682601909695762,
+      "edges_with_multiple_sources": 1014
+    }
+  },
+  "density_original": {
+    "nodes": 83101,
+    "edges": 114576,
+    "nodes_with_out_edges": 22902,
+    "mean_out_degree_nonzero": 5.002881844380403,
+    "nodes_with_multiple_out_edges": 14919,
+    "seed_entities": 1975,
+    "seeds_present": 1817,
+    "seeds_with_choice": 1735,
+    "median_seed_out_degree": 8,
+    "supporting_facts": 2398,
+    "supporting_facts_recoverable": 2333,
+    "questions_with_linked_supporting_pair": 358,
+    "questions": 1000
+  },
+  "density_improved": {
+    "nodes": 75222,
+    "edges": 111541,
+    "nodes_with_out_edges": 21164,
+    "mean_out_degree_nonzero": 5.27031752031752,
+    "nodes_with_multiple_out_edges": 14452,
+    "seed_entities": 1975,
+    "seeds_present": 1735,
+    "seeds_with_choice": 1691,
+    "median_seed_out_degree": 8,
+    "supporting_facts": 2398,
+    "supporting_facts_recoverable": 2318,
+    "questions_with_linked_supporting_pair": 369,
+    "questions": 1000
+  }
+}
