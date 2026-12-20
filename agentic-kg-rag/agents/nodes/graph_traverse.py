@@ -73,9 +73,13 @@ configuration is unchanged; `eval/phase3_experiments.py` measures them.
   are unchanged, and the lookahead is recomputed at the next hop. It
   spends encoder calls only, no LLM call. At the last hop of the budget
   there is nothing to look ahead to and the choice is the plain argmax.
-- `detect_cycles`: edges into an entity the walk has already visited
-  (its seeds or any entity it has moved to, kept in
-  `visited_entities`) are not candidates.
+- `detect_cycles`: edges into an entity the walk has stood on at an
+  earlier hop (kept in `visited_entities`) are not candidates, and the
+  lookahead never steps back to the entity it just left. The first
+  hop's seeds are not treated as visited: on 2Wiki the gold linker
+  seeds the bridge entity as well, and an earlier version that counted
+  seeds as visited blocked the correct first hop into it (2Wiki EM fell
+  from 0.504 to 0.333; those runs are superseded).
 """
 
 from __future__ import annotations
@@ -194,12 +198,16 @@ def make_graph_traverse_node(
             if scores[index] < threshold:
                 break
             obj_qid, text = candidates[index]
-            onward = visited | {obj_qid} if detect_cycles else visited
+            onward = visited | {entity, obj_qid} if detect_cycles else visited
             best = max(best, float(scores[index]) + best_continuation(question, obj_qid, path + [text], onward, depth - 1))
         return best
 
     def graph_traverse_node(state: AgentState) -> dict:
-        visited = (set(state.get("visited_entities", ())) | set(state["entity_frontier"])) if detect_cycles else set()
+        # Only entities the walk has stood on during earlier hops count as
+        # visited, not the seeds of the first hop: on 2Wiki the gold
+        # linker seeds the bridge entity too (see entity_linker.py), and
+        # treating it as visited would block the correct first hop into it.
+        visited = set(state.get("visited_entities", ())) if detect_cycles else set()
         candidates = candidates_from(state["entity_frontier"], visited)
 
         if not candidates:
@@ -222,7 +230,7 @@ def make_graph_traverse_node(
                 if scores[index] < threshold:
                     break
                 obj_qid, text = candidates[index]
-                onward = visited | {obj_qid} if detect_cycles else visited
+                onward = visited | set(state["entity_frontier"]) | {obj_qid} if detect_cycles else visited
                 totals[int(index)] = float(scores[index]) + best_continuation(
                     state["question"], obj_qid, path + [text], onward, lookahead)
             # Ties go to the higher-scoring first edge, the order `totals` was filled in.

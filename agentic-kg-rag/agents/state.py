@@ -61,7 +61,7 @@ that led to it (`make_graph_traverse_node(..., condition_on_path=True)`).
 
 `visited_entities` accumulates (by set union) every entity the walk has
 stood on: the frontier each Graph-Traverse hop started from and the
-entity it moved to. Only cycle detection
+entity it moved to. It is empty at the first hop. Only cycle detection
 (`make_graph_traverse_node(..., detect_cycles=True)`) reads it.
 """
 

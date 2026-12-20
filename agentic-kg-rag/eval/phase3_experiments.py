@@ -12,8 +12,10 @@ seed-42 samples as `eval/improvements.py`:
   the hop budget and the path with the highest cumulative score is
   followed (`path_top_k=3`). At the default two-hop budget this is a
   one-edge lookahead at the first hop only.
-- `C_cond_cycle`: edges back into an entity the walk has visited are
-  not candidates (`detect_cycles`).
+- `C_cond_cycle`: edges back into an entity the walk has visited at an
+  earlier hop are not candidates (`detect_cycles`). Runs made before
+  the first hop's seeds stopped counting as visited are superseded
+  (see `agents/nodes/graph_traverse.py`).
 - `C_cond_all`: all three together.
 - `C_cond_rerun`: PC-C itself, rerun with this code. Its traversal is
   deterministic, so its `graph_hops` and `dead_ends` should match the
