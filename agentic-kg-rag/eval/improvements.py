@@ -74,12 +74,16 @@ CONFIGS = {
         "C_cond": ("C", {"condition_on_path": True}),
         "C_cond_src": ("C", {"condition_on_path": True, "attach_sources": True}),
     },
+    "musique": {
+        "C_cond": ("C", {"condition_on_path": True}),
+        "C_cond_src": ("C", {"condition_on_path": True, "attach_sources": True}),
+    },
 }
 
 # What each variant is compared with, by paired bootstrap: the
 # configuration it modifies and, for System C variants, System B at the
 # same hop budget, the control that isolates what the graph contributes.
-_W, _H = RESULTS_DIR, RESULTS_DIR / "hotpotqa"
+_W, _H, _M = RESULTS_DIR, RESULTS_DIR / "hotpotqa", RESULTS_DIR / "musique"
 BASELINES = {
     "2wikimultihopqa": {
         "A_closedbook": [("A", _W / "system_a_full.csv")],
@@ -104,6 +108,10 @@ BASELINES = {
         "C_cond": [("C", _H / "system_c.csv"), ("B", _H / "system_b.csv")],
         "C_cond_src": [("C_cond", IMPROVEMENTS_DIR / "hotpotqa_C_cond.csv"), ("B", _H / "system_b.csv")],
     },
+    "musique": {
+        "C_cond": [("C", _M / "system_c.csv"), ("B", _M / "system_b.csv")],
+        "C_cond_src": [("C_cond", IMPROVEMENTS_DIR / "musique_C_cond.csv"), ("B", _M / "system_b.csv")],
+    },
 }
 
 
@@ -115,20 +123,25 @@ def build_jobs(n: int) -> dict:
     from agents.nodes.learned_linker import GraphEntityLinker
     from data.kg_2wiki import load_dense_graph
     from data.kg_hotpotqa import load_extracted_graph
+    from data.kg_musique import load_extracted_graph as load_musique_extracted_graph
     from data.load_2wiki import load_2wiki
     from data.load_hotpotqa import load_hotpotqa
+    from data.load_musique import load_musique
     from retrieval.embed import encode
 
     encode(["warm-up"])
     _get_nlp()
-    graphs = {"2wikimultihopqa": load_dense_graph(), "hotpotqa": load_extracted_graph()}
+    graphs = {"2wikimultihopqa": load_dense_graph(), "hotpotqa": load_extracted_graph(),
+              "musique": load_musique_extracted_graph()}
     from agents.nodes.entity_linker import link_question_entities
 
-    linkers = {"2wikimultihopqa": None, "hotpotqa": GraphEntityLinker(graphs["hotpotqa"])}
+    linkers = {"2wikimultihopqa": None, "hotpotqa": GraphEntityLinker(graphs["hotpotqa"]),
+               "musique": GraphEntityLinker(graphs["musique"])}
     named_linkers = {"question_gold": link_question_entities,
                      "learned": GraphEntityLinker(graphs["2wikimultihopqa"])}
     samples = {"2wikimultihopqa": load_2wiki(n=SAMPLE_SIZE, seed=SEED)[:n],
-               "hotpotqa": load_hotpotqa(n=SAMPLE_SIZE, seed=SEED)[:n]}
+               "hotpotqa": load_hotpotqa(n=SAMPLE_SIZE, seed=SEED)[:n],
+               "musique": load_musique(n=SAMPLE_SIZE, seed=SEED)[:n]}
     jobs = {}
     for dataset, configs in CONFIGS.items():
         for name, (system, kwargs) in configs.items():
@@ -160,6 +173,8 @@ def compare(out_dir: Path = IMPROVEMENTS_DIR, n_resamples: int = 10_000) -> pd.D
     for dataset, baselines in BASELINES.items():
         for name, base_label, base_path in ((n, l, p) for n, pairs in baselines.items() for l, p in pairs):
             path = out_dir / f"{dataset}_{name}.csv"
+            if base_path.parent == IMPROVEMENTS_DIR:
+                base_path = out_dir / base_path.name
             if not path.exists() or not base_path.exists():
                 continue
             new = pd.read_csv(path).set_index("qid")
